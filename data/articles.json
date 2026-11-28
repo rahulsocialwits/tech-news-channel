@@ -1,5 +1,23 @@
 [
   {
+    "id": "openai-fires-back-with-countersuit-against-apple-over-vendor-pressure-2026-11-28",
+    "title": "OpenAI Fires Back With Countersuit Against Apple Over Vendor Pressure",
+    "description": "OpenAI counters Apple’s lawsuit, alleging the tech giant unlawfully pressured vendors to limit competition.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-11-28",
+    "readTime": "3 min read",
+    "excerpt": "OpenAI counters Apple’s lawsuit, alleging the tech giant unlawfully pressured vendors to limit competition.",
+    "page": "articles/openai-fires-back-with-countersuit-against-apple-over-vendor-pressure-2026-11-28.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+    ]
+  },
+  {
     "id": "nvidia-blackwell-ai-racks-surface-in-china-amid-export-control-violations-2026-11-28",
     "title": "Nvidia Blackwell AI Racks Surface in China Amid Export‑Control Violations",
     "description": "Reports reveal banned Nvidia Blackwell AI chips installed in a Chinese data center linked to a suspected spy, raising concerns over export‑control compliance.",
@@ -1792,24 +1810,6 @@
     "page": "articles/stardock-s-start11-v3-brings-widgets-and-deep-customization-to-windows-11-2026-11-22.html",
     "source_urls": [
       "https://www.xda-developers.com/start11-v3-gives-windows-11-widgets-customization-should-have-had-all-along/"
-    ]
-  },
-  {
-    "id": "signal-blocks-in-app-screenshots-amid-ai-surveillance-concerns-2026-11-22",
-    "title": "Signal Blocks In‑App Screenshots Amid AI Surveillance Concerns",
-    "description": "Signal’s new policy bans screenshots on mobile devices as the messaging app warns of AI‑driven privacy threats.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-22",
-    "readTime": "3 min read",
-    "excerpt": "Signal’s new policy bans screenshots on mobile devices as the messaging app warns of AI‑driven privacy threats.",
-    "page": "articles/signal-blocks-in-app-screenshots-amid-ai-surveillance-concerns-2026-11-22.html",
-    "source_urls": [
-      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTVM0WGVYd0FwWkM5Y3ZuNmo0NHJpRVBBc2tzSXBfNVUwbG9vankwUnFaTFJ0Z2RNUEd1bzdGTTVrMkczR1VCQ2xjY3oyMk9iaW9QNV8xcjFDdkVpVEFjbl9GbjE4TEV0STJESFN5clo3VXhaWlpfb2pRMDNKdEc4dzlqWG5YaHNyUUs2NWZTRnJON254WDRVTDR2SDJYUXQxV3oybUh1REZydWFiRUxFLTV1UHByUnMxQnFVNmt1UkFnUQ?oc=5",
-      "https://indianexpress.com/article/technology/tech-news-technology/signal-blocks-screenshots-ai-agents-privacy-threat-10973703/"
     ]
   }
 ]
