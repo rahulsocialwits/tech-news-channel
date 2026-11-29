@@ -1,5 +1,23 @@
 [
   {
+    "id": "roku-pro-series-oled-tv-drops-400-for-black-friday-2026-11-29",
+    "title": "Roku Pro Series OLED TV Drops $400 for Black Friday",
+    "description": "Roku’s 65‑inch Pro Series OLED TV slashes $400 off its Black Friday price, offering Dolby Vision, 120Hz gaming and a new Voice Remote Pro.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-11-29",
+    "readTime": "3 min read",
+    "excerpt": "Roku’s 65‑inch Pro Series OLED TV slashes $400 off its Black Friday price, offering Dolby Vision, 120Hz gaming and a new Voice Remote Pro.",
+    "page": "articles/roku-pro-series-oled-tv-drops-400-for-black-friday-2026-11-29.html",
+    "source_urls": [
+      "https://www.androidauthority.com/roku-pro-series-oled-tv-deal-3740956/"
+    ]
+  },
+  {
     "id": "rocket-the-indian-cloud-coding-startup-shuts-down-after-funding-crunch-2026-11-29",
     "title": "Rocket, the Indian Cloud‑Coding Startup, Shuts Down After Funding Crunch",
     "description": "Rocket, backed by Accel and Salesforce Ventures, announced its closure after investors pulled a planned funding round, leaving the startup with only months of runway.",
@@ -1789,24 +1807,6 @@
     "page": "articles/clear-your-microsoft-edge-cache-to-keep-browsing-smooth-2026-11-23.html",
     "source_urls": [
       "https://www.engadget.com/2319769/how-to-clear-browser-cache-microsoft-edge/"
-    ]
-  },
-  {
-    "id": "ai-server-makers-slash-prices-amid-ram-shortage-yet-costs-remain-high-2026-11-23",
-    "title": "AI Server Makers Slash Prices Amid RAM Shortage, Yet Costs Remain High",
-    "description": "AI server makers hike prices up to 45% months after contracts are signed as RAM shortage triples memory-heavy CPU node costs, according to Tom's Hardware.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-23",
-    "readTime": "3 min read",
-    "excerpt": "AI server makers hike prices up to 45% months after contracts are signed as RAM shortage triples memory-heavy CPU node costs, according to Tom's Hardware.",
-    "page": "articles/ai-server-makers-slash-prices-amid-ram-shortage-yet-costs-remain-high-2026-11-23.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/big-tech/ai-server-makers-hike-prices-up-to-45-percent-months-after-contracts-are-signed-as-ram-shortage-triples-memory-heavy-cpu-node-costs-financial-firms-still-pay-up-as-the-compute-is-valuable"
     ]
   }
 ]
