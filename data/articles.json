@@ -1,5 +1,23 @@
 [
   {
+    "id": "how-to-spot-a-damaged-usb-c-port-before-it-breaks-2026-11-29",
+    "title": "How to Spot a Damaged USB‑C Port Before It Breaks",
+    "description": "Learn the warning signs of a faulty USB‑C port and how to troubleshoot the issue without a new cable or charger.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-11-29",
+    "readTime": "3 min read",
+    "excerpt": "Learn the warning signs of a faulty USB‑C port and how to troubleshoot the issue without a new cable or charger.",
+    "page": "articles/how-to-spot-a-damaged-usb-c-port-before-it-breaks-2026-11-29.html",
+    "source_urls": [
+      "https://www.engadget.com/2326375/how-to-tell-usb-c-port-damaged/"
+    ]
+  },
+  {
     "id": "roku-pro-series-oled-tv-drops-400-for-black-friday-2026-11-29",
     "title": "Roku Pro Series OLED TV Drops $400 for Black Friday",
     "description": "Roku’s 65‑inch Pro Series OLED TV slashes $400 off its Black Friday price, offering Dolby Vision, 120Hz gaming and a new Voice Remote Pro.",
@@ -1789,24 +1807,6 @@
     "page": "articles/sierra-doubles-valuation-to-30-b-as-ai-driven-customer-experience-gains-momentum-2026-11-23.html",
     "source_urls": [
       "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/"
-    ]
-  },
-  {
-    "id": "clear-your-microsoft-edge-cache-to-keep-browsing-smooth-2026-11-23",
-    "title": "Clear Your Microsoft Edge Cache to Keep Browsing Smooth",
-    "description": "Learn how to delete cached data in Microsoft Edge to improve performance and free up space.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-23",
-    "readTime": "3 min read",
-    "excerpt": "Learn how to delete cached data in Microsoft Edge to improve performance and free up space.",
-    "page": "articles/clear-your-microsoft-edge-cache-to-keep-browsing-smooth-2026-11-23.html",
-    "source_urls": [
-      "https://www.engadget.com/2319769/how-to-clear-browser-cache-microsoft-edge/"
     ]
   }
 ]
