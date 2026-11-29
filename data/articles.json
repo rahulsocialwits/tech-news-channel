@@ -1,5 +1,23 @@
 [
   {
+    "id": "rocket-the-indian-cloud-coding-startup-shuts-down-after-funding-crunch-2026-11-29",
+    "title": "Rocket, the Indian Cloud‑Coding Startup, Shuts Down After Funding Crunch",
+    "description": "Rocket, backed by Accel and Salesforce Ventures, announced its closure after investors pulled a planned funding round, leaving the startup with only months of runway.",
+    "category": "Startups",
+    "labels": [
+      "Startups",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-11-29",
+    "readTime": "3 min read",
+    "excerpt": "Rocket, backed by Accel and Salesforce Ventures, announced its closure after investors pulled a planned funding round, leaving the startup with only months of runway.",
+    "page": "articles/rocket-the-indian-cloud-coding-startup-shuts-down-after-funding-crunch-2026-11-29.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    ]
+  },
+  {
     "id": "new-women-focused-sports-app-aims-to-revamp-fan-engagement-2026-11-29",
     "title": "New Women‑Focused Sports App Aims to Revamp Fan Engagement",
     "description": "A fresh mobile platform is set to change how fans follow women’s sports, offering live stats, community features and a gambling‑free experience.",
@@ -1789,24 +1807,6 @@
     "page": "articles/ai-server-makers-slash-prices-amid-ram-shortage-yet-costs-remain-high-2026-11-23.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/big-tech/ai-server-makers-hike-prices-up-to-45-percent-months-after-contracts-are-signed-as-ram-shortage-triples-memory-heavy-cpu-node-costs-financial-firms-still-pay-up-as-the-compute-is-valuable"
-    ]
-  },
-  {
-    "id": "netscout-s-new-m-series-platform-slashes-data-center-energy-use-by-20-2026-11-23",
-    "title": "Netscout’s New M‑Series Platform Slashes Data‑Center Energy Use by 20%",
-    "description": "Netscout’s sustainability‑by‑design M‑Series platform delivers a 20% boost in energy efficiency, helping data‑center operators cut costs and meet climate goals amid AI‑driven growth.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Enterprise"
-    ],
-    "feature_image": "",
-    "date": "2026-11-23",
-    "readTime": "3 min read",
-    "excerpt": "Netscout’s sustainability‑by‑design M‑Series platform delivers a 20% boost in energy efficiency, helping data‑center operators cut costs and meet climate goals amid AI‑driven growth.",
-    "page": "articles/netscout-s-new-m-series-platform-slashes-data-center-energy-use-by-20-2026-11-23.html",
-    "source_urls": [
-      "https://indiatechnologynews.in/netscouts-sustainability-by-design-approach-combats-surging-data-center-energy-consumption/"
     ]
   }
 ]
