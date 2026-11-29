@@ -1,5 +1,22 @@
 [
   {
+    "id": "diy-smart-air-purifier-build-your-own-esp32-s3-air-quality-monitor-2026-11-29",
+    "title": "DIY Smart Air Purifier: Build Your Own ESP32‑S3 Air Quality Monitor",
+    "description": "Learn how to turn an ESP32‑S3 into a smart air purifier that tracks air quality and controls a fan, all for under $50.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-11-29",
+    "readTime": "3 min read",
+    "excerpt": "Learn how to turn an ESP32‑S3 into a smart air purifier that tracks air quality and controls a fan, all for under $50.",
+    "page": "articles/diy-smart-air-purifier-build-your-own-esp32-s3-air-quality-monitor-2026-11-29.html",
+    "source_urls": [
+      "https://www.xda-developers.com/someone-built-a-smart-air-purifier-with-an-esp32-s3-and-so-can-you/"
+    ]
+  },
+  {
     "id": "cyber-monday-gaming-pc-deals-heat-up-as-rtx-5090-and-5070-models-go-live-2026-11-29",
     "title": "Cyber Monday Gaming PC Deals Heat Up as RTX 5090 and 5070 Models Go Live",
     "description": "Gamers can snag the latest RTX 5090, 5070, and 5060 PCs at Cyber Monday prices, with top picks already available for purchase.",
@@ -1790,23 +1807,6 @@
     "page": "articles/grapheneos-launches-proof-of-concept-rcs-messaging-app-to-replace-google-messages-2026-11-23.html",
     "source_urls": [
       "https://www.androidauthority.com/grapheneos-rcs-messaging-app-google-messages-3738003/"
-    ]
-  },
-  {
-    "id": "apple-mac-mini-m6-the-new-always-on-hub-for-ai-agents-2026-11-23",
-    "title": "Apple Mac Mini M6: The New Always‑On Hub for AI Agents",
-    "description": "Apple’s latest Mac Mini M6 offers a compact, powerful platform that turns the small desktop into a dedicated AI agent hub, according to a recent review.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-23",
-    "readTime": "3 min read",
-    "excerpt": "Apple’s latest Mac Mini M6 offers a compact, powerful platform that turns the small desktop into a dedicated AI agent hub, according to a recent review.",
-    "page": "articles/apple-mac-mini-m6-the-new-always-on-hub-for-ai-agents-2026-11-23.html",
-    "source_urls": [
-      "https://indianexpress.com/article/technology/tech-reviews/mac-mini-m6-review-always-on-hub-ai-agents-10974432/"
     ]
   }
 ]
