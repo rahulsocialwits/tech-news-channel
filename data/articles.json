@@ -1,5 +1,23 @@
 [
   {
+    "id": "offline-ai-on-a-raspberry-pi-5-a-new-frontier-for-edge-development-2026-11-29",
+    "title": "Offline AI on a Raspberry Pi 5: A New Frontier for Edge Development",
+    "description": "A Raspberry Pi 5 with the AI HAT+ 2 now runs a private, offline GitHub Copilot CLI, opening possibilities for developers who need local code assistance without cloud connectivity.",
+    "category": "Software",
+    "labels": [
+      "AI",
+      "Software"
+    ],
+    "feature_image": "",
+    "date": "2026-11-29",
+    "readTime": "3 min read",
+    "excerpt": "A Raspberry Pi 5 with the AI HAT+ 2 now runs a private, offline GitHub Copilot CLI, opening possibilities for developers who need local code assistance without cloud connectivity.",
+    "page": "articles/offline-ai-on-a-raspberry-pi-5-a-new-frontier-for-edge-development-2026-11-29.html",
+    "source_urls": [
+      "https://www.xda-developers.com/someone-got-a-private-offline-github-copilot-cli-on-a-raspberry-pi-5-with-the-ai-hat-2/"
+    ]
+  },
+  {
     "id": "isro-calls-on-indian-industry-to-build-human-spaceflight-analog-simulation-facility-2026-11-29",
     "title": "ISRO Calls on Indian Industry to Build Human Spaceflight Analog Simulation Facility",
     "description": "ISRO issues Expression of Interest to develop a human spaceflight analog simulation facility in Bengaluru, aiming to boost India's spaceflight capabilities.",
@@ -1789,24 +1807,6 @@
     "page": "articles/microsoft-s-rdma-over-usb4-simplifies-local-ai-workloads-on-windows-11-2026-11-23.html",
     "source_urls": [
       "https://www.xda-developers.com/microsofts-rdma-over-usb4-will-make-running-local-ai-models-on-windows-11-a-lot-easier/"
-    ]
-  },
-  {
-    "id": "google-home-app-replaces-nest-a-new-era-for-smart-home-control-2026-11-22",
-    "title": "Google Home App Replaces Nest: A New Era for Smart Home Control",
-    "description": "Google Home app now supersedes the old Nest app, offering a unified smart‑home experience with improved features and fewer bugs.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-22",
-    "readTime": "3 min read",
-    "excerpt": "Google Home app now supersedes the old Nest app, offering a unified smart‑home experience with improved features and fewer bugs.",
-    "page": "articles/google-home-app-replaces-nest-a-new-era-for-smart-home-control-2026-11-22.html",
-    "source_urls": [
-      "https://9to5google.com/2026/11/22/google-home-app-better-than-nest/"
     ]
   }
 ]
