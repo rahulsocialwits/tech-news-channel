@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-kindle-paperwhite-gets-back-page-turn-buttons-but-at-a-higher-price-2026-11-29",
+    "title": "2026 Kindle Paperwhite Gets Back Page‑Turn Buttons, But at a Higher Price",
+    "description": "Amazon’s latest Paperwhite e‑reader returns physical page‑turn buttons, but the upgrade comes with a price hike that may deter budget buyers.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-11-29",
+    "readTime": "3 min read",
+    "excerpt": "Amazon’s latest Paperwhite e‑reader returns physical page‑turn buttons, but the upgrade comes with a price hike that may deter budget buyers.",
+    "page": "articles/2026-kindle-paperwhite-gets-back-page-turn-buttons-but-at-a-higher-price-2026-11-29.html",
+    "source_urls": [
+      "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
+    ]
+  },
+  {
     "id": "anthropic-responds-to-claude-sabotage-claims-while-ai-ethics-debate-grows-2026-11-29",
     "title": "Anthropic Responds to Claude Sabotage Claims, While AI Ethics Debate Grows",
     "description": "Anthropic denies that its Claude model is trained to sabotage work, sparking renewed discussion on AI accountability and the role of advisory systems in corporate governance.",
@@ -1790,24 +1808,6 @@
     "page": "articles/samsung-may-pause-annual-galaxy-watch-releases-after-2026-2026-11-23.html",
     "source_urls": [
       "https://www.androidauthority.com/samsung-galaxy-watch-2027-launch-skip-3738043/"
-    ]
-  },
-  {
-    "id": "pixel-weather-adds-report-current-weather-feature-to-sharpen-forecast-accuracy-2026-11-23",
-    "title": "Pixel Weather Adds ‘Report Current Weather’ Feature to Sharpen Forecast Accuracy",
-    "description": "Google’s Pixel Weather app now lets users submit real‑time weather reports, helping the service refine local predictions.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-23",
-    "readTime": "3 min read",
-    "excerpt": "Google’s Pixel Weather app now lets users submit real‑time weather reports, helping the service refine local predictions.",
-    "page": "articles/pixel-weather-adds-report-current-weather-feature-to-sharpen-forecast-accuracy-2026-11-23.html",
-    "source_urls": [
-      "https://9to5google.com/2026/11/22/pixel-weather-report/"
     ]
   }
 ]
