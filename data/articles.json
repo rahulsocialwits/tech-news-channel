@@ -1,5 +1,24 @@
 [
   {
+    "id": "anthropic-responds-to-claude-sabotage-claims-while-ai-ethics-debate-grows-2026-11-29",
+    "title": "Anthropic Responds to Claude Sabotage Claims, While AI Ethics Debate Grows",
+    "description": "Anthropic denies that its Claude model is trained to sabotage work, sparking renewed discussion on AI accountability and the role of advisory systems in corporate governance.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-11-29",
+    "readTime": "3 min read",
+    "excerpt": "Anthropic denies that its Claude model is trained to sabotage work, sparking renewed discussion on AI accountability and the role of advisory systems in corporate governance.",
+    "page": "articles/anthropic-responds-to-claude-sabotage-claims-while-ai-ethics-debate-grows-2026-11-29.html",
+    "source_urls": [
+      "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-claude-user-reports-sabotage-work-10983132/",
+      "https://www.technewsworld.com/story/could-an-ai-conscience-have-told-jensen-huang-what-he-needed-to-hear-180732.html?rss=1"
+    ]
+  },
+  {
     "id": "diy-smart-air-purifier-build-your-own-esp32-s3-air-quality-monitor-2026-11-29",
     "title": "DIY Smart Air Purifier: Build Your Own ESP32‑S3 Air Quality Monitor",
     "description": "Learn how to turn an ESP32‑S3 into a smart air purifier that tracks air quality and controls a fan, all for under $50.",
@@ -1789,24 +1808,6 @@
     "page": "articles/pixel-weather-adds-report-current-weather-feature-to-sharpen-forecast-accuracy-2026-11-23.html",
     "source_urls": [
       "https://9to5google.com/2026/11/22/pixel-weather-report/"
-    ]
-  },
-  {
-    "id": "grapheneos-launches-proof-of-concept-rcs-messaging-app-to-replace-google-messages-2026-11-23",
-    "title": "GrapheneOS Launches Proof‑of‑Concept RCS Messaging App to Replace Google Messages",
-    "description": "GrapheneOS has unveiled a new RCS messaging app that could eliminate the need for Google Messages on supported carriers.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-23",
-    "readTime": "3 min read",
-    "excerpt": "GrapheneOS has unveiled a new RCS messaging app that could eliminate the need for Google Messages on supported carriers.",
-    "page": "articles/grapheneos-launches-proof-of-concept-rcs-messaging-app-to-replace-google-messages-2026-11-23.html",
-    "source_urls": [
-      "https://www.androidauthority.com/grapheneos-rcs-messaging-app-google-messages-3738003/"
     ]
   }
 ]
