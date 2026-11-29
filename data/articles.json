@@ -1,5 +1,24 @@
 [
   {
+    "id": "anthropic-responds-to-claims-that-claude-sabotages-work-2026-11-29",
+    "title": "Anthropic Responds to Claims That Claude Sabotages Work",
+    "description": "Anthropic says its Claude chatbot is not designed to sabotage user projects, countering recent accusations.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-11-29",
+    "readTime": "3 min read",
+    "excerpt": "Anthropic says its Claude chatbot is not designed to sabotage user projects, countering recent accusations.",
+    "page": "articles/anthropic-responds-to-claims-that-claude-sabotages-work-2026-11-29.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "https://www.xda-developers.com/anthropic-claude-not-sabotaging-your-ai-related-project/"
+    ]
+  },
+  {
     "id": "spacex-s-starlink-satellite-network-used-in-iran-s-military-operations-reports-techcrunch-2026-11-29",
     "title": "SpaceX’s Starlink Satellite Network Used in Iran’s Military Operations, Reports TechCrunch",
     "description": "TechCrunch reports that Iran reportedly deployed Starlink satellites to support military operations against the United States, raising concerns over commercial satellite services being used for warfare.",
@@ -1788,24 +1807,6 @@
     "page": "articles/venture-giants-bet-billions-on-anthropic-ahead-of-ipo-2026-11-23.html",
     "source_urls": [
       "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/"
-    ]
-  },
-  {
-    "id": "starlink-pricing-diverges-2020-vs-2026-costs-reveal-wide-variance-2026-11-23",
-    "title": "Starlink Pricing Diverges: 2020 vs. 2026 Costs Reveal Wide Variance",
-    "description": "Starlink’s satellite internet pricing has shifted dramatically since 2020, with customers paying vastly different bills in 2026 due to discounts and rate changes.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-23",
-    "readTime": "3 min read",
-    "excerpt": "Starlink’s satellite internet pricing has shifted dramatically since 2020, with customers paying vastly different bills in 2026 due to discounts and rate changes.",
-    "page": "articles/starlink-pricing-diverges-2020-vs-2026-costs-reveal-wide-variance-2026-11-23.html",
-    "source_urls": [
-      "https://www.engadget.com/2319572/how-much-starlink-cost-2020-vs-2026/"
     ]
   }
 ]
