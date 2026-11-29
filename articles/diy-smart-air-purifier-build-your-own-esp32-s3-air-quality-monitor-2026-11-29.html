@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DIY Smart Air Purifier: Build Your Own ESP32‑S3 Air Quality Monitor | TechPulse</title>
+<meta name="description" content="Learn how to turn an ESP32‑S3 into a smart air purifier that tracks air quality and controls a fan, all for under $50.">
+
+<link rel="canonical" href="https://rahulsocialwits.github.io/tech-news-channel/articles/diy-smart-air-purifier-build-your-own-esp32-s3-air-quality-monitor-2026-11-29.html">
+<link rel="stylesheet" href="../assets/css/style.css?v=20260927-16">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta property="og:title" content="DIY Smart Air Purifier: Build Your Own ESP32‑S3 Air Quality Monitor | TechPulse">
+<meta property="og:description" content="Learn how to turn an ESP32‑S3 into a smart air purifier that tracks air quality and controls a fan, all for under $50.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="TechPulse">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DIY Smart Air Purifier: Build Your Own ESP32‑S3 Air Quality Monitor | TechPulse">
+<meta name="twitter:description" content="Learn how to turn an ESP32‑S3 into a smart air purifier that tracks air quality and controls a fan, all for under $50.">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","mainEntityOfPage":{"@type":"WebPage","@id":"https://rahulsocialwits.github.io/tech-news-channel/articles/diy-smart-air-purifier-build-your-own-esp32-s3-air-quality-monitor-2026-11-29.html"},"headline":"DIY Smart Air Purifier: Build Your Own ESP32‑S3 Air Quality Monitor","description":"Learn how to turn an ESP32‑S3 into a smart air purifier that tracks air quality and controls a fan, all for under $50.","datePublished":"2026-11-29T00:00:00+05:30","dateModified":"2026-11-29T00:00:00+05:30","author":{"@type":"Organization","name":"TechPulse","url":"https://rahulsocialwits.github.io/tech-news-channel/about.html"},"publisher":{"@type":"Organization","name":"TechPulse","url":"https://rahulsocialwits.github.io/tech-news-channel/"},"articleSection":"Technology","keywords":["Technology"],"isAccessibleForFree":true}</script>
+</head>
+<body>
+<header class="site-header">
+<div class="wrap nav">
+<a class="brand" href="../index.html"><span class="brand-mark">T</span><span>Tech<span>Pulse</span></span></a>
+<nav id="mainNav"><a href="../index.html">Home</a><a href="../latest.html">Latest</a><a href="../category.html">Categories</a><a href="../market.html">Market</a><a href="../about.html">About</a><a href="../contact.html">Contact</a></nav>
+<div class="header-tools"><button class="search-btn" id="searchToggle" aria-label="Search TechPulse">⌕</button><button class="menu-btn" id="menuToggle" aria-label="Open menu">☰</button></div>
+</div>
+</header>
+<main>
+<article class="article-page wrap">
+<div class="eyebrow">Technology • NEWS</div>
+<h1>DIY Smart Air Purifier: Build Your Own ESP32‑S3 Air Quality Monitor</h1>
+<div class="meta">2026-11-29 · 3 min read</div>
+
+<div class="article-lead">Learn how to turn an ESP32‑S3 into a smart air purifier that tracks air quality and controls a fan, all for under $50.</div>
+<div class="article-content"><p>For the tech‑savvy homeowner, a DIY air‑purification project can be both a learning experience and a practical addition to the living space. A recent post on XDA Developers shows how a hobbyist used an ESP32‑S3 microcontroller, a few sensors, and a small fan to create a smart air purifier that can be monitored and controlled from a smartphone.</p>
+<h2>What You’ll Need</h2>
+<ul>
+<li>ESP32‑S3 development board</li>
+<li>MQ‑135 or similar air‑quality sensor</li>
+<li>PM2.5 sensor (e.g., PMS5003)</li>
+<li>12V DC fan or small blower</li>
+<li>Power supply (5V for ESP32, 12V for fan)</li>
+<li>Relay or MOSFET to switch the fan</li>
+<li>Enclosure and mounting hardware</li>
+</ul>
+<h2>Building the Circuit</h2>
+<p>The ESP32‑S3 serves as the brain, reading data from the air‑quality sensors and controlling the fan via a relay. The board’s dual‑core processor and integrated Wi‑Fi make it ideal for sending data to a cloud service or a local server. The sensors provide real‑time readings of volatile organic compounds (VOCs) and particulate matter, allowing the system to decide when the fan should turn on.</p>
+<h2>Programming the ESP32‑S3</h2>
+<p>Using the Arduino IDE or PlatformIO, the developer writes code that periodically samples the sensors, calculates an air‑quality index, and publishes the data over MQTT or HTTP. The same code can listen for commands from a mobile app or a web dashboard, turning the fan on or off based on user preferences or automated thresholds.</p>
+<h2>Integrating with a Mobile App</h2>
+<p>The XDA article demonstrates a simple mobile interface built with Flutter. The app displays live sensor data, shows historical trends, and offers a toggle to enable or disable the fan. Because the ESP32‑S3 is Wi‑Fi‑enabled, the app can connect directly to the device on the local network, eliminating the need for a cloud gateway.</p>
+<h2>Benefits of a DIY Solution</h2>
+<p>Building your own air purifier gives you full control over the hardware and software. You can customize the fan speed, add additional sensors (e.g., CO₂ or temperature), or integrate the system with home automation platforms like Home Assistant. Moreover, the cost of the components is well below that of commercial smart purifiers, making it an attractive option for budget‑conscious users.</p>
+<h2>Safety and Maintenance</h2>
+<p>When working with electronics, always ensure the power supply is properly rated for the components. The fan should be enclosed to prevent dust from escaping, and the sensors should be calibrated periodically for accurate readings. Regular cleaning of the fan blades and sensor housings will maintain performance over time.</p>
+<h2>Where to Get Started</h2>
+<p>All the parts can be sourced from online electronics retailers, and the code is available on GitHub as part of the XDA Developers tutorial. The project serves as a great introduction to IoT, sensor integration, and mobile app development, all while improving indoor air quality.</p></div>
+<section class="article-sources"><h2>Sources</h2><ul><li><a href="https://www.xda-developers.com/someone-built-a-smart-air-purifier-with-an-esp32-s3-and-so-can-you/" rel="nofollow noopener" target="_blank">https://www.xda-developers.com/someone-built-a-smart-air-purifier-with-an-esp32-s3-and-so-can-you/</a></li></ul></section>
+<section class="article-newsletter"><div class="eyebrow">THE TECHPULSE BRIEFING</div><h2>Get important tech news without the noise.</h2><p>Enter your name and email to receive the TechPulse briefing.</p><form id="subscribeForm"><input id="subscriberName" type="text" placeholder="Your name" aria-label="Name"><input id="subscriberEmail" type="email" placeholder="Your email address" aria-label="Email" required><button class="btn" id="subscribeButton" type="submit">Subscribe</button><small id="subscribeStatus" class="subscribe-status"></small></form></section>
+<div class="article-footer-links"><a href="../index.html#latest">← Back to latest news</a><a href="../contact.html">Contact TechPulse →</a></div>
+</article>
+</main>
+<nav class="mobile-bottom-nav">
+<a href="../index.html"><span>⌂</span><span>Home</span></a>
+<a href="../latest.html"><span>▤</span><span>Latest</span></a>
+<a href="../market.html"><span>▥</span><span>Market</span></a>
+<a href="../category.html"><span>◈</span><span>Category</span></a>
+<a href="../contact.html"><span>✉</span><span>Contact</span></a>
+</nav>
+<footer><div class="footer-top wrap"><div><div class="eyebrow">TECHPULSE</div><h3>Technology, clearly explained.</h3><p>Original coverage of AI, software, gadgets, cloud and startups.</p></div><div class="footer-social"><a href="../index.html#newsletter">Newsletter</a><a href="../index.html#latest">Latest News</a><a href="../about.html">About Us</a><a href="../contact.html">Contact Us</a></div></div><div class="wrap footer-grid"><div><a class="brand" href="../index.html"><span class="brand-mark">T</span><span>Tech<span>Pulse</span></span></a><p>Independent technology news, explained clearly.</p></div><div><b>Sections</b><a href="../index.html#ai">AI</a><a href="../index.html#gadgets">Gadgets</a><a href="../index.html#software">Software</a><a href="../index.html#startups">Startups</a></div><div><b>Company</b><a href="../about.html">About Us</a><a href="../contact.html">Contact Us</a><a href="../contact.html#editorial">Editorial Policy</a></div></div><div class="wrap copyright">© 2026 TechPulse. Built for the open web.</div></footer>
+<script src="../assets/js/app.js?v=20260927-16"></script>
+</body>
+</html>
