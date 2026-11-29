@@ -1,5 +1,23 @@
 [
   {
+    "id": "isro-calls-on-indian-industry-to-build-human-spaceflight-analog-simulation-facility-2026-11-29",
+    "title": "ISRO Calls on Indian Industry to Build Human Spaceflight Analog Simulation Facility",
+    "description": "ISRO issues Expression of Interest to develop a human spaceflight analog simulation facility in Bengaluru, aiming to boost India's spaceflight capabilities.",
+    "category": "Science",
+    "labels": [
+      "Science",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-11-29",
+    "readTime": "3 min read",
+    "excerpt": "ISRO issues Expression of Interest to develop a human spaceflight analog simulation facility in Bengaluru, aiming to boost India's spaceflight capabilities.",
+    "page": "articles/isro-calls-on-indian-industry-to-build-human-spaceflight-analog-simulation-facility-2026-11-29.html",
+    "source_urls": [
+      "https://www.thehindu.com/sci-tech/science/isro-invites-indian-industry-to-develop-human-space-flight-analog-simulation-facility/article71751015.ece"
+    ]
+  },
+  {
     "id": "russian-ai-model-completes-unfinished-gogol-novel-sparks-debate-2026-11-29",
     "title": "Russian AI Model Completes Unfinished Gogol Novel, Sparks Debate",
     "description": "A Russian AI model has finished the unfinished novel of Nikolai Gogol, prompting mixed reactions from literary circles.",
@@ -1789,24 +1807,6 @@
     "page": "articles/google-home-app-replaces-nest-a-new-era-for-smart-home-control-2026-11-22.html",
     "source_urls": [
       "https://9to5google.com/2026/11/22/google-home-app-better-than-nest/"
-    ]
-  },
-  {
-    "id": "nvidia-s-new-frame-generation-preset-promises-speed-but-comes-with-trade-offs-2026-11-22",
-    "title": "Nvidia’s New Frame Generation Preset Promises Speed, But Comes With Trade‑Offs",
-    "description": "Nvidia’s latest frame generation preset offers faster performance, yet users may notice reduced visual fidelity and increased GPU load.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-22",
-    "readTime": "3 min read",
-    "excerpt": "Nvidia’s latest frame generation preset offers faster performance, yet users may notice reduced visual fidelity and increased GPU load.",
-    "page": "articles/nvidia-s-new-frame-generation-preset-promises-speed-but-comes-with-trade-offs-2026-11-22.html",
-    "source_urls": [
-      "https://www.xda-developers.com/nvidias-new-frame-generation-preset-is-faster-but-theres-a-catch/"
     ]
   }
 ]
