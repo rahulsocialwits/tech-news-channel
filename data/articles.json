@@ -1,5 +1,22 @@
 [
   {
+    "id": "spacex-s-starlink-satellite-network-used-in-iran-s-military-operations-reports-techcrunch-2026-11-29",
+    "title": "SpaceX’s Starlink Satellite Network Used in Iran’s Military Operations, Reports TechCrunch",
+    "description": "TechCrunch reports that Iran reportedly deployed Starlink satellites to support military operations against the United States, raising concerns over commercial satellite services being used for warfare.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-11-29",
+    "readTime": "3 min read",
+    "excerpt": "TechCrunch reports that Iran reportedly deployed Starlink satellites to support military operations against the United States, raising concerns over commercial satellite services being used for warfare.",
+    "page": "articles/spacex-s-starlink-satellite-network-used-in-iran-s-military-operations-reports-techcrunch-2026-11-29.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+    ]
+  },
+  {
     "id": "offline-ai-on-a-raspberry-pi-5-a-new-frontier-for-edge-development-2026-11-29",
     "title": "Offline AI on a Raspberry Pi 5: A New Frontier for Edge Development",
     "description": "A Raspberry Pi 5 with the AI HAT+ 2 now runs a private, offline GitHub Copilot CLI, opening possibilities for developers who need local code assistance without cloud connectivity.",
@@ -1789,24 +1806,6 @@
     "page": "articles/starlink-pricing-diverges-2020-vs-2026-costs-reveal-wide-variance-2026-11-23.html",
     "source_urls": [
       "https://www.engadget.com/2319572/how-much-starlink-cost-2020-vs-2026/"
-    ]
-  },
-  {
-    "id": "microsoft-s-rdma-over-usb4-simplifies-local-ai-workloads-on-windows-11-2026-11-23",
-    "title": "Microsoft’s RDMA over USB4 Simplifies Local AI Workloads on Windows 11",
-    "description": "Microsoft’s new RDMA over USB4 feature lets developers run local AI models across multiple Windows 11 PCs without special adapters.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-23",
-    "readTime": "3 min read",
-    "excerpt": "Microsoft’s new RDMA over USB4 feature lets developers run local AI models across multiple Windows 11 PCs without special adapters.",
-    "page": "articles/microsoft-s-rdma-over-usb4-simplifies-local-ai-workloads-on-windows-11-2026-11-23.html",
-    "source_urls": [
-      "https://www.xda-developers.com/microsofts-rdma-over-usb4-will-make-running-local-ai-models-on-windows-11-a-lot-easier/"
     ]
   }
 ]
