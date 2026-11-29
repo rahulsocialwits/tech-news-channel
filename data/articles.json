@@ -1,5 +1,22 @@
 [
   {
+    "id": "new-women-focused-sports-app-aims-to-revamp-fan-engagement-2026-11-29",
+    "title": "New Women‑Focused Sports App Aims to Revamp Fan Engagement",
+    "description": "A fresh mobile platform is set to change how fans follow women’s sports, offering live stats, community features and a gambling‑free experience.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-11-29",
+    "readTime": "3 min read",
+    "excerpt": "A fresh mobile platform is set to change how fans follow women’s sports, offering live stats, community features and a gambling‑free experience.",
+    "page": "articles/new-women-focused-sports-app-aims-to-revamp-fan-engagement-2026-11-29.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/"
+    ]
+  },
+  {
     "id": "ring-launches-indoor-drone-and-roving-guard-cam-to-boost-home-security-2026-11-29",
     "title": "Ring Launches Indoor Drone and Roving Guard Cam to Boost Home Security",
     "description": "Ring unveils a new indoor drone that can inspect alarm triggers and a wheeled robot that patrols businesses after hours.",
@@ -1790,24 +1807,6 @@
     "page": "articles/netscout-s-new-m-series-platform-slashes-data-center-energy-use-by-20-2026-11-23.html",
     "source_urls": [
       "https://indiatechnologynews.in/netscouts-sustainability-by-design-approach-combats-surging-data-center-energy-consumption/"
-    ]
-  },
-  {
-    "id": "whatsapp-web-sessions-on-public-computers-pose-new-security-risk-warns-indian-government-2026-11-23",
-    "title": "WhatsApp Web Sessions on Public Computers Pose New Security Risk, Warns Indian Government",
-    "description": "The Indian government warns users that leaving WhatsApp Web sessions open on public computers can expose accounts to hijacking, urging manual log‑outs after each use.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Cybersecurity"
-    ],
-    "feature_image": "",
-    "date": "2026-11-23",
-    "readTime": "3 min read",
-    "excerpt": "The Indian government warns users that leaving WhatsApp Web sessions open on public computers can expose accounts to hijacking, urging manual log‑outs after each use.",
-    "page": "articles/whatsapp-web-sessions-on-public-computers-pose-new-security-risk-warns-indian-government-2026-11-23.html",
-    "source_urls": [
-      "https://www.thehindu.com/news/national/cybercriminals-may-hijack-account-if-whatsapp-web-session-left-logged-in-on-public-computer-govt/article71734286.ece"
     ]
   }
 ]
