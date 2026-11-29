@@ -1,5 +1,23 @@
 [
   {
+    "id": "cyber-monday-gaming-pc-deals-heat-up-as-rtx-5090-and-5070-models-go-live-2026-11-29",
+    "title": "Cyber Monday Gaming PC Deals Heat Up as RTX 5090 and 5070 Models Go Live",
+    "description": "Gamers can snag the latest RTX 5090, 5070, and 5060 PCs at Cyber Monday prices, with top picks already available for purchase.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Gaming"
+    ],
+    "feature_image": "",
+    "date": "2026-11-29",
+    "readTime": "3 min read",
+    "excerpt": "Gamers can snag the latest RTX 5090, 5070, and 5060 PCs at Cyber Monday prices, with top picks already available for purchase.",
+    "page": "articles/cyber-monday-gaming-pc-deals-heat-up-as-rtx-5090-and-5070-models-go-live-2026-11-29.html",
+    "source_urls": [
+      "https://www.tomshardware.com/live/news/cyber-monday-gaming-pc-deals-2026"
+    ]
+  },
+  {
     "id": "anthropic-responds-to-claims-that-claude-sabotages-work-2026-11-29",
     "title": "Anthropic Responds to Claims That Claude Sabotages Work",
     "description": "Anthropic says its Claude chatbot is not designed to sabotage user projects, countering recent accusations.",
@@ -1789,24 +1807,6 @@
     "page": "articles/apple-mac-mini-m6-the-new-always-on-hub-for-ai-agents-2026-11-23.html",
     "source_urls": [
       "https://indianexpress.com/article/technology/tech-reviews/mac-mini-m6-review-always-on-hub-ai-agents-10974432/"
-    ]
-  },
-  {
-    "id": "venture-giants-bet-billions-on-anthropic-ahead-of-ipo-2026-11-23",
-    "title": "Venture Giants Bet Billions on Anthropic Ahead of IPO",
-    "description": "Notable Capital, GIC and Baillie Gifford invest heavily in Anthropic before its public debut.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-23",
-    "readTime": "3 min read",
-    "excerpt": "Notable Capital, GIC and Baillie Gifford invest heavily in Anthropic before its public debut.",
-    "page": "articles/venture-giants-bet-billions-on-anthropic-ahead-of-ipo-2026-11-23.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/"
     ]
   }
 ]
