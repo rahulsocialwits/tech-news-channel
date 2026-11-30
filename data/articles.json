@@ -1,5 +1,23 @@
 [
   {
+    "id": "wearable-tech-advances-smart-contact-lenses-and-bandages-move-closer-to-everyday-use-2026-11-30",
+    "title": "Wearable Tech Advances: Smart Contact Lenses and Bandages Move Closer to Everyday Use",
+    "description": "Two startups are pushing wearable technology into the body, developing smart contact lenses and smart bandages that could transform health monitoring and treatment.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-11-30",
+    "readTime": "4 min read",
+    "excerpt": "Two startups are pushing wearable technology into the body, developing smart contact lenses and smart bandages that could transform health monitoring and treatment.",
+    "page": "articles/wearable-tech-advances-smart-contact-lenses-and-bandages-move-closer-to-everyday-use-2026-11-30.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+    ]
+  },
+  {
     "id": "india-s-astrobase-aims-for-spacex-style-reusable-rockets-with-75m-funding-2026-11-30",
     "title": "India’s Astrobase Aims for SpaceX‑Style Reusable Rockets with $75M Funding",
     "description": "Bengaluru‑based startup Astrobase raises $75 million to develop reusable rockets powered by a Raptor‑cycle engine, targeting its first orbital launch in 2029.",
@@ -1788,24 +1806,6 @@
       "https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet/",
       "https://www.wired.com/story/jensen-huang-is-back-as-nvidia-ceo/",
       "https://www.thehindu.com/sci-tech/technology/nvidia-reinstates-jensen-huang-as-ceo-after-us-government-input/article71735341.ece"
-    ]
-  },
-  {
-    "id": "amazon-echo-dot-max-hits-record-low-at-25-below-its-previous-lowest-price-2026-11-23",
-    "title": "Amazon Echo Dot Max Hits Record Low at $25 Below Its Previous Lowest Price",
-    "description": "Amazon’s Echo Dot Max smart speaker drops 58% off, offering a new Alexa+ hub for $25 less than its prior record low.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-23",
-    "readTime": "3 min read",
-    "excerpt": "Amazon’s Echo Dot Max smart speaker drops 58% off, offering a new Alexa+ hub for $25 less than its prior record low.",
-    "page": "articles/amazon-echo-dot-max-hits-record-low-at-25-below-its-previous-lowest-price-2026-11-23.html",
-    "source_urls": [
-      "https://www.androidauthority.com/echo-dot-max-record-low-deal-3738393/"
     ]
   }
 ]
