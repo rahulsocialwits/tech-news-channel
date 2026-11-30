@@ -1,5 +1,22 @@
 [
   {
+    "id": "india-s-astrobase-aims-for-spacex-style-reusable-rockets-with-75m-funding-2026-11-30",
+    "title": "India’s Astrobase Aims for SpaceX‑Style Reusable Rockets with $75M Funding",
+    "description": "Bengaluru‑based startup Astrobase raises $75 million to develop reusable rockets powered by a Raptor‑cycle engine, targeting its first orbital launch in 2029.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-11-30",
+    "readTime": "3 min read",
+    "excerpt": "Bengaluru‑based startup Astrobase raises $75 million to develop reusable rockets powered by a Raptor‑cycle engine, targeting its first orbital launch in 2029.",
+    "page": "articles/india-s-astrobase-aims-for-spacex-style-reusable-rockets-with-75m-funding-2026-11-30.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+    ]
+  },
+  {
     "id": "how-to-spot-a-damaged-usb-c-port-before-it-breaks-2026-11-29",
     "title": "How to Spot a Damaged USB‑C Port Before It Breaks",
     "description": "Learn the warning signs of a faulty USB‑C port and how to troubleshoot the issue without a new cable or charger.",
@@ -1789,24 +1806,6 @@
     "page": "articles/amazon-echo-dot-max-hits-record-low-at-25-below-its-previous-lowest-price-2026-11-23.html",
     "source_urls": [
       "https://www.androidauthority.com/echo-dot-max-record-low-deal-3738393/"
-    ]
-  },
-  {
-    "id": "sierra-doubles-valuation-to-30-b-as-ai-driven-customer-experience-gains-momentum-2026-11-23",
-    "title": "Sierra Doubles Valuation to $30 B as AI‑Driven Customer Experience Gains Momentum",
-    "description": "Enterprise CX firm Sierra raises $1.75 B in Series F, boosting valuation to $30 B amid growing demand for AI in customer service.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-23",
-    "readTime": "3 min read",
-    "excerpt": "Enterprise CX firm Sierra raises $1.75 B in Series F, boosting valuation to $30 B amid growing demand for AI in customer service.",
-    "page": "articles/sierra-doubles-valuation-to-30-b-as-ai-driven-customer-experience-gains-momentum-2026-11-23.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/"
     ]
   }
 ]
