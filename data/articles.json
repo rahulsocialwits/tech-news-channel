@@ -1,5 +1,23 @@
 [
   {
+    "id": "amazon-unveils-ai-native-docs-sheets-and-slides-to-rivals-microsoft-and-google-2026-11-30",
+    "title": "Amazon Unveils AI‑Native Docs, Sheets and Slides to Rivals Microsoft and Google",
+    "description": "AWS launches Quick Docs, Quick Sheets and Quick Slides, AI‑powered productivity apps that aim to compete with Microsoft Office and Google Workspace.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-11-30",
+    "readTime": "3 min read",
+    "excerpt": "AWS launches Quick Docs, Quick Sheets and Quick Slides, AI‑powered productivity apps that aim to compete with Microsoft Office and Google Workspace.",
+    "page": "articles/amazon-unveils-ai-native-docs-sheets-and-slides-to-rivals-microsoft-and-google-2026-11-30.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+    ]
+  },
+  {
     "id": "belkin-unveils-slim-qi2-magnetic-power-bank-with-15w-wireless-charging-2026-11-30",
     "title": "Belkin Unveils Slim Qi2 Magnetic Power Bank with 15W Wireless Charging",
     "description": "Belkin’s new 10,000mAh Qi2 power bank offers magnetic snap‑on design and 15W wireless charging, now available at a discounted price of $54.99.",
@@ -1787,24 +1805,6 @@
     "page": "articles/bluetooth-vulnerability-lets-hackers-hijack-electric-trailer-brakes-remotely-2026-11-24.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/cyber-security/vulnerability-could-let-hacker-hijack-electric-trailer-braking-system-remotely-via-bluetooth-apply-any-amount-of-force-remotely-elecbrakes-flaw-reverse-engineered-using-claude-patched-by-manufacturer"
-    ]
-  },
-  {
-    "id": "data-centers-build-their-own-natural-gas-power-plants-to-power-ai-workloads-2026-11-24",
-    "title": "Data Centers Build Their Own Natural Gas Power Plants to Power AI Workloads",
-    "description": "Developers are turning to on-site natural gas plants to bypass grid approvals and meet the energy demands of AI data centers.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-24",
-    "readTime": "3 min read",
-    "excerpt": "Developers are turning to on-site natural gas plants to bypass grid approvals and meet the energy demands of AI data centers.",
-    "page": "articles/data-centers-build-their-own-natural-gas-power-plants-to-power-ai-workloads-2026-11-24.html",
-    "source_urls": [
-      "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/"
     ]
   }
 ]
