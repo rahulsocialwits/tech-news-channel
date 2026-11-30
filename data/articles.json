@@ -1,5 +1,23 @@
 [
   {
+    "id": "nerdy3d-unveils-first-3d-printed-pocket-watch-with-glow-in-the-dark-dial-2026-11-30",
+    "title": "Nerdy3D Unveils First 3D‑Printed Pocket Watch with Glow‑in‑the‑Dark Dial",
+    "description": "Maker Nerdy3D builds a fully functional 3D‑printed pocket watch featuring a tunable escapement and glow‑in‑the‑dark dial, showcasing the potential of additive manufacturing for precision timepieces.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-11-30",
+    "readTime": "3 min read",
+    "excerpt": "Maker Nerdy3D builds a fully functional 3D‑printed pocket watch featuring a tunable escapement and glow‑in‑the‑dark dial, showcasing the potential of additive manufacturing for precision timepieces.",
+    "page": "articles/nerdy3d-unveils-first-3d-printed-pocket-watch-with-glow-in-the-dark-dial-2026-11-30.html",
+    "source_urls": [
+      "https://www.tomshardware.com/3d-printing/maker-designs-a-working-3d-printed-pocket-watch-packs-a-tunable-escapement-glow-in-the-dark-dial-and-clear-exhibition-windows"
+    ]
+  },
+  {
     "id": "amazon-s-cyber-monday-deals-heat-up-the-tech-shelf-2026-11-30",
     "title": "Amazon’s Cyber Monday Deals Heat Up the Tech Shelf",
     "description": "Amazon’s final Cyber Monday sale offers deep discounts on headphones, laptops and more, driving shoppers to grab tech bargains before the clock runs out.",
@@ -1787,24 +1805,6 @@
     "page": "articles/jbl-live-680nc-headphones-hit-record-low-with-51-discount-2026-11-24.html",
     "source_urls": [
       "https://www.androidauthority.com/jbl-live-680nc-black-friday-deal-3738557/"
-    ]
-  },
-  {
-    "id": "software-security-backlog-grows-as-teams-struggle-to-prioritize-fixes-2026-11-24",
-    "title": "Software Security Backlog Grows as Teams Struggle to Prioritize Fixes",
-    "description": "A new report shows software security teams are falling further behind on addressing vulnerabilities, with backlogs rising and decision‑making processes under scrutiny.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-24",
-    "readTime": "3 min read",
-    "excerpt": "A new report shows software security teams are falling further behind on addressing vulnerabilities, with backlogs rising and decision‑making processes under scrutiny.",
-    "page": "articles/software-security-backlog-grows-as-teams-struggle-to-prioritize-fixes-2026-11-24.html",
-    "source_urls": [
-      "https://www.technewsworld.com/story/security-teams-falling-further-behind-on-fixing-software-flaws-180734.html?rss=1"
     ]
   }
 ]
