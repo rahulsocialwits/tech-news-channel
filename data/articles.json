@@ -1,5 +1,23 @@
 [
   {
+    "id": "alienware-unveils-899-rtx-5050-gaming-laptop-shaking-up-the-mid-range-market-2026-11-30",
+    "title": "Alienware Unveils $899 RTX 5050 Gaming Laptop, Shaking Up the Mid‑Range Market",
+    "description": "Dell’s Alienware drops a $899 laptop with an RTX 5050 and 16GB DDR5, offering a rare mid‑range gaming machine with current‑gen Nvidia graphics.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-11-30",
+    "readTime": "3 min read",
+    "excerpt": "Dell’s Alienware drops a $899 laptop with an RTX 5050 and 16GB DDR5, offering a rare mid‑range gaming machine with current‑gen Nvidia graphics.",
+    "page": "articles/alienware-unveils-899-rtx-5050-gaming-laptop-shaking-up-the-mid-range-market-2026-11-30.html",
+    "source_urls": [
+      "https://www.tomshardware.com/laptops/gaming-laptops/this-rtx-5050-alienware-gaming-laptop-is-just-usd899-an-astonishing-price-in-the-current-market-usd800-off-this-1200p-15-inch-gaming-machine-with-16gb-ddr5"
+    ]
+  },
+  {
     "id": "motorola-s-latest-android-phone-mimics-ios-fueling-the-copycat-trend-2026-11-30",
     "title": "Motorola’s Latest Android Phone Mimics iOS, Fueling the Copycat Trend",
     "description": "Motorola’s newest Android device adopts iOS‑style design, adding to the growing list of Android phones that emulate Apple’s aesthetic.",
@@ -1787,24 +1805,6 @@
     "page": "articles/motorola-unveils-edge-70-neo-a-7-000-mah-powerhouse-for-india-s-premium-market-2026-11-24.html",
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/gadgets/motorola-launches-edge-70-neo-for-premium-segment-buyers-in-india/article71737595.ece"
-    ]
-  },
-  {
-    "id": "google-expands-ai-mode-with-dive-deeper-links-to-boost-user-curiosity-2026-11-24",
-    "title": "Google Expands AI Mode with ‘Dive Deeper’ Links to Boost User Curiosity",
-    "description": "Google rolls out new ‘Dive Deeper’ links in its AI Mode, giving users more context beyond AI-generated answers.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-24",
-    "readTime": "3 min read",
-    "excerpt": "Google rolls out new ‘Dive Deeper’ links in its AI Mode, giving users more context beyond AI-generated answers.",
-    "page": "articles/google-expands-ai-mode-with-dive-deeper-links-to-boost-user-curiosity-2026-11-24.html",
-    "source_urls": [
-      "https://www.androidauthority.com/google-search-ai-mode-dive-deeper-rollout-3738609/"
     ]
   }
 ]
