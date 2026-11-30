@@ -1,5 +1,23 @@
 [
   {
+    "id": "amazon-s-cyber-monday-deals-heat-up-the-tech-shelf-2026-11-30",
+    "title": "Amazon’s Cyber Monday Deals Heat Up the Tech Shelf",
+    "description": "Amazon’s final Cyber Monday sale offers deep discounts on headphones, laptops and more, driving shoppers to grab tech bargains before the clock runs out.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-11-30",
+    "readTime": "3 min read",
+    "excerpt": "Amazon’s final Cyber Monday sale offers deep discounts on headphones, laptops and more, driving shoppers to grab tech bargains before the clock runs out.",
+    "page": "articles/amazon-s-cyber-monday-deals-heat-up-the-tech-shelf-2026-11-30.html",
+    "source_urls": [
+      "https://9to5toys.com/2026/11/30/amazon-2026-cyber-monday-sale-now-live/"
+    ]
+  },
+  {
     "id": "alienware-unveils-899-rtx-5050-gaming-laptop-shaking-up-the-mid-range-market-2026-11-30",
     "title": "Alienware Unveils $899 RTX 5050 Gaming Laptop, Shaking Up the Mid‑Range Market",
     "description": "Dell’s Alienware drops a $899 laptop with an RTX 5050 and 16GB DDR5, offering a rare mid‑range gaming machine with current‑gen Nvidia graphics.",
@@ -1787,24 +1805,6 @@
     "page": "articles/software-security-backlog-grows-as-teams-struggle-to-prioritize-fixes-2026-11-24.html",
     "source_urls": [
       "https://www.technewsworld.com/story/security-teams-falling-further-behind-on-fixing-software-flaws-180734.html?rss=1"
-    ]
-  },
-  {
-    "id": "motorola-unveils-edge-70-neo-a-7-000-mah-powerhouse-for-india-s-premium-market-2026-11-24",
-    "title": "Motorola Unveils Edge 70 Neo, a 7,000‑mAh Powerhouse for India’s Premium Market",
-    "description": "Motorola’s new Edge 70 Neo packs a massive 7,000‑mAh battery, 45W TurboPower charging and 7.5W reverse charging, targeting India’s premium smartphone buyers.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-24",
-    "readTime": "3 min read",
-    "excerpt": "Motorola’s new Edge 70 Neo packs a massive 7,000‑mAh battery, 45W TurboPower charging and 7.5W reverse charging, targeting India’s premium smartphone buyers.",
-    "page": "articles/motorola-unveils-edge-70-neo-a-7-000-mah-powerhouse-for-india-s-premium-market-2026-11-24.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/gadgets/motorola-launches-edge-70-neo-for-premium-segment-buyers-in-india/article71737595.ece"
     ]
   }
 ]
