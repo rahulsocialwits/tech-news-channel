@@ -1,5 +1,23 @@
 [
   {
+    "id": "smartphone-prices-surge-17-in-2026-laptops-and-tablets-follow-suit-2026-11-30",
+    "title": "Smartphone Prices Surge 17% in 2026, Laptops and Tablets Follow Suit",
+    "description": "In 2026, global smartphone prices jumped 17%, with laptops up 13.5% and tablets 13.3%, driven by memory shortages and supply chain pressures.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Mobile"
+    ],
+    "feature_image": "",
+    "date": "2026-11-30",
+    "readTime": "3 min read",
+    "excerpt": "In 2026, global smartphone prices jumped 17%, with laptops up 13.5% and tablets 13.3%, driven by memory shortages and supply chain pressures.",
+    "page": "articles/smartphone-prices-surge-17-in-2026-laptops-and-tablets-follow-suit-2026-11-30.html",
+    "source_urls": [
+      "https://www.thehindu.com/sci-tech/technology/smartphone-prices-surged-around-17-in-last-12-months-laptops-and-tablets-rose-135-and-133/article71753854.ece"
+    ]
+  },
+  {
     "id": "google-expands-sms-verification-to-cut-account-suspensions-2026-11-30",
     "title": "Google Expands SMS Verification to Cut Account Suspensions",
     "description": "Google is rolling out broader SMS verification to reduce accidental account suspensions after a viral suspension incident.",
@@ -1787,24 +1805,6 @@
     "page": "articles/votee-ai-and-ai-singapore-forge-partnership-to-advance-southeast-asian-language-ai-2026-11-24.html",
     "source_urls": [
       "https://indiatechnologynews.in/votee-ai-and-ai-singapore-sign-mou-to-explore-ai-research-for-southeast-asian-languages/"
-    ]
-  },
-  {
-    "id": "amazon-acquires-decart-s-ai-optimization-tech-in-7-5-b-deal-2026-11-23",
-    "title": "Amazon Acquires Decart’s AI Optimization Tech in $7.5 B Deal",
-    "description": "Amazon is buying Decart’s AI optimization technology and research team for $7.5 billion as it prepares to sell its Trainium chips.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-23",
-    "readTime": "3 min read",
-    "excerpt": "Amazon is buying Decart’s AI optimization technology and research team for $7.5 billion as it prepares to sell its Trainium chips.",
-    "page": "articles/amazon-acquires-decart-s-ai-optimization-tech-in-7-5-b-deal-2026-11-23.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/"
     ]
   }
 ]
