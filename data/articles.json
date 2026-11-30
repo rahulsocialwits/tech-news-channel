@@ -1,5 +1,23 @@
 [
   {
+    "id": "motorola-s-latest-android-phone-mimics-ios-fueling-the-copycat-trend-2026-11-30",
+    "title": "Motorola’s Latest Android Phone Mimics iOS, Fueling the Copycat Trend",
+    "description": "Motorola’s newest Android device adopts iOS‑style design, adding to the growing list of Android phones that emulate Apple’s aesthetic.",
+    "category": "Technology",
+    "labels": [
+      "Mobile",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-11-30",
+    "readTime": "3 min read",
+    "excerpt": "Motorola’s newest Android device adopts iOS‑style design, adding to the growing list of Android phones that emulate Apple’s aesthetic.",
+    "page": "articles/motorola-s-latest-android-phone-mimics-ios-fueling-the-copycat-trend-2026-11-30.html",
+    "source_urls": [
+      "https://9to5google.com/2026/11/29/android-ios-copy-motorola/"
+    ]
+  },
+  {
     "id": "gigabyte-traces-ai-server-supply-chain-to-malaysia-amid-china-scrutiny-2026-11-30",
     "title": "Gigabyte Traces AI Server Supply Chain to Malaysia Amid China Scrutiny",
     "description": "Gigabyte reveals that AI servers found in China were originally shipped to a Malaysian customer, highlighting ongoing concerns over restricted Nvidia chip exports.",
@@ -1787,24 +1805,6 @@
     "page": "articles/google-expands-ai-mode-with-dive-deeper-links-to-boost-user-curiosity-2026-11-24.html",
     "source_urls": [
       "https://www.androidauthority.com/google-search-ai-mode-dive-deeper-rollout-3738609/"
-    ]
-  },
-  {
-    "id": "google-maps-introduces-high-visibility-mode-for-safer-navigation-2026-11-24",
-    "title": "Google Maps Introduces High‑Visibility Mode for Safer Navigation",
-    "description": "Google Maps rolls out a new high‑visibility map style featuring a purple route and a distinct color palette for light and dark modes, aimed at improving safety and clarity for users.",
-    "category": "Mobile",
-    "labels": [
-      "Mobile",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-24",
-    "readTime": "3 min read",
-    "excerpt": "Google Maps rolls out a new high‑visibility map style featuring a purple route and a distinct color palette for light and dark modes, aimed at improving safety and clarity for users.",
-    "page": "articles/google-maps-introduces-high-visibility-mode-for-safer-navigation-2026-11-24.html",
-    "source_urls": [
-      "https://www.androidauthority.com/google-maps-high-visibility-mode-3738618/"
     ]
   }
 ]
