@@ -1,5 +1,27 @@
 [
   {
+    "id": "cyber-monday-tech-deals-from-espresso-machines-to-gaming-laptops-and-apple-gear-2026-11-30",
+    "title": "Cyber Monday Tech Deals: From Espresso Machines to Gaming Laptops and Apple Gear",
+    "description": "A roundup of the hottest Cyber Monday tech bargains, covering espresso machines, Xbox storage solutions, gaming laptops, mechanical keyboards, and Apple products.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-11-30",
+    "readTime": "3 min read",
+    "excerpt": "A roundup of the hottest Cyber Monday tech bargains, covering espresso machines, Xbox storage solutions, gaming laptops, mechanical keyboards, and Apple products.",
+    "page": "articles/cyber-monday-tech-deals-from-espresso-machines-to-gaming-laptops-and-apple-gear-2026-11-30.html",
+    "source_urls": [
+      "https://www.wired.com/story/cyber-monday-coffee-espresso-deals-11-30-2026/",
+      "https://www.engadget.com/2327910/how-to-free-up-storage-on-your-xbox-series-x/",
+      "https://www.tomshardware.com/laptops/gaming-laptops/best-gaming-laptop-deals-rtx-5090-5080-5060",
+      "https://www.androidauthority.com/razer-blackwidow-v4-x-deal-3741033/",
+      "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMN3ZiRGZqbHpaNFd4eG5IWEh0YWtqRGtpRGZhcmlyUmZfX19PdFVwejdpVkhPU3VmdFpPZlE3QmhVejZTSnFUeUd6NGNEdmlYTWJjZ1M3eFlOcU1XY2VkQkhENllRNWxZdWEzbWx0ckNXYWM?oc=5"
+    ]
+  },
+  {
     "id": "amazon-unveils-ai-native-docs-sheets-and-slides-to-rivals-microsoft-and-google-2026-11-30",
     "title": "Amazon Unveils AI‑Native Docs, Sheets and Slides to Rivals Microsoft and Google",
     "description": "AWS launches Quick Docs, Quick Sheets and Quick Slides, AI‑powered productivity apps that aim to compete with Microsoft Office and Google Workspace.",
@@ -1787,24 +1809,6 @@
     "page": "articles/amazon-reports-hackers-ai-agents-found-and-exploited-0-day-with-minimal-human-input-2026-11-24.html",
     "source_urls": [
       "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
-    ]
-  },
-  {
-    "id": "bluetooth-vulnerability-lets-hackers-hijack-electric-trailer-brakes-remotely-2026-11-24",
-    "title": "Bluetooth Vulnerability Lets Hackers Hijack Electric Trailer Brakes Remotely",
-    "description": "A newly discovered flaw in Elecbrakes’ Bluetooth system could allow attackers to control trailer braking force from a distance, raising serious safety concerns for electric trailers.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Cybersecurity"
-    ],
-    "feature_image": "",
-    "date": "2026-11-24",
-    "readTime": "3 min read",
-    "excerpt": "A newly discovered flaw in Elecbrakes’ Bluetooth system could allow attackers to control trailer braking force from a distance, raising serious safety concerns for electric trailers.",
-    "page": "articles/bluetooth-vulnerability-lets-hackers-hijack-electric-trailer-brakes-remotely-2026-11-24.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/cyber-security/vulnerability-could-let-hacker-hijack-electric-trailer-braking-system-remotely-via-bluetooth-apply-any-amount-of-force-remotely-elecbrakes-flaw-reverse-engineered-using-claude-patched-by-manufacturer"
     ]
   }
 ]
