@@ -1,5 +1,24 @@
 [
   {
+    "id": "ai-s-emerging-threat-to-encryption-raises-global-security-concerns-2026-11-30",
+    "title": "AI’s Emerging Threat to Encryption Raises Global Security Concerns",
+    "description": "Experts warn that a new mathematical breakthrough could make factoring large numbers easier, potentially undermining modern encryption methods.",
+    "category": "Technology",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-11-30",
+    "readTime": "3 min read",
+    "excerpt": "Experts warn that a new mathematical breakthrough could make factoring large numbers easier, potentially undermining modern encryption methods.",
+    "page": "articles/ai-s-emerging-threat-to-encryption-raises-global-security-concerns-2026-11-30.html",
+    "source_urls": [
+      "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
+    ]
+  },
+  {
     "id": "msi-crosshair-a16-hx-gaming-laptop-drops-400-in-early-black-friday-deals-2026-11-30",
     "title": "MSI Crosshair A16 HX Gaming Laptop Drops $400 in Early Black Friday Deals",
     "description": "MSI’s Crosshair A16 HX, featuring an RTX 5070 GPU and Ryzen 9 CPU, is now discounted by $400 and includes a free copy of Onimusha: The Way of the Sword.",
@@ -1790,24 +1809,6 @@
     "page": "articles/meta-integrates-muse-ai-directly-into-instagram-dms-2026-11-24.html",
     "source_urls": [
       "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/"
-    ]
-  },
-  {
-    "id": "amazon-s-7-5-b-decart-deal-signals-a-software-first-push-in-the-ai-chip-race-2026-11-24",
-    "title": "Amazon’s $7.5 B Decart Deal Signals a Software‑First Push in the AI Chip Race",
-    "description": "Amazon has announced a $7.5 billion acquisition of Decart, a software company that optimizes AI workloads, as part of its strategy to improve the efficiency of its Trainium chips.",
-    "category": "Technology",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-24",
-    "readTime": "3 min read",
-    "excerpt": "Amazon has announced a $7.5 billion acquisition of Decart, a software company that optimizes AI workloads, as part of its strategy to improve the efficiency of its Trainium chips.",
-    "page": "articles/amazon-s-7-5-b-decart-deal-signals-a-software-first-push-in-the-ai-chip-race-2026-11-24.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/"
     ]
   }
 ]
