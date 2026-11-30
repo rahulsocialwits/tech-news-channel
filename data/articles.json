@@ -1,5 +1,22 @@
 [
   {
+    "id": "india-s-5g-rollout-poised-to-reach-1-2-billion-subscribers-by-2032-2026-11-30",
+    "title": "India’s 5G Rollout Poised to Reach 1.2 Billion Subscribers by 2032",
+    "description": "India is on track to double its 5G subscriber base to 1.2 billion by 2032, driving a projected 77 GB of data usage per user.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-11-30",
+    "readTime": "3 min read",
+    "excerpt": "India is on track to double its 5G subscriber base to 1.2 billion by 2032, driving a projected 77 GB of data usage per user.",
+    "page": "articles/india-s-5g-rollout-poised-to-reach-1-2-billion-subscribers-by-2032-2026-11-30.html",
+    "source_urls": [
+      "https://www.thehindu.com/sci-tech/technology/indias-5g-subscriptions-to-hit-12-billion-and-data-usage-to-reach-77-gb-by-2032/article71760636.ece"
+    ]
+  },
+  {
     "id": "cyber-monday-tech-deals-from-espresso-machines-to-gaming-laptops-and-apple-gear-2026-11-30",
     "title": "Cyber Monday Tech Deals: From Espresso Machines to Gaming Laptops and Apple Gear",
     "description": "A roundup of the hottest Cyber Monday tech bargains, covering espresso machines, Xbox storage solutions, gaming laptops, mechanical keyboards, and Apple products.",
@@ -1791,24 +1808,6 @@
     "page": "articles/apple-unveils-homeview-the-wall-mounted-smart-home-dashboard-that-could-replace-your-phone-2026-11-24.html",
     "source_urls": [
       "https://www.xda-developers.com/apples-homeview-makes-wall-mounted-smart-home-dashboard-worth-having/"
-    ]
-  },
-  {
-    "id": "amazon-reports-hackers-ai-agents-found-and-exploited-0-day-with-minimal-human-input-2026-11-24",
-    "title": "Amazon Reports Hackers’ AI Agents Found and Exploited 0‑Day with Minimal Human Input",
-    "description": "Amazon says attackers used its Cairn AI framework to discover and exploit a zero‑day vulnerability, highlighting the dual use of AI in cybersecurity.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-24",
-    "readTime": "3 min read",
-    "excerpt": "Amazon says attackers used its Cairn AI framework to discover and exploit a zero‑day vulnerability, highlighting the dual use of AI in cybersecurity.",
-    "page": "articles/amazon-reports-hackers-ai-agents-found-and-exploited-0-day-with-minimal-human-input-2026-11-24.html",
-    "source_urls": [
-      "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
     ]
   }
 ]
