@@ -1,5 +1,23 @@
 [
   {
+    "id": "safari-s-battery-friendly-edge-how-a-browser-switch-can-add-hours-to-your-macbook-2026-12-01",
+    "title": "Safari’s Battery‑Friendly Edge: How a Browser Switch Can Add Hours to Your MacBook",
+    "description": "Apple’s Safari browser is proven to be kinder to MacBook batteries than Chrome, offering users a simple way to extend battery life during heavy usage.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-01",
+    "readTime": "3 min read",
+    "excerpt": "Apple’s Safari browser is proven to be kinder to MacBook batteries than Chrome, offering users a simple way to extend battery life during heavy usage.",
+    "page": "articles/safari-s-battery-friendly-edge-how-a-browser-switch-can-add-hours-to-your-macbook-2026-12-01.html",
+    "source_urls": [
+      "https://www.engadget.com/2328320/add-hours-macbook-battery-life-safari-switch/"
+    ]
+  },
+  {
     "id": "allstate-s-second-week-outage-highlights-the-fragility-of-modern-insurance-tech-2026-12-01",
     "title": "Allstate’s Second‑Week Outage Highlights the Fragility of Modern Insurance Tech",
     "description": "After a week of service disruptions, Allstate’s cloud‑based systems are slowly returning to life, exposing gaps in the insurer’s digital resilience.",
@@ -1789,24 +1807,6 @@
     "page": "articles/enterprise-ai-shifts-focus-from-generative-models-to-contextual-intelligence-2026-11-25.html",
     "source_urls": [
       "https://indiatechnologynews.in/enterprise-ai-moves-beyond-generative-ai-as-businesses-look-towards-contextual-intelligence/"
-    ]
-  },
-  {
-    "id": "data-centers-power-up-with-natural-gas-a-new-trend-in-sustainable-cloud-infrastructure-2026-11-25",
-    "title": "Data Centers Power Up with Natural Gas: A New Trend in Sustainable Cloud Infrastructure",
-    "description": "Data centers are increasingly installing natural gas power plants to meet growing energy demands and reduce carbon footprints.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-25",
-    "readTime": "3 min read",
-    "excerpt": "Data centers are increasingly installing natural gas power plants to meet growing energy demands and reduce carbon footprints.",
-    "page": "articles/data-centers-power-up-with-natural-gas-a-new-trend-in-sustainable-cloud-infrastructure-2026-11-25.html",
-    "source_urls": [
-      "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/"
     ]
   }
 ]
