@@ -1,5 +1,23 @@
 [
   {
+    "id": "edge-data-centers-rise-as-ai-processing-demands-grow-2026-12-01",
+    "title": "Edge Data Centers Rise as AI Processing Demands Grow",
+    "description": "Edge data centers are expanding to meet the low‑latency needs of AI workloads, moving processing closer to data sources across factories and repurposed buildings.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-01",
+    "readTime": "3 min read",
+    "excerpt": "Edge data centers are expanding to meet the low‑latency needs of AI workloads, moving processing closer to data sources across factories and repurposed buildings.",
+    "page": "articles/edge-data-centers-rise-as-ai-processing-demands-grow-2026-12-01.html",
+    "source_urls": [
+      "https://www.technewsworld.com/story/ai-processing-fuels-demand-for-edge-data-centers-180744.html?rss=1"
+    ]
+  },
+  {
     "id": "ai-s-emerging-threat-to-encryption-raises-global-security-concerns-2026-11-30",
     "title": "AI’s Emerging Threat to Encryption Raises Global Security Concerns",
     "description": "Experts warn that a new mathematical breakthrough could make factoring large numbers easier, potentially undermining modern encryption methods.",
@@ -1791,24 +1809,6 @@
     "page": "articles/enterprise-networks-brace-for-ai-driven-traffic-surge-2026-11-24.html",
     "source_urls": [
       "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
-    ]
-  },
-  {
-    "id": "meta-integrates-muse-ai-directly-into-instagram-dms-2026-11-24",
-    "title": "Meta Integrates Muse AI Directly Into Instagram DMs",
-    "description": "Meta launches Muse AI inside Instagram Direct, eliminating the need to switch apps for AI interactions.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-24",
-    "readTime": "3 min read",
-    "excerpt": "Meta launches Muse AI inside Instagram Direct, eliminating the need to switch apps for AI interactions.",
-    "page": "articles/meta-integrates-muse-ai-directly-into-instagram-dms-2026-11-24.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/"
     ]
   }
 ]
