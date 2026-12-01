@@ -1,5 +1,23 @@
 [
   {
+    "id": "threads-adds-community-proposals-and-voting-to-let-users-shape-their-own-content-2026-12-01",
+    "title": "Threads Adds Community Proposals and Voting to Let Users Shape Their Own Content",
+    "description": "Meta’s Threads platform now lets users suggest and vote on new communities, giving them more control over the algorithmic feed.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-01",
+    "readTime": "3 min read",
+    "excerpt": "Meta’s Threads platform now lets users suggest and vote on new communities, giving them more control over the algorithmic feed.",
+    "page": "articles/threads-adds-community-proposals-and-voting-to-let-users-shape-their-own-content-2026-12-01.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/"
+    ]
+  },
+  {
     "id": "google-unveils-favorites-feature-to-boost-your-preferred-sites-in-search-and-discover-2026-12-01",
     "title": "Google Unveils Favorites Feature to Boost Your Preferred Sites in Search and Discover",
     "description": "Google’s new Favorites tool lets users pin favorite websites so they appear higher in Search results and on Discover, enhancing personalized browsing.",
@@ -1789,24 +1807,6 @@
     "page": "articles/u-s-lawmakers-question-faa-s-rapid-rollout-of-unproven-aviation-ai-tool-2026-11-25.html",
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/us-lawmakers-raise-alarm-at-faa-decision-to-deploy-aviation-ai-tool-nationally/article71740981.ece"
-    ]
-  },
-  {
-    "id": "whatsapp-tests-sound-enabled-stickers-in-public-beta-2026-11-25",
-    "title": "WhatsApp Tests Sound‑Enabled Stickers in Public Beta",
-    "description": "WhatsApp is experimenting with stickers that play audio clips, adding a new layer of interactivity to its messaging platform.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-25",
-    "readTime": "3 min read",
-    "excerpt": "WhatsApp is experimenting with stickers that play audio clips, adding a new layer of interactivity to its messaging platform.",
-    "page": "articles/whatsapp-tests-sound-enabled-stickers-in-public-beta-2026-11-25.html",
-    "source_urls": [
-      "https://www.engadget.com/2327763/whatsapp-is-testing-stickers-with-sound/"
     ]
   }
 ]
