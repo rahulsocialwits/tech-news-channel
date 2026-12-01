@@ -1,5 +1,22 @@
 [
   {
+    "id": "allstate-s-second-week-outage-highlights-the-fragility-of-modern-insurance-tech-2026-12-01",
+    "title": "Allstate’s Second‑Week Outage Highlights the Fragility of Modern Insurance Tech",
+    "description": "After a week of service disruptions, Allstate’s cloud‑based systems are slowly returning to life, exposing gaps in the insurer’s digital resilience.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-01",
+    "readTime": "3 min read",
+    "excerpt": "After a week of service disruptions, Allstate’s cloud‑based systems are slowly returning to life, exposing gaps in the insurer’s digital resilience.",
+    "page": "articles/allstate-s-second-week-outage-highlights-the-fragility-of-modern-insurance-tech-2026-12-01.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/"
+    ]
+  },
+  {
     "id": "vmware-migration-cuts-romanoff-renovations-it-costs-by-40-2026-12-01",
     "title": "VMware Migration Cuts Romanoff Renovations IT Costs by 40%",
     "description": "Romanoff Renovations slashed IT expenses by 40% after moving to VMware, boosting accounting efficiency.",
@@ -1790,25 +1807,6 @@
     "page": "articles/data-centers-power-up-with-natural-gas-a-new-trend-in-sustainable-cloud-infrastructure-2026-11-25.html",
     "source_urls": [
       "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/"
-    ]
-  },
-  {
-    "id": "nvidia-s-ceo-return-sparks-debate-over-ai-chip-security-2026-11-25",
-    "title": "Nvidia’s CEO Return Sparks Debate Over AI Chip Security",
-    "description": "Jensen Huang’s return to Nvidia’s board raises concerns about the company’s role in national security and the spread of advanced AI chips to adversaries.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-25",
-    "readTime": "3 min read",
-    "excerpt": "Jensen Huang’s return to Nvidia’s board raises concerns about the company’s role in national security and the spread of advanced AI chips to adversaries.",
-    "page": "articles/nvidia-s-ceo-return-sparks-debate-over-ai-chip-security-2026-11-25.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-      "https://www.wired.com/story/jensen-huang-nvidia-us-national-security-risks/"
     ]
   }
 ]
