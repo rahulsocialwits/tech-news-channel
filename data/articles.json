@@ -1,5 +1,23 @@
 [
   {
+    "id": "vmware-migration-cuts-romanoff-renovations-it-costs-by-40-2026-12-01",
+    "title": "VMware Migration Cuts Romanoff Renovations IT Costs by 40%",
+    "description": "Romanoff Renovations slashed IT expenses by 40% after moving to VMware, boosting accounting efficiency.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-01",
+    "readTime": "3 min read",
+    "excerpt": "Romanoff Renovations slashed IT expenses by 40% after moving to VMware, boosting accounting efficiency.",
+    "page": "articles/vmware-migration-cuts-romanoff-renovations-it-costs-by-40-2026-12-01.html",
+    "source_urls": [
+      "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/"
+    ]
+  },
+  {
     "id": "edge-data-centers-rise-as-ai-processing-demands-grow-2026-12-01",
     "title": "Edge Data Centers Rise as AI Processing Demands Grow",
     "description": "Edge data centers are expanding to meet the low‑latency needs of AI workloads, moving processing closer to data sources across factories and repurposed buildings.",
@@ -1791,24 +1809,6 @@
     "source_urls": [
       "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
       "https://www.wired.com/story/jensen-huang-nvidia-us-national-security-risks/"
-    ]
-  },
-  {
-    "id": "enterprise-networks-brace-for-ai-driven-traffic-surge-2026-11-24",
-    "title": "Enterprise Networks Brace for AI‑Driven Traffic Surge",
-    "description": "Enterprise networks face a 450% traffic spike as AI agents replace human tasks, prompting a push for AI‑enabled network modernization.",
-    "category": "Technology",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-24",
-    "readTime": "3 min read",
-    "excerpt": "Enterprise networks face a 450% traffic spike as AI agents replace human tasks, prompting a push for AI‑enabled network modernization.",
-    "page": "articles/enterprise-networks-brace-for-ai-driven-traffic-surge-2026-11-24.html",
-    "source_urls": [
-      "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
     ]
   }
 ]
