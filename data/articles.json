@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts-2026-12-01",
+    "title": "Google Fixes Authenticator Bug That Locked iPhone Users Out of Their Accounts",
+    "description": "Google resolves critical Authenticator app issue that prevented iPhone users from accessing their accounts, restoring two‑factor authentication functionality.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-01",
+    "readTime": "3 min read",
+    "excerpt": "Google resolves critical Authenticator app issue that prevented iPhone users from accessing their accounts, restoring two‑factor authentication functionality.",
+    "page": "articles/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts-2026-12-01.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/"
+    ]
+  },
+  {
     "id": "ugreen-s-nexode-air-65w-gan-charger-hits-40-off-after-black-friday-2026-12-01",
     "title": "UGREEN’s Nexode Air 65W GaN Charger Hits 40% Off After Black Friday",
     "description": "UGREEN’s pocket‑sized 65W GaN charger is now 40% cheaper, offering fast charging for laptops, tablets and phones.",
@@ -1789,24 +1807,6 @@
     "source_urls": [
       "https://www.engadget.com/2328122/nothings-ear-note-is-a-pair-of-earbuds-with-built-in-ai-notetaking/",
       "https://www.androidauthority.com/nothing-ear-note-earbuds-ai-recorder-teaser-video-3739402/"
-    ]
-  },
-  {
-    "id": "todoist-data-breach-6-of-customers-details-stolen-2026-11-25",
-    "title": "Todoist Data Breach: 6% of Customers’ Details Stolen",
-    "description": "Todoist confirms a data breach that exposed email IDs, password hashes and account creation dates for 6% of its users.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-25",
-    "readTime": "3 min read",
-    "excerpt": "Todoist confirms a data breach that exposed email IDs, password hashes and account creation dates for 6% of its users.",
-    "page": "articles/todoist-data-breach-6-of-customers-details-stolen-2026-11-25.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/11/25/todoist-confirms-6-of-customers-details-were-stolen-in-data-breach/"
     ]
   }
 ]
