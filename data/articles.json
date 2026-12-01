@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-tightens-antigravity-terms-to-protect-users-from-account-bans-2026-12-01",
+    "title": "Google Tightens Antigravity Terms to Protect Users From Account Bans",
+    "description": "Google updates Antigravity policy to separate account bans from service restrictions, giving developers more flexibility.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-01",
+    "readTime": "3 min read",
+    "excerpt": "Google updates Antigravity policy to separate account bans from service restrictions, giving developers more flexibility.",
+    "page": "articles/google-tightens-antigravity-terms-to-protect-users-from-account-bans-2026-12-01.html",
+    "source_urls": [
+      "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/"
+    ]
+  },
+  {
     "id": "security-teams-struggle-to-keep-pace-with-software-vulnerability-backlog-2026-12-01",
     "title": "Security Teams Struggle to Keep Pace with Software Vulnerability Backlog",
     "description": "A growing backlog of software security findings is leaving teams scrambling to prioritize fixes, according to a recent report.",
@@ -1789,24 +1807,6 @@
     "page": "articles/microsoft-s-21-hour-code-red-outage-highlights-cloud-reliability-risks-2026-11-25.html",
     "source_urls": [
       "https://indianexpress.com/article/technology/tech-news-technology/microsoft-code-red-after-major-outage-what-it-means-10977435/"
-    ]
-  },
-  {
-    "id": "google-messages-adds-gemini-tasks-for-smart-delivery-and-price-alerts-2026-11-25",
-    "title": "Google Messages Adds Gemini Tasks for Smart Delivery and Price Alerts",
-    "description": "Google Messages now integrates Gemini Tasks to provide real‑time delivery updates and price alerts directly in the chat interface.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-25",
-    "readTime": "3 min read",
-    "excerpt": "Google Messages now integrates Gemini Tasks to provide real‑time delivery updates and price alerts directly in the chat interface.",
-    "page": "articles/google-messages-adds-gemini-tasks-for-smart-delivery-and-price-alerts-2026-11-25.html",
-    "source_urls": [
-      "https://www.androidauthority.com/google-messages-gemini-tasks-3739189/"
     ]
   }
 ]
