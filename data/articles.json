@@ -1,5 +1,23 @@
 [
   {
+    "id": "anthropic-unveils-quantum-resistant-cryptography-breakthrough-2026-12-01",
+    "title": "Anthropic Unveils Quantum‑Resistant Cryptography Breakthrough",
+    "description": "Anthropic’s new encryption technique could safeguard AI models against future quantum attacks.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-01",
+    "readTime": "3 min read",
+    "excerpt": "Anthropic’s new encryption technique could safeguard AI models against future quantum attacks.",
+    "page": "articles/anthropic-unveils-quantum-resistant-cryptography-breakthrough-2026-12-01.html",
+    "source_urls": [
+      "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+    ]
+  },
+  {
     "id": "ikea-unveils-the-kulturell-a-20-watt-speaker-that-flips-dims-and-stares-back-2026-12-01",
     "title": "IKEA Unveils the Kulturell: A 20‑Watt Speaker That Flips, Dims, and Stares Back",
     "description": "IKEA’s new Kulturell speaker combines playful design with practical audio, offering a 20‑watt, dimmable, flip‑up speaker that can be set upright or flat.",
@@ -1789,24 +1807,6 @@
     "page": "articles/anthropic-enables-standalone-desktop-apps-from-ai-artifacts-2026-11-25.html",
     "source_urls": [
       "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-artifacts-install-as-app-desktop-10977812/"
-    ]
-  },
-  {
-    "id": "gemini-notebook-adds-time-sensitive-flashcards-to-boost-study-efficiency-2026-11-25",
-    "title": "Gemini Notebook Adds Time‑Sensitive Flashcards to Boost Study Efficiency",
-    "description": "Gemini Notebook’s new flashcard features give users better timing control, helping students study more effectively.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-25",
-    "readTime": "3 min read",
-    "excerpt": "Gemini Notebook’s new flashcard features give users better timing control, helping students study more effectively.",
-    "page": "articles/gemini-notebook-adds-time-sensitive-flashcards-to-boost-study-efficiency-2026-11-25.html",
-    "source_urls": [
-      "https://www.androidauthority.com/gemini-notebook-flashcards-3739247/"
     ]
   }
 ]
