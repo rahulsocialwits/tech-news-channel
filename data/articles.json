@@ -1,5 +1,23 @@
 [
   {
+    "id": "lenovo-s-idea-tab-pro-slashes-price-to-299-99-adds-144hz-display-for-media-fans-2026-12-01",
+    "title": "Lenovo’s Idea Tab Pro Slashes Price to $299.99, Adds 144Hz Display for Media Fans",
+    "description": "Lenovo’s new Idea Tab Pro tablet drops to $299.99 and now sports a 144Hz screen, boosting its appeal for media consumption and gaming.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-01",
+    "readTime": "3 min read",
+    "excerpt": "Lenovo’s new Idea Tab Pro tablet drops to $299.99 and now sports a 144Hz screen, boosting its appeal for media consumption and gaming.",
+    "page": "articles/lenovo-s-idea-tab-pro-slashes-price-to-299-99-adds-144hz-display-for-media-fans-2026-12-01.html",
+    "source_urls": [
+      "https://www.xda-developers.com/lenovos-idea-tab-pro-drops-to-just-29999-win-for-media/"
+    ]
+  },
+  {
     "id": "safari-s-battery-friendly-edge-how-a-browser-switch-can-add-hours-to-your-macbook-2026-12-01",
     "title": "Safari’s Battery‑Friendly Edge: How a Browser Switch Can Add Hours to Your MacBook",
     "description": "Apple’s Safari browser is proven to be kinder to MacBook batteries than Chrome, offering users a simple way to extend battery life during heavy usage.",
@@ -1789,24 +1807,6 @@
     "page": "articles/alteryx-unveils-vura-governance-to-boost-enterprise-ai-trust-2026-11-25.html",
     "source_urls": [
       "https://indiatechnologynews.in/alteryx-strengthens-enterprises-ai-trust-with-vura-governance/"
-    ]
-  },
-  {
-    "id": "enterprise-ai-shifts-focus-from-generative-models-to-contextual-intelligence-2026-11-25",
-    "title": "Enterprise AI Shifts Focus From Generative Models to Contextual Intelligence",
-    "description": "Businesses are moving beyond generative AI toward specialized, multilingual models that understand context and corporate knowledge.",
-    "category": "Technology",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-25",
-    "readTime": "3 min read",
-    "excerpt": "Businesses are moving beyond generative AI toward specialized, multilingual models that understand context and corporate knowledge.",
-    "page": "articles/enterprise-ai-shifts-focus-from-generative-models-to-contextual-intelligence-2026-11-25.html",
-    "source_urls": [
-      "https://indiatechnologynews.in/enterprise-ai-moves-beyond-generative-ai-as-businesses-look-towards-contextual-intelligence/"
     ]
   }
 ]
