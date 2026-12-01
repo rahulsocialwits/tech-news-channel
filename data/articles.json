@@ -1,5 +1,23 @@
 [
   {
+    "id": "enterprise-networks-brace-for-ai-driven-traffic-surge-2026-12-01",
+    "title": "Enterprise Networks Brace for AI‑Driven Traffic Surge",
+    "description": "Companies face a 450% spike in network traffic as AI agents replace human tasks, prompting a push for smarter network infrastructure.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Software"
+    ],
+    "feature_image": "",
+    "date": "2026-12-01",
+    "readTime": "3 min read",
+    "excerpt": "Companies face a 450% spike in network traffic as AI agents replace human tasks, prompting a push for smarter network infrastructure.",
+    "page": "articles/enterprise-networks-brace-for-ai-driven-traffic-surge-2026-12-01.html",
+    "source_urls": [
+      "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+    ]
+  },
+  {
     "id": "nvidia-s-kyber-galaxy-gpus-gear-up-for-elon-musk-s-orbital-ai-data-centers-2026-12-01",
     "title": "NVIDIA’s Kyber Galaxy GPUs Gear Up for Elon Musk’s Orbital AI Data Centers",
     "description": "NVIDIA is building specialized GPUs for Elon Musk’s planned space‑based AI data centers, despite skepticism about the project’s feasibility.",
@@ -1789,24 +1807,6 @@
     "page": "articles/google-maps-adds-motorcycle-specific-navigation-to-android-auto-2026-11-25.html",
     "source_urls": [
       "https://9to5google.com/2026/11/25/google-maps-android-auto-motorcycle-navigation-routes/"
-    ]
-  },
-  {
-    "id": "india-calls-for-inclusive-ai-governance-amid-rising-military-use-2026-11-25",
-    "title": "India Calls for Inclusive AI Governance Amid Rising Military Use",
-    "description": "India urges global cooperation on AI governance, warning against strategic one‑upmanship in military and intelligence applications.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-25",
-    "readTime": "3 min read",
-    "excerpt": "India urges global cooperation on AI governance, warning against strategic one‑upmanship in military and intelligence applications.",
-    "page": "articles/india-calls-for-inclusive-ai-governance-amid-rising-military-use-2026-11-25.html",
-    "source_urls": [
-      "https://www.thehindu.com/news/national/india-warns-against-using-tech-for-strategic-one-upmanship-calls-for-inclusive-ai-governance/article71741155.ece"
     ]
   }
 ]
