@@ -1,5 +1,23 @@
 [
   {
+    "id": "ikea-unveils-the-kulturell-a-20-watt-speaker-that-flips-dims-and-stares-back-2026-12-01",
+    "title": "IKEA Unveils the Kulturell: A 20‑Watt Speaker That Flips, Dims, and Stares Back",
+    "description": "IKEA’s new Kulturell speaker combines playful design with practical audio, offering a 20‑watt, dimmable, flip‑up speaker that can be set upright or flat.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-01",
+    "readTime": "3 min read",
+    "excerpt": "IKEA’s new Kulturell speaker combines playful design with practical audio, offering a 20‑watt, dimmable, flip‑up speaker that can be set upright or flat.",
+    "page": "articles/ikea-unveils-the-kulturell-a-20-watt-speaker-that-flips-dims-and-stares-back-2026-12-01.html",
+    "source_urls": [
+      "https://www.wired.com/story/ikea-flips-out-with-a-new-bendy-kulturell-speaker/"
+    ]
+  },
+  {
     "id": "google-tightens-antigravity-terms-to-protect-users-from-account-bans-2026-12-01",
     "title": "Google Tightens Antigravity Terms to Protect Users From Account Bans",
     "description": "Google updates Antigravity policy to separate account bans from service restrictions, giving developers more flexibility.",
@@ -1789,24 +1807,6 @@
     "page": "articles/gemini-notebook-adds-time-sensitive-flashcards-to-boost-study-efficiency-2026-11-25.html",
     "source_urls": [
       "https://www.androidauthority.com/gemini-notebook-flashcards-3739247/"
-    ]
-  },
-  {
-    "id": "microsoft-s-21-hour-code-red-outage-highlights-cloud-reliability-risks-2026-11-25",
-    "title": "Microsoft’s 21‑Hour ‘Code Red’ Outage Highlights Cloud Reliability Risks",
-    "description": "Microsoft’s internal Code Red alert after a 21‑hour outage underscores the importance of robust incident response in cloud services.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Cloud"
-    ],
-    "feature_image": "",
-    "date": "2026-11-25",
-    "readTime": "3 min read",
-    "excerpt": "Microsoft’s internal Code Red alert after a 21‑hour outage underscores the importance of robust incident response in cloud services.",
-    "page": "articles/microsoft-s-21-hour-code-red-outage-highlights-cloud-reliability-risks-2026-11-25.html",
-    "source_urls": [
-      "https://indianexpress.com/article/technology/tech-news-technology/microsoft-code-red-after-major-outage-what-it-means-10977435/"
     ]
   }
 ]
