@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-unveils-favorites-feature-to-boost-your-preferred-sites-in-search-and-discover-2026-12-01",
+    "title": "Google Unveils Favorites Feature to Boost Your Preferred Sites in Search and Discover",
+    "description": "Google’s new Favorites tool lets users pin favorite websites so they appear higher in Search results and on Discover, enhancing personalized browsing.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-01",
+    "readTime": "3 min read",
+    "excerpt": "Google’s new Favorites tool lets users pin favorite websites so they appear higher in Search results and on Discover, enhancing personalized browsing.",
+    "page": "articles/google-unveils-favorites-feature-to-boost-your-preferred-sites-in-search-and-discover-2026-12-01.html",
+    "source_urls": [
+      "https://www.androidauthority.com/google-preferred-sources-discover-favorites-3741582/"
+    ]
+  },
+  {
     "id": "enterprise-networks-brace-for-ai-driven-traffic-surge-2026-12-01",
     "title": "Enterprise Networks Brace for AI‑Driven Traffic Surge",
     "description": "Companies face a 450% spike in network traffic as AI agents replace human tasks, prompting a push for smarter network infrastructure.",
@@ -1789,24 +1807,6 @@
     "page": "articles/whatsapp-tests-sound-enabled-stickers-in-public-beta-2026-11-25.html",
     "source_urls": [
       "https://www.engadget.com/2327763/whatsapp-is-testing-stickers-with-sound/"
-    ]
-  },
-  {
-    "id": "google-maps-adds-motorcycle-specific-navigation-to-android-auto-2026-11-25",
-    "title": "Google Maps Adds Motorcycle‑Specific Navigation to Android Auto",
-    "description": "Google Maps rolls out new Android Auto feature that tailors routes for motorcyclists, improving safety and convenience on the road.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-25",
-    "readTime": "3 min read",
-    "excerpt": "Google Maps rolls out new Android Auto feature that tailors routes for motorcyclists, improving safety and convenience on the road.",
-    "page": "articles/google-maps-adds-motorcycle-specific-navigation-to-android-auto-2026-11-25.html",
-    "source_urls": [
-      "https://9to5google.com/2026/11/25/google-maps-android-auto-motorcycle-navigation-routes/"
     ]
   }
 ]
