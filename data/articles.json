@@ -1,5 +1,23 @@
 [
   {
+    "id": "nvidia-s-kyber-galaxy-gpus-gear-up-for-elon-musk-s-orbital-ai-data-centers-2026-12-01",
+    "title": "NVIDIA’s Kyber Galaxy GPUs Gear Up for Elon Musk’s Orbital AI Data Centers",
+    "description": "NVIDIA is building specialized GPUs for Elon Musk’s planned space‑based AI data centers, despite skepticism about the project’s feasibility.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-01",
+    "readTime": "3 min read",
+    "excerpt": "NVIDIA is building specialized GPUs for Elon Musk’s planned space‑based AI data centers, despite skepticism about the project’s feasibility.",
+    "page": "articles/nvidia-s-kyber-galaxy-gpus-gear-up-for-elon-musk-s-orbital-ai-data-centers-2026-12-01.html",
+    "source_urls": [
+      "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/"
+    ]
+  },
+  {
     "id": "anthropic-unveils-quantum-resistant-cryptography-breakthrough-2026-12-01",
     "title": "Anthropic Unveils Quantum‑Resistant Cryptography Breakthrough",
     "description": "Anthropic’s new encryption technique could safeguard AI models against future quantum attacks.",
@@ -1789,24 +1807,6 @@
     "page": "articles/india-calls-for-inclusive-ai-governance-amid-rising-military-use-2026-11-25.html",
     "source_urls": [
       "https://www.thehindu.com/news/national/india-warns-against-using-tech-for-strategic-one-upmanship-calls-for-inclusive-ai-governance/article71741155.ece"
-    ]
-  },
-  {
-    "id": "anthropic-enables-standalone-desktop-apps-from-ai-artifacts-2026-11-25",
-    "title": "Anthropic Enables Standalone Desktop Apps from AI Artifacts",
-    "description": "Anthropic now lets users download AI artifacts as standalone applications for Mac and Windows, expanding the usability of its generative models.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-25",
-    "readTime": "3 min read",
-    "excerpt": "Anthropic now lets users download AI artifacts as standalone applications for Mac and Windows, expanding the usability of its generative models.",
-    "page": "articles/anthropic-enables-standalone-desktop-apps-from-ai-artifacts-2026-11-25.html",
-    "source_urls": [
-      "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-artifacts-install-as-app-desktop-10977812/"
     ]
   }
 ]
