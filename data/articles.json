@@ -1,5 +1,23 @@
 [
   {
+    "id": "security-teams-struggle-to-keep-pace-with-software-vulnerability-backlog-2026-12-01",
+    "title": "Security Teams Struggle to Keep Pace with Software Vulnerability Backlog",
+    "description": "A growing backlog of software security findings is leaving teams scrambling to prioritize fixes, according to a recent report.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-01",
+    "readTime": "3 min read",
+    "excerpt": "A growing backlog of software security findings is leaving teams scrambling to prioritize fixes, according to a recent report.",
+    "page": "articles/security-teams-struggle-to-keep-pace-with-software-vulnerability-backlog-2026-12-01.html",
+    "source_urls": [
+      "https://www.technewsworld.com/story/security-teams-falling-further-behind-on-fixing-software-flaws-180734.html?rss=1"
+    ]
+  },
+  {
     "id": "loop-earplugs-offer-25-off-on-quiet-2-and-gift-sets-for-better-sleep-and-focus-2026-12-01",
     "title": "Loop Earplugs Offer 25% Off on Quiet 2 and Gift Sets for Better Sleep and Focus",
     "description": "Loop Earplugs are now available with a 25% discount on Quiet 2 and popular gift sets, boosting comfort and sleep quality.",
@@ -1789,24 +1807,6 @@
     "page": "articles/google-messages-adds-gemini-tasks-for-smart-delivery-and-price-alerts-2026-11-25.html",
     "source_urls": [
       "https://www.androidauthority.com/google-messages-gemini-tasks-3739189/"
-    ]
-  },
-  {
-    "id": "us-doj-launches-largest-anti-scam-operation-seizing-14-000-devices-and-17-billion-in-illic-2026-11-25",
-    "title": "US DOJ Launches Largest Anti‑Scam Operation, Seizing 14,000 Devices and $17 Billion in Illicit Funds",
-    "description": "The Department of Justice announced a record anti‑scam crackdown that recovered more than $8 billion in victim losses and charged over 800 defendants.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Cybersecurity"
-    ],
-    "feature_image": "",
-    "date": "2026-11-25",
-    "readTime": "3 min read",
-    "excerpt": "The Department of Justice announced a record anti‑scam crackdown that recovered more than $8 billion in victim losses and charged over 800 defendants.",
-    "page": "articles/us-doj-launches-largest-anti-scam-operation-seizing-14-000-devices-and-17-billion-in-illic-2026-11-25.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/cyber-security/us-doj-touts-largest-ever-crackdown-on-scammers-across-the-globe-as-it-seizes-14-000-devices-and-usd17-billion-in-illicit-funds-operation-results-in-800-defendants-and-frees-2-200-forced-laborers"
     ]
   }
 ]
