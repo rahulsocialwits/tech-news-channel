@@ -1,5 +1,23 @@
 [
   {
+    "id": "android-s-new-voice-broadcasting-feature-brings-accessibility-to-noisy-public-spaces-2026-12-02",
+    "title": "Android’s New Voice Broadcasting Feature Brings Accessibility to Noisy Public Spaces",
+    "description": "Google’s expanded Auracast support lets Android users stream announcements and muted TV audio in loud environments.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-02",
+    "readTime": "3 min read",
+    "excerpt": "Google’s expanded Auracast support lets Android users stream announcements and muted TV audio in loud environments.",
+    "page": "articles/android-s-new-voice-broadcasting-feature-brings-accessibility-to-noisy-public-spaces-2026-12-02.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/"
+    ]
+  },
+  {
     "id": "openai-expands-chatgpt-dots-to-europe-adding-new-capabilities-2026-12-02",
     "title": "OpenAI Expands ChatGPT Dots to Europe, Adding New Capabilities",
     "description": "OpenAI rolls out its Dots AI agents to users in Europe, the UK, and Switzerland, bringing enhanced features to the ChatGPT platform.",
@@ -1792,24 +1810,6 @@
     "page": "articles/apple-homeview-a-smart-display-that-s-still-a-step-behind-2026-11-26.html",
     "source_urls": [
       "https://www.technewsworld.com/story/apples-homeview-looks-right-at-home-id-still-wait-to-buy-one-180736.html?rss=1"
-    ]
-  },
-  {
-    "id": "edovia-s-screens-app-turns-iphone-duo-into-a-mini-macbook-2026-11-26",
-    "title": "Edovia’s Screens App Turns iPhone Duo Into a Mini MacBook",
-    "description": "Edovia’s new Laptop Mode lets iPhone Duo users control a MacBook from their phone, turning the Duo into a portable remote desktop.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Software"
-    ],
-    "feature_image": "",
-    "date": "2026-11-26",
-    "readTime": "3 min read",
-    "excerpt": "Edovia’s new Laptop Mode lets iPhone Duo users control a MacBook from their phone, turning the Duo into a portable remote desktop.",
-    "page": "articles/edovia-s-screens-app-turns-iphone-duo-into-a-mini-macbook-2026-11-26.html",
-    "source_urls": [
-      "https://www.engadget.com/2329115/the-screens-app-will-let-you-turn-your-iphone-duo-into-an-itty-bitty-macbook/"
     ]
   }
 ]
