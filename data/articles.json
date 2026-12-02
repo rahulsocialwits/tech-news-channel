@@ -1,5 +1,24 @@
 [
   {
+    "id": "aws-re-invent-2026-unveils-custom-ai-chips-and-new-models-2026-12-02",
+    "title": "AWS re:Invent 2026 Unveils Custom AI Chips and New Models",
+    "description": "AWS announced a suite of new AI models and custom chips at re:Invent 2026, signaling a push toward specialized hardware for machine learning workloads.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-02",
+    "readTime": "3 min read",
+    "excerpt": "AWS announced a suite of new AI models and custom chips at re:Invent 2026, signaling a push toward specialized hardware for machine learning workloads.",
+    "page": "articles/aws-re-invent-2026-unveils-custom-ai-chips-and-new-models-2026-12-02.html",
+    "source_urls": [
+      "https://indianexpress.com/article/technology/artificial-intelligence/aws-reinvent-2026-from-new-ai-models-to-custom-chips-a-look-at-key-announcements-10987447/",
+      "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
+    ]
+  },
+  {
     "id": "apple-watch-gets-claude-hands-free-ai-on-your-wrist-2026-12-02",
     "title": "Apple Watch Gets Claude: Hands‑Free AI on Your Wrist",
     "description": "Apple Watch users can now access Claude via a new dedicated app, enabling voice‑controlled conversations directly from their wrist.",
@@ -1790,24 +1809,6 @@
     "page": "articles/ubuntu-unveils-ai-powered-launcher-paving-way-for-llm-integration-2026-11-26.html",
     "source_urls": [
       "https://www.xda-developers.com/ubuntu-shows-off-an-early-version-of-its-ai-powered-launcher-as-it-plans-to-integrate-llms-into-the-os/"
-    ]
-  },
-  {
-    "id": "data-centers-fuel-u-s-natural-gas-surge-powering-the-cloud-economy-2026-11-26",
-    "title": "Data Centers Fuel U.S. Natural‑Gas Surge, Powering the Cloud Economy",
-    "description": "Data‑center growth is driving a sharp increase in U.S. natural‑gas demand, reshaping the energy mix for the cloud industry.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-26",
-    "readTime": "3 min read",
-    "excerpt": "Data‑center growth is driving a sharp increase in U.S. natural‑gas demand, reshaping the energy mix for the cloud industry.",
-    "page": "articles/data-centers-fuel-u-s-natural-gas-surge-powering-the-cloud-economy-2026-11-26.html",
-    "source_urls": [
-      "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/"
     ]
   }
 ]
