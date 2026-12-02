@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-begins-rolling-out-pixel-camera-11-update-to-older-pixel-devices-2026-12-02",
+    "title": "Google Begins Rolling Out Pixel Camera 11 Update to Older Pixel Devices",
+    "description": "Google is expanding the Pixel Camera 11 update to older Pixel phones, adding new features and a beta program for the app.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-02",
+    "readTime": "3 min read",
+    "excerpt": "Google is expanding the Pixel Camera 11 update to older Pixel phones, adding new features and a beta program for the app.",
+    "page": "articles/google-begins-rolling-out-pixel-camera-11-update-to-older-pixel-devices-2026-12-02.html",
+    "source_urls": [
+      "https://www.androidauthority.com/pixel-camera-update-older-pixels-3742010/"
+    ]
+  },
+  {
     "id": "how-to-spot-a-reliable-used-anker-power-station-2026-12-02",
     "title": "How to Spot a Reliable Used Anker Power Station",
     "description": "A guide to evaluating used Anker power stations before purchase, covering battery health, charging ports, and safety features.",
@@ -1791,24 +1809,6 @@
     "page": "articles/1password-confirms-customer-data-breach-passwords-remain-secure-2026-11-26.html",
     "source_urls": [
       "https://www.androidauthority.com/1password-data-breach-3739555/"
-    ]
-  },
-  {
-    "id": "spacex-granted-green-light-to-deploy-1-million-satellites-for-space-based-data-centers-2026-11-26",
-    "title": "SpaceX Granted Green Light to Deploy 1 Million Satellites for Space‑Based Data Centers",
-    "description": "The Trump administration has approved SpaceX’s plan to launch a million satellites aimed at creating data centers in orbit, sparking debate among scientists.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-26",
-    "readTime": "3 min read",
-    "excerpt": "The Trump administration has approved SpaceX’s plan to launch a million satellites aimed at creating data centers in orbit, sparking debate among scientists.",
-    "page": "articles/spacex-granted-green-light-to-deploy-1-million-satellites-for-space-based-data-centers-2026-11-26.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/spacex-allowed-to-deploy-1-million-satellites-for-data-centres-in-space-as-scientists-express-doubt/article71745113.ece"
     ]
   }
 ]
