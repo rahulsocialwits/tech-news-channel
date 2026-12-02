@@ -1,5 +1,23 @@
 [
   {
+    "id": "fire-hd-8-tablet-slashes-prices-to-55-off-on-amazon-2026-12-02",
+    "title": "Fire HD 8 Tablet Slashes Prices to $55 Off on Amazon",
+    "description": "Amazon offers a steep discount on the 64GB Fire HD 8 tablet, making it an affordable entry point for Prime Video, Kindle and casual gaming.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-02",
+    "readTime": "3 min read",
+    "excerpt": "Amazon offers a steep discount on the 64GB Fire HD 8 tablet, making it an affordable entry point for Prime Video, Kindle and casual gaming.",
+    "page": "articles/fire-hd-8-tablet-slashes-prices-to-55-off-on-amazon-2026-12-02.html",
+    "source_urls": [
+      "https://www.androidauthority.com/fire-hd-8-tablet-deal-3742210/"
+    ]
+  },
+  {
     "id": "aws-launches-on-premises-anthropic-claude-through-ai-factories-2026-12-02",
     "title": "AWS Launches On‑Premises Anthropic Claude Through AI Factories",
     "description": "AWS now offers Anthropic’s Claude model as a fully managed on‑premises option, expanding AI Factory capabilities to customer data centers.",
@@ -1792,24 +1810,6 @@
     "page": "articles/evernex-expands-footprint-with-new-hyderabad-headquarters-2026-11-26.html",
     "source_urls": [
       "https://indiatechnologynews.in/evernex-establishes-india-headquarters-in-hyderabad-to-support-critical-it-infrastructure/"
-    ]
-  },
-  {
-    "id": "vivo-unveils-x500-series-and-first-smartwatch-in-india-2026-11-26",
-    "title": "Vivo Unveils X500 Series and First Smartwatch in India",
-    "description": "Vivo launches its X500 Pro Max, X500, and X500 smartphones along with the Watch GT2 smartwatch, featuring a 2.07‑inch display and up to 25 days of battery life.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-26",
-    "readTime": "3 min read",
-    "excerpt": "Vivo launches its X500 Pro Max, X500, and X500 smartphones along with the Watch GT2 smartwatch, featuring a 2.07‑inch display and up to 25 days of battery life.",
-    "page": "articles/vivo-unveils-x500-series-and-first-smartwatch-in-india-2026-11-26.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/gadgets/vivo-launches-x500-pro-max-x500-and-x500-along-with-watch-gt2/article71745760.ece"
     ]
   }
 ]
