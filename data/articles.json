@@ -1,5 +1,24 @@
 [
   {
+    "id": "nvidia-ceo-jensen-huang-confesses-ai-chip-diversion-to-china-2026-12-02",
+    "title": "NVIDIA CEO Jensen Huang Confesses AI Chip Diversion to China",
+    "description": "NVIDIA CEO Jensen Huang admits to legislators that the company’s AI chips were shipped to China, sparking a congressional inquiry into U.S. tech exports.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-02",
+    "readTime": "3 min read",
+    "excerpt": "NVIDIA CEO Jensen Huang admits to legislators that the company’s AI chips were shipped to China, sparking a congressional inquiry into U.S. tech exports.",
+    "page": "articles/nvidia-ceo-jensen-huang-confesses-ai-chip-diversion-to-china-2026-12-02.html",
+    "source_urls": [
+      "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
+      "https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huangs-five-page-statement-sheds-light-on-nvidias-next-steps-in-the-ai-race-securing-a-future-for-open-weight-ai-and-keeping-cuda-relevant"
+    ]
+  },
+  {
     "id": "garmin-adds-dog-profiles-and-google-maps-pin-support-in-latest-firmware-update-2026-12-02",
     "title": "Garmin Adds Dog Profiles and Google Maps Pin Support in Latest Firmware Update",
     "description": "Garmin’s newest software release introduces dog profiles, enhanced Google Maps integration, and more features for fitness enthusiasts.",
@@ -1791,24 +1810,6 @@
     "page": "articles/spacex-secures-fcc-approval-for-1-million-satellite-ai-data-center-2026-11-26.html",
     "source_urls": [
       "https://www.engadget.com/2329071/spacex-gets-fcc-approval-to-deploy-1-million-satellites-for-its-ai-orbital-data-center/"
-    ]
-  },
-  {
-    "id": "seamless-cross-platform-google-drive-access-without-the-app-2026-11-26",
-    "title": "Seamless Cross‑Platform Google Drive Access Without the App",
-    "description": "Users can now share a single Google Drive folder across Windows, macOS, Linux, and NAS devices without installing Google’s desktop client.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-26",
-    "readTime": "3 min read",
-    "excerpt": "Users can now share a single Google Drive folder across Windows, macOS, Linux, and NAS devices without installing Google’s desktop client.",
-    "page": "articles/seamless-cross-platform-google-drive-access-without-the-app-2026-11-26.html",
-    "source_urls": [
-      "https://www.xda-developers.com/server-nas-pc-mac-all-share-one-google-drive-folder-none-run-googles-app/"
     ]
   }
 ]
