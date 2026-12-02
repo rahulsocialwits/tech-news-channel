@@ -1,5 +1,23 @@
 [
   {
+    "id": "garmin-adds-dog-profiles-and-google-maps-pin-support-in-latest-firmware-update-2026-12-02",
+    "title": "Garmin Adds Dog Profiles and Google Maps Pin Support in Latest Firmware Update",
+    "description": "Garmin’s newest software release introduces dog profiles, enhanced Google Maps integration, and more features for fitness enthusiasts.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-02",
+    "readTime": "3 min read",
+    "excerpt": "Garmin’s newest software release introduces dog profiles, enhanced Google Maps integration, and more features for fitness enthusiasts.",
+    "page": "articles/garmin-adds-dog-profiles-and-google-maps-pin-support-in-latest-firmware-update-2026-12-02.html",
+    "source_urls": [
+      "https://www.androidauthority.com/garmin-november-2026-update-dog-profiles-group-ride-3742083/"
+    ]
+  },
+  {
     "id": "lego-unveils-30-smart-bricks-and-40-all-in-one-activator-set-2026-12-02",
     "title": "Lego Unveils $30 Smart Bricks and $40 All‑In‑One Activator Set",
     "description": "Lego expands its Smart Bricks line with a new $30 individual brick and a $40 All‑In‑One Activator set that works across Star Wars and Pokémon themes.",
@@ -1791,24 +1809,6 @@
     "page": "articles/seamless-cross-platform-google-drive-access-without-the-app-2026-11-26.html",
     "source_urls": [
       "https://www.xda-developers.com/server-nas-pc-mac-all-share-one-google-drive-folder-none-run-googles-app/"
-    ]
-  },
-  {
-    "id": "x-introduces-first-ever-parental-controls-to-safeguard-young-users-2026-11-26",
-    "title": "X Introduces First‑Ever Parental Controls to Safeguard Young Users",
-    "description": "X rolls out new parental control tools, allowing parents to set limits on content, time, and interactions for children’s accounts.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-26",
-    "readTime": "3 min read",
-    "excerpt": "X rolls out new parental control tools, allowing parents to set limits on content, time, and interactions for children’s accounts.",
-    "page": "articles/x-introduces-first-ever-parental-controls-to-safeguard-young-users-2026-11-26.html",
-    "source_urls": [
-      "https://www.engadget.com/2329049/x-is-adding-its-first-ever-parental-controls/"
     ]
   }
 ]
