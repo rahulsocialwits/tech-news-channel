@@ -1,5 +1,23 @@
 [
   {
+    "id": "openai-expands-chatgpt-dots-to-europe-adding-new-capabilities-2026-12-02",
+    "title": "OpenAI Expands ChatGPT Dots to Europe, Adding New Capabilities",
+    "description": "OpenAI rolls out its Dots AI agents to users in Europe, the UK, and Switzerland, bringing enhanced features to the ChatGPT platform.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-02",
+    "readTime": "3 min read",
+    "excerpt": "OpenAI rolls out its Dots AI agents to users in Europe, the UK, and Switzerland, bringing enhanced features to the ChatGPT platform.",
+    "page": "articles/openai-expands-chatgpt-dots-to-europe-adding-new-capabilities-2026-12-02.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/02/openai-expands-chatgpt-dots-to-europe-as-new-capabilities-arrive/"
+    ]
+  },
+  {
     "id": "fire-hd-8-tablet-slashes-prices-to-55-off-on-amazon-2026-12-02",
     "title": "Fire HD 8 Tablet Slashes Prices to $55 Off on Amazon",
     "description": "Amazon offers a steep discount on the 64GB Fire HD 8 tablet, making it an affordable entry point for Prime Video, Kindle and casual gaming.",
@@ -1792,24 +1810,6 @@
     "page": "articles/edovia-s-screens-app-turns-iphone-duo-into-a-mini-macbook-2026-11-26.html",
     "source_urls": [
       "https://www.engadget.com/2329115/the-screens-app-will-let-you-turn-your-iphone-duo-into-an-itty-bitty-macbook/"
-    ]
-  },
-  {
-    "id": "evernex-expands-footprint-with-new-hyderabad-headquarters-2026-11-26",
-    "title": "Evernex Expands Footprint with New Hyderabad Headquarters",
-    "description": "Global IT services firm Evernex opens a new India hub to support the country’s growing data‑centre and enterprise market.",
-    "category": "Startups",
-    "labels": [
-      "Startups",
-      "Enterprise"
-    ],
-    "feature_image": "",
-    "date": "2026-11-26",
-    "readTime": "3 min read",
-    "excerpt": "Global IT services firm Evernex opens a new India hub to support the country’s growing data‑centre and enterprise market.",
-    "page": "articles/evernex-expands-footprint-with-new-hyderabad-headquarters-2026-11-26.html",
-    "source_urls": [
-      "https://indiatechnologynews.in/evernex-establishes-india-headquarters-in-hyderabad-to-support-critical-it-infrastructure/"
     ]
   }
 ]
