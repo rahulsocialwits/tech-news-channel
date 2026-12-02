@@ -1,5 +1,23 @@
 [
   {
+    "id": "how-to-spot-a-reliable-used-anker-power-station-2026-12-02",
+    "title": "How to Spot a Reliable Used Anker Power Station",
+    "description": "A guide to evaluating used Anker power stations before purchase, covering battery health, charging ports, and safety features.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-02",
+    "readTime": "3 min read",
+    "excerpt": "A guide to evaluating used Anker power stations before purchase, covering battery health, charging ports, and safety features.",
+    "page": "articles/how-to-spot-a-reliable-used-anker-power-station-2026-12-02.html",
+    "source_urls": [
+      "https://www.engadget.com/2329618/what-to-look-for-before-buying-used-anker-power-station/"
+    ]
+  },
+  {
     "id": "aws-re-invent-2026-unveils-custom-ai-chips-and-new-models-2026-12-02",
     "title": "AWS re:Invent 2026 Unveils Custom AI Chips and New Models",
     "description": "AWS announced a suite of new AI models and custom chips at re:Invent 2026, signaling a push toward specialized hardware for machine learning workloads.",
@@ -1791,24 +1809,6 @@
     "page": "articles/spacex-granted-green-light-to-deploy-1-million-satellites-for-space-based-data-centers-2026-11-26.html",
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/spacex-allowed-to-deploy-1-million-satellites-for-data-centres-in-space-as-scientists-express-doubt/article71745113.ece"
-    ]
-  },
-  {
-    "id": "ubuntu-unveils-ai-powered-launcher-paving-way-for-llm-integration-2026-11-26",
-    "title": "Ubuntu Unveils AI‑Powered Launcher, Paving Way for LLM Integration",
-    "description": "Ubuntu showcases an early AI launcher prototype, hinting at future integration of large language models into the operating system.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-26",
-    "readTime": "3 min read",
-    "excerpt": "Ubuntu showcases an early AI launcher prototype, hinting at future integration of large language models into the operating system.",
-    "page": "articles/ubuntu-unveils-ai-powered-launcher-paving-way-for-llm-integration-2026-11-26.html",
-    "source_urls": [
-      "https://www.xda-developers.com/ubuntu-shows-off-an-early-version-of-its-ai-powered-launcher-as-it-plans-to-integrate-llms-into-the-os/"
     ]
   }
 ]
