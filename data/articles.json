@@ -1,5 +1,23 @@
 [
   {
+    "id": "huawei-launches-global-wide-fold-2026-phone-expanding-foldable-market-2026-12-02",
+    "title": "Huawei Launches Global Wide‑Fold 2026 Phone, Expanding Foldable Market",
+    "description": "Huawei unveils its first Wide Fold 2026 model, the Purà X Max, for worldwide release, positioning it against Samsung and Apple foldables.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-02",
+    "readTime": "3 min read",
+    "excerpt": "Huawei unveils its first Wide Fold 2026 model, the Purà X Max, for worldwide release, positioning it against Samsung and Apple foldables.",
+    "page": "articles/huawei-launches-global-wide-fold-2026-phone-expanding-foldable-market-2026-12-02.html",
+    "source_urls": [
+      "https://www.androidauthority.com/huawei-pura-x-max-global-launch-3742056/"
+    ]
+  },
+  {
     "id": "google-translate-unveils-floating-bottom-bar-and-new-icon-for-android-2026-12-02",
     "title": "Google Translate Unveils Floating Bottom Bar and New Icon for Android",
     "description": "Google Translate for Android gets a fresh UI with a floating bottom navigation bar and a new gradient icon, enhancing usability and visual appeal.",
@@ -1791,24 +1809,6 @@
     "page": "articles/android-17-adds-feature-to-keep-audio-in-headphones-borrowing-from-ios-2026-11-26.html",
     "source_urls": [
       "https://www.androidauthority.com/android-17-keep-audio-in-headphones-3739645/"
-    ]
-  },
-  {
-    "id": "neuralink-secures-fda-approval-to-launch-first-brain-computer-interface-trial-for-als-pati-2026-11-26",
-    "title": "Neuralink Secures FDA Approval to Launch First Brain‑Computer Interface Trial for ALS Patients",
-    "description": "Elon Musk’s Neuralink receives FDA permission to begin a pivotal trial of its brain‑computer interface in ALS patients.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Software"
-    ],
-    "feature_image": "",
-    "date": "2026-11-26",
-    "readTime": "3 min read",
-    "excerpt": "Elon Musk’s Neuralink receives FDA permission to begin a pivotal trial of its brain‑computer interface in ALS patients.",
-    "page": "articles/neuralink-secures-fda-approval-to-launch-first-brain-computer-interface-trial-for-als-pati-2026-11-26.html",
-    "source_urls": [
-      "https://www.engadget.com/2329008/neuralink-receives-fda-approval-for-brain-implant-trial-in-als-patients/"
     ]
   }
 ]
