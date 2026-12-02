@@ -1,5 +1,22 @@
 [
   {
+    "id": "openai-s-gpt-6-2-astra-passes-uk-s-toughest-cybersecurity-test-in-five-hours-2026-12-02",
+    "title": "OpenAI’s GPT‑6.2 Astra Passes UK’s Toughest Cybersecurity Test in Five Hours",
+    "description": "OpenAI’s new GPT‑6.2 model, Astra, completed the UK’s most demanding cybersecurity assessment in just five hours, outperforming expectations.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-02",
+    "readTime": "3 min read",
+    "excerpt": "OpenAI’s new GPT‑6.2 model, Astra, completed the UK’s most demanding cybersecurity assessment in just five hours, outperforming expectations.",
+    "page": "articles/openai-s-gpt-6-2-astra-passes-uk-s-toughest-cybersecurity-test-in-five-hours-2026-12-02.html",
+    "source_urls": [
+      "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/"
+    ]
+  },
+  {
     "id": "android-s-new-voice-broadcasting-feature-brings-accessibility-to-noisy-public-spaces-2026-12-02",
     "title": "Android’s New Voice Broadcasting Feature Brings Accessibility to Noisy Public Spaces",
     "description": "Google’s expanded Auracast support lets Android users stream announcements and muted TV audio in loud environments.",
@@ -1792,24 +1809,6 @@
     "page": "articles/apple-opens-first-hyderabad-store-ahead-of-december-10-launch-2026-11-26.html",
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/apple-to-open-first-store-in-hyderabad-on-december-10/article71745814.ece"
-    ]
-  },
-  {
-    "id": "apple-homeview-a-smart-display-that-s-still-a-step-behind-2026-11-26",
-    "title": "Apple HomeView: A Smart Display That’s Still a Step Behind",
-    "description": "Apple’s $299 HomeView smart display offers a sleek design and useful features, but reviewers say it falls short of competing with established home‑assistant devices.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-26",
-    "readTime": "3 min read",
-    "excerpt": "Apple’s $299 HomeView smart display offers a sleek design and useful features, but reviewers say it falls short of competing with established home‑assistant devices.",
-    "page": "articles/apple-homeview-a-smart-display-that-s-still-a-step-behind-2026-11-26.html",
-    "source_urls": [
-      "https://www.technewsworld.com/story/apples-homeview-looks-right-at-home-id-still-wait-to-buy-one-180736.html?rss=1"
     ]
   }
 ]
