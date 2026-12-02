@@ -1,5 +1,23 @@
 [
   {
+    "id": "waze-vs-google-maps-which-navigation-app-wins-depends-on-your-location-2026-12-02",
+    "title": "Waze vs Google Maps: Which Navigation App Wins Depends on Your Location",
+    "description": "A side‑by‑side look at how Waze and Google Maps perform in different regions, based on a recent Engadget comparison.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-02",
+    "readTime": "3 min read",
+    "excerpt": "A side‑by‑side look at how Waze and Google Maps perform in different regions, based on a recent Engadget comparison.",
+    "page": "articles/waze-vs-google-maps-which-navigation-app-wins-depends-on-your-location-2026-12-02.html",
+    "source_urls": [
+      "https://www.engadget.com/2329619/waze-vs-google-maps-which-more-reliable-depends-on-user-location/"
+    ]
+  },
+  {
     "id": "amazon-unveils-first-open-weight-ai-model-ergo-to-shield-enterprise-data-2026-12-01",
     "title": "Amazon Unveils First Open‑Weight AI Model, Ergo, to Shield Enterprise Data",
     "description": "Amazon’s new open‑weight model, Ergo, aims to keep enterprise prompts and data private while competing with proprietary AI services.",
@@ -1789,24 +1807,6 @@
     "page": "articles/yokogawa-unveils-oprex-universal-autonomous-control-system-r1-01-for-process-automation-2026-11-26.html",
     "source_urls": [
       "https://indiatechnologynews.in/yokogawa-to-release-oprex-universal-autonomous-control-system-r1-01-an-all-new-plc-designed-for-process-automation-applications/"
-    ]
-  },
-  {
-    "id": "logitech-mx-master-3s-bluetooth-edition-hits-record-low-offering-quiet-productivity-for-28-2026-11-25",
-    "title": "Logitech MX Master 3S Bluetooth Edition Hits Record Low, Offering Quiet Productivity for $28",
-    "description": "Logitech’s ergonomic MX Master 3S Bluetooth mouse drops to $28, featuring MagSpeed scroll and three‑device switching, making it a top Black Friday gadget deal.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-25",
-    "readTime": "3 min read",
-    "excerpt": "Logitech’s ergonomic MX Master 3S Bluetooth mouse drops to $28, featuring MagSpeed scroll and three‑device switching, making it a top Black Friday gadget deal.",
-    "page": "articles/logitech-mx-master-3s-bluetooth-edition-hits-record-low-offering-quiet-productivity-for-28-2026-11-25.html",
-    "source_urls": [
-      "https://www.androidauthority.com/logitech-mx-master-3s-bluetooth-deal-3739433/"
     ]
   }
 ]
