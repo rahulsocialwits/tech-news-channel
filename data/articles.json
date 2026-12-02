@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-translate-unveils-floating-bottom-bar-and-new-icon-for-android-2026-12-02",
+    "title": "Google Translate Unveils Floating Bottom Bar and New Icon for Android",
+    "description": "Google Translate for Android gets a fresh UI with a floating bottom navigation bar and a new gradient icon, enhancing usability and visual appeal.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-02",
+    "readTime": "3 min read",
+    "excerpt": "Google Translate for Android gets a fresh UI with a floating bottom navigation bar and a new gradient icon, enhancing usability and visual appeal.",
+    "page": "articles/google-translate-unveils-floating-bottom-bar-and-new-icon-for-android-2026-12-02.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/01/google-translate-redesign-icon/"
+    ]
+  },
+  {
     "id": "pixel-11-pro-gets-priority-notifications-with-hilight-in-android-17-beta-2026-12-02",
     "title": "Pixel 11 Pro Gets Priority Notifications with HiLight in Android 17 Beta",
     "description": "Google’s Android 17 beta adds HiLight support for Pixel 11 Pro, enabling priority notifications on the new QPR3 build.",
@@ -1791,24 +1809,6 @@
     "page": "articles/neuralink-secures-fda-approval-to-launch-first-brain-computer-interface-trial-for-als-pati-2026-11-26.html",
     "source_urls": [
       "https://www.engadget.com/2329008/neuralink-receives-fda-approval-for-brain-implant-trial-in-als-patients/"
-    ]
-  },
-  {
-    "id": "new-york-enacts-five-year-ban-on-ai-chatbot-toys-for-children-2026-11-26",
-    "title": "New York Enacts Five‑Year Ban on AI Chatbot Toys for Children",
-    "description": "New York Governor Kathy Hochul signs law prohibiting sale of AI chatbot toys to kids for five years.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-26",
-    "readTime": "3 min read",
-    "excerpt": "New York Governor Kathy Hochul signs law prohibiting sale of AI chatbot toys to kids for five years.",
-    "page": "articles/new-york-enacts-five-year-ban-on-ai-chatbot-toys-for-children-2026-11-26.html",
-    "source_urls": [
-      "https://www.engadget.com/2328996/new-york-state-bans-ai-chatbot-toys-for-kids/"
     ]
   }
 ]
