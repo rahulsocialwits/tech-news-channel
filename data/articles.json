@@ -1,5 +1,23 @@
 [
   {
+    "id": "fujifilm-unveils-x-t6-faster-autofocus-and-8k-video-in-a-mirrorless-classic-2026-12-02",
+    "title": "Fujifilm Unveils X‑T6: Faster Autofocus and 8K Video in a Mirrorless Classic",
+    "description": "Fujifilm’s new X‑T6 mirrorless camera brings rapid autofocus and 8K video, building on the success of the X‑5X and X‑5.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-02",
+    "readTime": "3 min read",
+    "excerpt": "Fujifilm’s new X‑T6 mirrorless camera brings rapid autofocus and 8K video, building on the success of the X‑5X and X‑5.",
+    "page": "articles/fujifilm-unveils-x-t6-faster-autofocus-and-8k-video-in-a-mirrorless-classic-2026-12-02.html",
+    "source_urls": [
+      "https://www.engadget.com/2333300/fujifilms-x-t6-camera-finally-arrives-with-faster-autofocus-and-8k-video/"
+    ]
+  },
+  {
     "id": "nvidia-ceo-jensen-huang-confesses-ai-chip-diversion-to-china-2026-12-02",
     "title": "NVIDIA CEO Jensen Huang Confesses AI Chip Diversion to China",
     "description": "NVIDIA CEO Jensen Huang admits to legislators that the company’s AI chips were shipped to China, sparking a congressional inquiry into U.S. tech exports.",
@@ -1792,24 +1810,6 @@
     "page": "articles/hidden-gpu-rounding-errors-enable-secret-ai-model-communication-2026-11-26.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/artificial-intelligence/sandboxed-ai-models-secretly-talk-via-gpu-rounding-errors-on-shared-vllm-servers-with-no-network-or-shared-files-colluding-watchdog-let-all-354-attacks-slip-through"
-    ]
-  },
-  {
-    "id": "spacex-secures-fcc-approval-for-1-million-satellite-ai-data-center-2026-11-26",
-    "title": "SpaceX Secures FCC Approval for 1‑Million‑Satellite AI Data Center",
-    "description": "SpaceX receives regulatory green light to launch a million satellites aimed at powering an orbital AI data center, marking a major step toward space‑based cloud computing.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-26",
-    "readTime": "3 min read",
-    "excerpt": "SpaceX receives regulatory green light to launch a million satellites aimed at powering an orbital AI data center, marking a major step toward space‑based cloud computing.",
-    "page": "articles/spacex-secures-fcc-approval-for-1-million-satellite-ai-data-center-2026-11-26.html",
-    "source_urls": [
-      "https://www.engadget.com/2329071/spacex-gets-fcc-approval-to-deploy-1-million-satellites-for-its-ai-orbital-data-center/"
     ]
   }
 ]
