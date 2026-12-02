@@ -1,5 +1,23 @@
 [
   {
+    "id": "lego-unveils-30-smart-bricks-and-40-all-in-one-activator-set-2026-12-02",
+    "title": "Lego Unveils $30 Smart Bricks and $40 All‑In‑One Activator Set",
+    "description": "Lego expands its Smart Bricks line with a new $30 individual brick and a $40 All‑In‑One Activator set that works across Star Wars and Pokémon themes.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-02",
+    "readTime": "3 min read",
+    "excerpt": "Lego expands its Smart Bricks line with a new $30 individual brick and a $40 All‑In‑One Activator set that works across Star Wars and Pokémon themes.",
+    "page": "articles/lego-unveils-30-smart-bricks-and-40-all-in-one-activator-set-2026-12-02.html",
+    "source_urls": [
+      "https://www.engadget.com/2332979/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/"
+    ]
+  },
+  {
     "id": "huawei-launches-global-wide-fold-2026-phone-expanding-foldable-market-2026-12-02",
     "title": "Huawei Launches Global Wide‑Fold 2026 Phone, Expanding Foldable Market",
     "description": "Huawei unveils its first Wide Fold 2026 model, the Purà X Max, for worldwide release, positioning it against Samsung and Apple foldables.",
@@ -1791,24 +1809,6 @@
     "page": "articles/x-introduces-first-ever-parental-controls-to-safeguard-young-users-2026-11-26.html",
     "source_urls": [
       "https://www.engadget.com/2329049/x-is-adding-its-first-ever-parental-controls/"
-    ]
-  },
-  {
-    "id": "android-17-adds-feature-to-keep-audio-in-headphones-borrowing-from-ios-2026-11-26",
-    "title": "Android 17 Adds Feature to Keep Audio in Headphones, Borrowing from iOS",
-    "description": "Google’s latest Android 17 update introduces a setting that stops Bluetooth audio from switching to speakers when headphones are unplugged, a feature inspired by Apple’s iOS 26.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-26",
-    "readTime": "3 min read",
-    "excerpt": "Google’s latest Android 17 update introduces a setting that stops Bluetooth audio from switching to speakers when headphones are unplugged, a feature inspired by Apple’s iOS 26.",
-    "page": "articles/android-17-adds-feature-to-keep-audio-in-headphones-borrowing-from-ios-2026-11-26.html",
-    "source_urls": [
-      "https://www.androidauthority.com/android-17-keep-audio-in-headphones-3739645/"
     ]
   }
 ]
