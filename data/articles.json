@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-expands-gemini-tasks-to-190-countries-offering-free-ai-task-management-2026-12-03",
+    "title": "Google Expands Gemini Tasks to 190 Countries, Offering Free AI Task Management",
+    "description": "Google rolls out free access to Gemini Tasks worldwide, extending the AI-powered productivity tool to 190 countries and territories.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-03",
+    "readTime": "3 min read",
+    "excerpt": "Google rolls out free access to Gemini Tasks worldwide, extending the AI-powered productivity tool to 190 countries and territories.",
+    "page": "articles/google-expands-gemini-tasks-to-190-countries-offering-free-ai-task-management-2026-12-03.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/02/gemini-tasks-free-world/"
+    ]
+  },
+  {
     "id": "google-expands-calculator-with-unit-and-currency-conversion-while-refreshing-brand-identit-2026-12-03",
     "title": "Google Expands Calculator with Unit and Currency Conversion, While Refreshing Brand Identity",
     "description": "Google rolls out new unit and currency tools in its Calculator app and unveils a comprehensive gradient redesign across its product line.",
@@ -1792,24 +1810,6 @@
     "page": "articles/1password-confirms-data-breach-asserts-user-vaults-remain-secure-2026-11-27.html",
     "source_urls": [
       "https://www.engadget.com/2329013/1password-hacked-but-users-vaults-are-safe/"
-    ]
-  },
-  {
-    "id": "backloggd-users-urged-to-reset-passwords-after-security-breach-2026-11-27",
-    "title": "Backloggd Users Urged to Reset Passwords After Security Breach",
-    "description": "Backloggd has announced a data breach, prompting users to change passwords and review account activity.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Security"
-    ],
-    "feature_image": "",
-    "date": "2026-11-27",
-    "readTime": "3 min read",
-    "excerpt": "Backloggd has announced a data breach, prompting users to change passwords and review account activity.",
-    "page": "articles/backloggd-users-urged-to-reset-passwords-after-security-breach-2026-11-27.html",
-    "source_urls": [
-      "https://www.engadget.com/2329256/backloggd-breach-november-2026-password-reset/"
     ]
   }
 ]
