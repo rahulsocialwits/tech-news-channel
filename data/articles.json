@@ -1,5 +1,23 @@
 [
   {
+    "id": "cloudflare-launches-serverless-minecraft-hosting-2026-12-03",
+    "title": "Cloudflare Launches Serverless Minecraft Hosting",
+    "description": "Cloudflare now offers a serverless Minecraft hosting solution that automatically sleeps when idle, reducing costs for hobbyists and small communities.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-03",
+    "readTime": "3 min read",
+    "excerpt": "Cloudflare now offers a serverless Minecraft hosting solution that automatically sleeps when idle, reducing costs for hobbyists and small communities.",
+    "page": "articles/cloudflare-launches-serverless-minecraft-hosting-2026-12-03.html",
+    "source_urls": [
+      "https://www.xda-developers.com/cloudflare-can-now-run-your-minecraft-server-and-it-sleeps-when-nobodys-online/"
+    ]
+  },
+  {
     "id": "motorola-unveils-north-america-s-first-smartphone-with-tandem-oled-display-2026-12-03",
     "title": "Motorola Unveils North America’s First Smartphone with Tandem OLED Display",
     "description": "Motorola’s Signature 27 introduces a tandem OLED screen, setting a new benchmark for brightness and color accuracy in smartphones.",
@@ -1788,24 +1806,6 @@
     "page": "articles/raise-financial-services-unveils-ai-powered-tradingcharts-platform-for-indian-traders-2026-11-27.html",
     "source_urls": [
       "https://indiatechnologynews.in/raise-financial-services-launches-tradingcharts-an-ai-powered-charting-platform-built-grounds-up-for-indian-traders-and-investors/"
-    ]
-  },
-  {
-    "id": "nvidia-halts-ai-chip-shipments-to-southeast-asia-amid-regulatory-scrutiny-2026-11-27",
-    "title": "NVIDIA Halts AI Chip Shipments to Southeast Asia Amid Regulatory Scrutiny",
-    "description": "NVIDIA has reportedly stopped shipping its AI chips to Southeast Asian markets following a week of leadership changes and heightened regulatory pressure.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-27",
-    "readTime": "3 min read",
-    "excerpt": "NVIDIA has reportedly stopped shipping its AI chips to Southeast Asian markets following a week of leadership changes and heightened regulatory pressure.",
-    "page": "articles/nvidia-halts-ai-chip-shipments-to-southeast-asia-amid-regulatory-scrutiny-2026-11-27.html",
-    "source_urls": [
-      "https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/"
     ]
   }
 ]
