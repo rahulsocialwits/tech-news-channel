@@ -1,5 +1,23 @@
 [
   {
+    "id": "motorola-s-signature-27-a-bold-return-to-the-candybar-flagship-form-2026-12-03",
+    "title": "Motorola’s Signature 27: A Bold Return to the Candybar Flagship Form",
+    "description": "Motorola’s new Signature 27 reintroduces the candybar flagship with high-end specs, a premium design, and a hefty price tag.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-03",
+    "readTime": "3 min read",
+    "excerpt": "Motorola’s new Signature 27 reintroduces the candybar flagship with high-end specs, a premium design, and a hefty price tag.",
+    "page": "articles/motorola-s-signature-27-a-bold-return-to-the-candybar-flagship-form-2026-12-03.html",
+    "source_urls": [
+      "https://www.wired.com/review/motorola-signature-27/"
+    ]
+  },
+  {
     "id": "cloudflare-launches-serverless-minecraft-hosting-2026-12-03",
     "title": "Cloudflare Launches Serverless Minecraft Hosting",
     "description": "Cloudflare now offers a serverless Minecraft hosting solution that automatically sleeps when idle, reducing costs for hobbyists and small communities.",
@@ -1788,24 +1806,6 @@
     "page": "articles/11-desk-mounted-power-switch-lets-gamers-boot-pcs-without-bending-2026-11-27.html",
     "source_urls": [
       "https://www.tomshardware.com/pc-components/this-clever-usd11-external-pc-power-switch-lets-you-boot-your-rig-without-reaching-under-your-desk-this-must-buy-upgrade-for-your-desk-has-rgb-mechanical-keys-and-a-two-meter-cable-a-perfect-gift-for-a-techie"
-    ]
-  },
-  {
-    "id": "raise-financial-services-unveils-ai-powered-tradingcharts-platform-for-indian-traders-2026-11-27",
-    "title": "Raise Financial Services Unveils AI‑Powered TradingCharts Platform for Indian Traders",
-    "description": "Raise Financial Services launches TradingCharts, an AI‑driven charting platform designed to give Indian traders real‑time data, analysis and trade execution in one interface.",
-    "category": "Startups",
-    "labels": [
-      "Startups",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-27",
-    "readTime": "3 min read",
-    "excerpt": "Raise Financial Services launches TradingCharts, an AI‑driven charting platform designed to give Indian traders real‑time data, analysis and trade execution in one interface.",
-    "page": "articles/raise-financial-services-unveils-ai-powered-tradingcharts-platform-for-indian-traders-2026-11-27.html",
-    "source_urls": [
-      "https://indiatechnologynews.in/raise-financial-services-launches-tradingcharts-an-ai-powered-charting-platform-built-grounds-up-for-indian-traders-and-investors/"
     ]
   }
 ]
