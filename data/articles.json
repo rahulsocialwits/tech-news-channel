@@ -1,5 +1,24 @@
 [
   {
+    "id": "google-expands-calculator-with-unit-and-currency-conversion-while-refreshing-brand-identit-2026-12-03",
+    "title": "Google Expands Calculator with Unit and Currency Conversion, While Refreshing Brand Identity",
+    "description": "Google rolls out new unit and currency tools in its Calculator app and unveils a comprehensive gradient redesign across its product line.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-03",
+    "readTime": "3 min read",
+    "excerpt": "Google rolls out new unit and currency tools in its Calculator app and unveils a comprehensive gradient redesign across its product line.",
+    "page": "articles/google-expands-calculator-with-unit-and-currency-conversion-while-refreshing-brand-identit-2026-12-03.html",
+    "source_urls": [
+      "https://www.androidauthority.com/google-calculator-unit-conversion-rollout-3742394/",
+      "https://9to5google.com/2026/12/02/google-gradient-redesign/"
+    ]
+  },
+  {
     "id": "openai-s-gpt-6-2-astra-passes-uk-s-toughest-cybersecurity-test-in-five-hours-2026-12-02",
     "title": "OpenAI’s GPT‑6.2 Astra Passes UK’s Toughest Cybersecurity Test in Five Hours",
     "description": "OpenAI’s new GPT‑6.2 model, Astra, completed the UK’s most demanding cybersecurity assessment in just five hours, outperforming expectations.",
@@ -1791,24 +1810,6 @@
     "page": "articles/backloggd-users-urged-to-reset-passwords-after-security-breach-2026-11-27.html",
     "source_urls": [
       "https://www.engadget.com/2329256/backloggd-breach-november-2026-password-reset/"
-    ]
-  },
-  {
-    "id": "apple-opens-first-hyderabad-store-ahead-of-december-10-launch-2026-11-26",
-    "title": "Apple Opens First Hyderabad Store Ahead of December 10 Launch",
-    "description": "Apple announces its inaugural retail location in Hyderabad, opening on December 10 at 5 PM in Kukatpally.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-26",
-    "readTime": "3 min read",
-    "excerpt": "Apple announces its inaugural retail location in Hyderabad, opening on December 10 at 5 PM in Kukatpally.",
-    "page": "articles/apple-opens-first-hyderabad-store-ahead-of-december-10-launch-2026-11-26.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/apple-to-open-first-store-in-hyderabad-on-december-10/article71745814.ece"
     ]
   }
 ]
