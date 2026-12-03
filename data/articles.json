@@ -1,5 +1,23 @@
 [
   {
+    "id": "tech-giants-urge-shift-to-new-encryption-amid-ai-threats-2026-12-03",
+    "title": "Tech Giants Urge Shift to New Encryption Amid AI Threats",
+    "description": "Major tech firms and U.S. security agencies warn that current encryption standards are vulnerable to AI-driven attacks, calling for a transition to more robust methods.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-03",
+    "readTime": "3 min read",
+    "excerpt": "Major tech firms and U.S. security agencies warn that current encryption standards are vulnerable to AI-driven attacks, calling for a transition to more robust methods.",
+    "page": "articles/tech-giants-urge-shift-to-new-encryption-amid-ai-threats-2026-12-03.html",
+    "source_urls": [
+      "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/"
+    ]
+  },
+  {
     "id": "amd-unveils-zen-6-overclocking-features-that-could-boost-desktop-performance-2026-12-03",
     "title": "AMD Unveils Zen 6 Overclocking Features That Could Boost Desktop Performance",
     "description": "Leaked details show AMD’s upcoming Zen 6 CPUs will offer per‑chiplet control and individual core clock floors, promising higher stability and overclocking limits.",
@@ -1792,24 +1810,6 @@
     "page": "articles/german-startup-q-ant-unveils-light-based-ai-chip-to-slash-energy-use-2026-11-27.html",
     "source_urls": [
       "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/"
-    ]
-  },
-  {
-    "id": "microsoft-365-companion-apps-to-disappear-as-memory-usage-rises-2026-11-27",
-    "title": "Microsoft 365 Companion Apps to Disappear as Memory Usage Rises",
-    "description": "Microsoft is phasing out its companion apps for Office 365 after a year of high memory consumption, according to XDA Developers.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-27",
-    "readTime": "3 min read",
-    "excerpt": "Microsoft is phasing out its companion apps for Office 365 after a year of high memory consumption, according to XDA Developers.",
-    "page": "articles/microsoft-365-companion-apps-to-disappear-as-memory-usage-rises-2026-11-27.html",
-    "source_urls": [
-      "https://www.xda-developers.com/microsoft-365-companion-apps-are-going-away-because-they-were-taking-up-too-much-memory/"
     ]
   }
 ]
