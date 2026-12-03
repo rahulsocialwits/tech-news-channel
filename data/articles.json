@@ -1,5 +1,23 @@
 [
   {
+    "id": "tiger-global-eyes-100-million-investment-in-bharatpe-amid-valuation-shake-down-2026-12-03",
+    "title": "Tiger Global Eyes $100 Million Investment in BharatPe Amid Valuation Shake‑Down",
+    "description": "Tiger Global is in talks to invest in Indian payments platform BharatPe, seeking a fresh $100 million round at a lower valuation after a recent decline.",
+    "category": "Startups",
+    "labels": [
+      "Startups",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-03",
+    "readTime": "3 min read",
+    "excerpt": "Tiger Global is in talks to invest in Indian payments platform BharatPe, seeking a fresh $100 million round at a lower valuation after a recent decline.",
+    "page": "articles/tiger-global-eyes-100-million-investment-in-bharatpe-amid-valuation-shake-down-2026-12-03.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/"
+    ]
+  },
+  {
     "id": "tech-giants-urge-shift-to-new-encryption-amid-ai-threats-2026-12-03",
     "title": "Tech Giants Urge Shift to New Encryption Amid AI Threats",
     "description": "Major tech firms and U.S. security agencies warn that current encryption standards are vulnerable to AI-driven attacks, calling for a transition to more robust methods.",
@@ -1792,24 +1810,6 @@
     "page": "articles/google-to-make-android-developers-addresses-public-to-meet-eu-transparency-rules-2026-11-27.html",
     "source_urls": [
       "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/"
-    ]
-  },
-  {
-    "id": "german-startup-q-ant-unveils-light-based-ai-chip-to-slash-energy-use-2026-11-27",
-    "title": "German Startup Q.ANT Unveils Light‑Based AI Chip to Slash Energy Use",
-    "description": "Q.ANT’s new photonic processor promises to cut the power needed for AI workloads by performing calculations with light instead of electricity.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-27",
-    "readTime": "3 min read",
-    "excerpt": "Q.ANT’s new photonic processor promises to cut the power needed for AI workloads by performing calculations with light instead of electricity.",
-    "page": "articles/german-startup-q-ant-unveils-light-based-ai-chip-to-slash-energy-use-2026-11-27.html",
-    "source_urls": [
-      "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/"
     ]
   }
 ]
