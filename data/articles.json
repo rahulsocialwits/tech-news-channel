@@ -1,5 +1,23 @@
 [
   {
+    "id": "openai-keeps-cursor-after-new-spacex-deal-2026-12-03",
+    "title": "OpenAI Keeps Cursor After New SpaceX Deal",
+    "description": "OpenAI has decided to retain its popular AI assistant Cursor following a fresh partnership with SpaceX, keeping the tool available for developers and users.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-03",
+    "readTime": "3 min read",
+    "excerpt": "OpenAI has decided to retain its popular AI assistant Cursor following a fresh partnership with SpaceX, keeping the tool available for developers and users.",
+    "page": "articles/openai-keeps-cursor-after-new-spacex-deal-2026-12-03.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+    ]
+  },
+  {
     "id": "google-expands-gemini-tasks-to-190-countries-offering-free-ai-task-management-2026-12-03",
     "title": "Google Expands Gemini Tasks to 190 Countries, Offering Free AI Task Management",
     "description": "Google rolls out free access to Gemini Tasks worldwide, extending the AI-powered productivity tool to 190 countries and territories.",
@@ -1792,24 +1810,6 @@
     "page": "articles/nvidia-halts-server-chip-shipments-to-southeast-asia-amid-u-s-export-controls-2026-11-27.html",
     "source_urls": [
       "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
-    ]
-  },
-  {
-    "id": "1password-confirms-data-breach-asserts-user-vaults-remain-secure-2026-11-27",
-    "title": "1Password Confirms Data Breach, Asserts User Vaults Remain Secure",
-    "description": "1Password reports a data breach but confirms that user credentials were not compromised, reassuring customers of the service’s security posture.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Security"
-    ],
-    "feature_image": "",
-    "date": "2026-11-27",
-    "readTime": "3 min read",
-    "excerpt": "1Password reports a data breach but confirms that user credentials were not compromised, reassuring customers of the service’s security posture.",
-    "page": "articles/1password-confirms-data-breach-asserts-user-vaults-remain-secure-2026-11-27.html",
-    "source_urls": [
-      "https://www.engadget.com/2329013/1password-hacked-but-users-vaults-are-safe/"
     ]
   }
 ]
