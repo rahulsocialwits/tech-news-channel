@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-pixel-11-pro-holds-black-friday-price-offering-350-savings-2026-12-03",
+    "title": "Google Pixel 11 Pro Holds Black Friday Price, Offering $350 Savings",
+    "description": "The Pixel 11 Pro remains at its Black Friday low of $749 on Amazon, giving buyers a $350 discount from launch price.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-03",
+    "readTime": "3 min read",
+    "excerpt": "The Pixel 11 Pro remains at its Black Friday low of $749 on Amazon, giving buyers a $350 discount from launch price.",
+    "page": "articles/google-pixel-11-pro-holds-black-friday-price-offering-350-savings-2026-12-03.html",
+    "source_urls": [
+      "https://www.androidauthority.com/pixel-11-pro-deal-2-3742649/"
+    ]
+  },
+  {
     "id": "zzazz-unveils-liquid-pricing-model-real-time-market-value-for-information-2026-12-03",
     "title": "ZZAZZ Unveils Liquid Pricing Model: Real‑Time Market Value for Information",
     "description": "ZZAZZ introduces an AI system that assigns a live market price to every piece of data, publishing its confidence level alongside the value.",
@@ -1788,24 +1806,6 @@
     "page": "articles/air-force-cloud-breach-highlights-need-for-robust-security-during-system-upgrades-2026-11-27.html",
     "source_urls": [
       "https://www.engadget.com/2329586/hackers-reportedly-infiltrated-the-air-force-cloud-systems/"
-    ]
-  },
-  {
-    "id": "whatsapp-adds-direct-travel-esim-purchases-2026-11-27",
-    "title": "WhatsApp Adds Direct Travel eSIM Purchases",
-    "description": "WhatsApp now lets users buy travel eSIMs within the app, simplifying international connectivity for travelers.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-27",
-    "readTime": "3 min read",
-    "excerpt": "WhatsApp now lets users buy travel eSIMs within the app, simplifying international connectivity for travelers.",
-    "page": "articles/whatsapp-adds-direct-travel-esim-purchases-2026-11-27.html",
-    "source_urls": [
-      "https://www.engadget.com/2329553/whatsapp-adds-support-for-travel-esims/"
     ]
   }
 ]
