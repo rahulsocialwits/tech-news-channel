@@ -1,5 +1,23 @@
 [
   {
+    "id": "amd-unveils-zen-6-overclocking-features-that-could-boost-desktop-performance-2026-12-03",
+    "title": "AMD Unveils Zen 6 Overclocking Features That Could Boost Desktop Performance",
+    "description": "Leaked details show AMD’s upcoming Zen 6 CPUs will offer per‑chiplet control and individual core clock floors, promising higher stability and overclocking limits.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Software"
+    ],
+    "feature_image": "",
+    "date": "2026-12-03",
+    "readTime": "3 min read",
+    "excerpt": "Leaked details show AMD’s upcoming Zen 6 CPUs will offer per‑chiplet control and individual core clock floors, promising higher stability and overclocking limits.",
+    "page": "articles/amd-unveils-zen-6-overclocking-features-that-could-boost-desktop-performance-2026-12-03.html",
+    "source_urls": [
+      "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits"
+    ]
+  },
+  {
     "id": "anthropic-and-other-tech-firms-back-u-s-post-quantum-encryption-guidance-2026-12-03",
     "title": "Anthropic and Other Tech Firms Back U.S. Post‑Quantum Encryption Guidance",
     "description": "Leading AI and tech companies endorse new U.S. encryption standards aimed at protecting data against quantum‑computing threats.",
@@ -1792,24 +1810,6 @@
     "page": "articles/microsoft-365-companion-apps-to-disappear-as-memory-usage-rises-2026-11-27.html",
     "source_urls": [
       "https://www.xda-developers.com/microsoft-365-companion-apps-are-going-away-because-they-were-taking-up-too-much-memory/"
-    ]
-  },
-  {
-    "id": "samsung-messages-adds-hands-free-texting-features-2026-11-27",
-    "title": "Samsung Messages Adds Hands‑Free Texting Features",
-    "description": "Samsung’s messaging app will soon let users find, send and forward texts using voice commands, expanding its hands‑free capabilities.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-27",
-    "readTime": "3 min read",
-    "excerpt": "Samsung’s messaging app will soon let users find, send and forward texts using voice commands, expanding its hands‑free capabilities.",
-    "page": "articles/samsung-messages-adds-hands-free-texting-features-2026-11-27.html",
-    "source_urls": [
-      "https://www.androidauthority.com/samsung-messages-hands-free-texting-update-3740679/"
     ]
   }
 ]
