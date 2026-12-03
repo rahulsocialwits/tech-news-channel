@@ -1,5 +1,23 @@
 [
   {
+    "id": "nvidia-unveils-nemotron-4-super-and-nemotron-3-5-decision-model-at-gtc-washington-2026-12-03",
+    "title": "Nvidia Unveils Nemotron 4 Super and Nemotron 3.5 Decision Model at GTC Washington",
+    "description": "Nvidia announced its latest high‑end Nemotron 4 Super and a new Nemotron 3.5 decision model during the GTC Washington event, expanding its open‑model lineup amid shifting GPU export controls.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-03",
+    "readTime": "3 min read",
+    "excerpt": "Nvidia announced its latest high‑end Nemotron 4 Super and a new Nemotron 3.5 decision model during the GTC Washington event, expanding its open‑model lineup amid shifting GPU export controls.",
+    "page": "articles/nvidia-unveils-nemotron-4-super-and-nemotron-3-5-decision-model-at-gtc-washington-2026-12-03.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls"
+    ]
+  },
+  {
     "id": "omron-cuts-blood-pressure-monitor-replenishment-to-one-day-in-india-2026-12-03",
     "title": "OMRON Cuts Blood‑Pressure Monitor Replenishment to One Day in India",
     "description": "OMRON Healthcare’s new Chennai factory slashes supply lead times for its blood‑pressure monitors from three weeks to just one day, boosting availability for Indian patients.",
@@ -1792,24 +1810,6 @@
       "https://www.androidauthority.com/sony-bravia-theater-bar-5-deal-3740574/",
       "https://www.tomshardware.com/networking/network-switches/handy-tp-link-5-port-gigabit-ethernet-switch-returns-to-all-time-low-of-usd8-at-amazon-perfect-for-homelabbers-office-setups-and-iot-networking",
       "https://www.engadget.com/2329231/amazon-workers-plan-protests-on-black-friday-and-cyber-monday/"
-    ]
-  },
-  {
-    "id": "black-friday-2026-gaming-monitor-deals-heat-up-the-market-2026-11-27",
-    "title": "Black Friday 2026: Gaming Monitor Deals Heat Up the Market",
-    "description": "Gamers get a chance to upgrade their setups with the hottest monitor deals of Black Friday 2026, featuring high refresh rates, low response times, and competitive pricing.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-27",
-    "readTime": "3 min read",
-    "excerpt": "Gamers get a chance to upgrade their setups with the hottest monitor deals of Black Friday 2026, featuring high refresh rates, low response times, and competitive pricing.",
-    "page": "articles/black-friday-2026-gaming-monitor-deals-heat-up-the-market-2026-11-27.html",
-    "source_urls": [
-      "https://www.tomshardware.com/live/news/black-friday-2026-monitor-deals"
     ]
   }
 ]
