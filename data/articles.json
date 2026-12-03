@@ -1,5 +1,23 @@
 [
   {
+    "id": "anthropic-and-other-tech-firms-back-u-s-post-quantum-encryption-guidance-2026-12-03",
+    "title": "Anthropic and Other Tech Firms Back U.S. Post‑Quantum Encryption Guidance",
+    "description": "Leading AI and tech companies endorse new U.S. encryption standards aimed at protecting data against quantum‑computing threats.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Security"
+    ],
+    "feature_image": "",
+    "date": "2026-12-03",
+    "readTime": "3 min read",
+    "excerpt": "Leading AI and tech companies endorse new U.S. encryption standards aimed at protecting data against quantum‑computing threats.",
+    "page": "articles/anthropic-and-other-tech-firms-back-u-s-post-quantum-encryption-guidance-2026-12-03.html",
+    "source_urls": [
+      "https://www.thehindu.com/sci-tech/technology/anthropic-others-support-us-post-quantum-encryption-guidance/article71771892.ece"
+    ]
+  },
+  {
     "id": "openai-faces-human-rights-complaint-over-carbon-footprint-2026-12-03",
     "title": "OpenAI Faces Human Rights Complaint Over Carbon Footprint",
     "description": "A United Nations complaint alleges that OpenAI’s AI models could match a medium‑size country’s emissions by 2030, prompting scrutiny of the company’s environmental impact.",
@@ -1792,24 +1810,6 @@
     "page": "articles/samsung-messages-adds-hands-free-texting-features-2026-11-27.html",
     "source_urls": [
       "https://www.androidauthority.com/samsung-messages-hands-free-texting-update-3740679/"
-    ]
-  },
-  {
-    "id": "apple-removes-minimax-ai-chatbot-amid-child-safety-concerns-2026-11-27",
-    "title": "Apple Removes MiniMax AI Chatbot Amid Child‑Safety Concerns",
-    "description": "Apple has pulled the MiniMax AI chatbot from its App Store after safety worries surfaced over its handling of child content.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-27",
-    "readTime": "3 min read",
-    "excerpt": "Apple has pulled the MiniMax AI chatbot from its App Store after safety worries surfaced over its handling of child content.",
-    "page": "articles/apple-removes-minimax-ai-chatbot-amid-child-safety-concerns-2026-11-27.html",
-    "source_urls": [
-      "https://indianexpress.com/article/technology/artificial-intelligence/apple-pulls-minimax-ai-chatbot-from-app-store-over-child-safety-concerns-10980524/"
     ]
   }
 ]
