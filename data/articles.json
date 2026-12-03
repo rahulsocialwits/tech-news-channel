@@ -1,5 +1,23 @@
 [
   {
+    "id": "openai-faces-human-rights-complaint-over-carbon-footprint-2026-12-03",
+    "title": "OpenAI Faces Human Rights Complaint Over Carbon Footprint",
+    "description": "A United Nations complaint alleges that OpenAI’s AI models could match a medium‑size country’s emissions by 2030, prompting scrutiny of the company’s environmental impact.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-03",
+    "readTime": "3 min read",
+    "excerpt": "A United Nations complaint alleges that OpenAI’s AI models could match a medium‑size country’s emissions by 2030, prompting scrutiny of the company’s environmental impact.",
+    "page": "articles/openai-faces-human-rights-complaint-over-carbon-footprint-2026-12-03.html",
+    "source_urls": [
+      "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/"
+    ]
+  },
+  {
     "id": "highpoint-rocket-7602l-delivers-dual-gen5-ssds-with-bootable-raid-and-active-cooling-2026-12-03",
     "title": "HighPoint Rocket 7602L Delivers Dual Gen5 SSDs with Bootable RAID and Active Cooling",
     "description": "HighPoint’s Rocket 7602L motherboard supports two Gen5 M.2 NVMe drives, bootable RAID, USB‑C monitoring and active cooling for $299.",
@@ -1792,24 +1810,6 @@
     "page": "articles/apple-removes-minimax-ai-chatbot-amid-child-safety-concerns-2026-11-27.html",
     "source_urls": [
       "https://indianexpress.com/article/technology/artificial-intelligence/apple-pulls-minimax-ai-chatbot-from-app-store-over-child-safety-concerns-10980524/"
-    ]
-  },
-  {
-    "id": "ai-powered-agents-drive-five-cyber-attacks-in-switzerland-says-government-2026-11-27",
-    "title": "AI‑Powered Agents Drive Five Cyber Attacks in Switzerland, Says Government",
-    "description": "Swiss authorities confirm AI agents were used in five recent cyber attacks, with four successful breaches, highlighting growing threat of autonomous threat actors.",
-    "category": "Technology",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-27",
-    "readTime": "3 min read",
-    "excerpt": "Swiss authorities confirm AI agents were used in five recent cyber attacks, with four successful breaches, highlighting growing threat of autonomous threat actors.",
-    "page": "articles/ai-powered-agents-drive-five-cyber-attacks-in-switzerland-says-government-2026-11-27.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/ai-agents-used-in-five-cyber-attacks-in-switzerland-government-says/article71749266.ece"
     ]
   }
 ]
