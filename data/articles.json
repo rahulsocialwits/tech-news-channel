@@ -1,5 +1,23 @@
 [
   {
+    "id": "vivo-unveils-watch-gt2-a-smartwatch-that-balances-design-health-features-and-battery-life-2026-12-04",
+    "title": "Vivo Unveils Watch GT2, A Smartwatch That Balances Design, Health Features and Battery Life",
+    "description": "Vivo’s new Watch GT2 offers a premium look, robust health tracking and a battery that lasts up to a week, according to the company’s first‑hand review.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-04",
+    "readTime": "3 min read",
+    "excerpt": "Vivo’s new Watch GT2 offers a premium look, robust health tracking and a battery that lasts up to a week, according to the company’s first‑hand review.",
+    "page": "articles/vivo-unveils-watch-gt2-a-smartwatch-that-balances-design-health-features-and-battery-life-2026-12-04.html",
+    "source_urls": [
+      "https://www.thehindu.com/sci-tech/technology/gadgets/vivo-watch-gt2-great-combo-of-crucial-features-and-battery-life/article71776039.ece"
+    ]
+  },
+  {
     "id": "samsung-s-6k-odyssey-g8-falls-short-of-the-hype-2026-12-04",
     "title": "Samsung’s 6K Odyssey G8 Falls Short of the Hype",
     "description": "The first 6K gaming monitor from Samsung, the Odyssey G8, delivers stunning resolution but struggles with performance and price, leaving gamers questioning its value.",
@@ -1782,24 +1800,6 @@
     "page": "articles/nvidia-blackwell-ai-racks-surface-in-china-amid-export-control-violations-2026-11-28.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang"
-    ]
-  },
-  {
-    "id": "protecting-your-google-gemini-experience-essential-security-settings-you-should-enable-2026-11-28",
-    "title": "Protecting Your Google Gemini Experience: Essential Security Settings You Should Enable",
-    "description": "Learn how to secure your Google Gemini conversations by enabling key privacy settings and best practices.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Security"
-    ],
-    "feature_image": "",
-    "date": "2026-11-28",
-    "readTime": "3 min read",
-    "excerpt": "Learn how to secure your Google Gemini conversations by enabling key privacy settings and best practices.",
-    "page": "articles/protecting-your-google-gemini-experience-essential-security-settings-you-should-enable-2026-11-28.html",
-    "source_urls": [
-      "https://www.engadget.com/2325814/important-gemini-security-settings-should-be-using/"
     ]
   }
 ]
