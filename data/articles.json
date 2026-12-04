@@ -1,5 +1,23 @@
 [
   {
+    "id": "governance-for-ai-at-scale-designing-invisible-frictionless-controls-2026-12-04",
+    "title": "Governance for AI at Scale: Designing Invisible, Frictionless Controls",
+    "description": "A new MIT Technology Review piece outlines how AI systems can be governed with minimal user friction, emphasizing the need for transparent, user‑centric design.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-04",
+    "readTime": "3 min read",
+    "excerpt": "A new MIT Technology Review piece outlines how AI systems can be governed with minimal user friction, emphasizing the need for transparent, user‑centric design.",
+    "page": "articles/governance-for-ai-at-scale-designing-invisible-frictionless-controls-2026-12-04.html",
+    "source_urls": [
+      "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+    ]
+  },
+  {
     "id": "t-rowe-price-mobilizes-880-million-to-back-late-stage-ai-and-data-giants-2026-12-04",
     "title": "T. Rowe Price Mobilizes $880 Million to Back Late‑Stage AI and Data Giants",
     "description": "The 89‑year‑old asset manager has committed nearly $880 million to invest in late‑stage startups such as Anthropic and Databricks, positioning itself for the next wave of AI and data‑science companies.",
@@ -1783,24 +1801,6 @@
     "page": "articles/sandisk-unveils-record-low-2tb-pcie-5-0-ssd-for-black-friday-2026-11-28.html",
     "source_urls": [
       "https://www.tomshardware.com/pc-components/sandisks-lightning-fast-optimus-gx-pro-8100-2tb-nvme-ssd-is-21-percent-off-and-usd0-18-cents-per-gb-usd349-for-a-pcie-5-0-m-2-ssd-is-about-as-good-as-it-gets-for-black-friday"
-    ]
-  },
-  {
-    "id": "garmin-fenix-8-pro-drops-to-record-low-849-99-in-black-friday-deal-2026-11-28",
-    "title": "Garmin Fenix 8 Pro Drops to Record‑Low $849.99 in Black Friday Deal",
-    "description": "The 51mm Garmin Fenix 8 Pro smartwatch, featuring LTE and satellite messaging, is now available for $849.99, a $350 savings from its original price.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-28",
-    "readTime": "3 min read",
-    "excerpt": "The 51mm Garmin Fenix 8 Pro smartwatch, featuring LTE and satellite messaging, is now available for $849.99, a $350 savings from its original price.",
-    "page": "articles/garmin-fenix-8-pro-drops-to-record-low-849-99-in-black-friday-deal-2026-11-28.html",
-    "source_urls": [
-      "https://www.androidauthority.com/garmin-fenix-8-pro-51mm-deal-3741055/"
     ]
   }
 ]
