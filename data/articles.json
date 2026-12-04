@@ -1,5 +1,23 @@
 [
   {
+    "id": "dune-3-gets-an-imax-shaped-popcorn-bucket-a-new-fan-friendly-gadget-2026-12-04",
+    "title": "Dune 3 Gets an IMAX‑Shaped Popcorn Bucket—A New Fan‑Friendly Gadget",
+    "description": "The latest Dune 3 release includes a popcorn bucket shaped like an IMAX projector, offering fans a quirky, cinema‑themed snack container.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-04",
+    "readTime": "3 min read",
+    "excerpt": "The latest Dune 3 release includes a popcorn bucket shaped like an IMAX projector, offering fans a quirky, cinema‑themed snack container.",
+    "page": "articles/dune-3-gets-an-imax-shaped-popcorn-bucket-a-new-fan-friendly-gadget-2026-12-04.html",
+    "source_urls": [
+      "https://www.engadget.com/2335582/dune-3-is-getting-an-imax-projector-shaped-popcorn-bucket/"
+    ]
+  },
+  {
     "id": "sony-opens-pre-order-window-for-refurbished-playstation-5-amid-shortage-2026-12-04",
     "title": "Sony Opens Pre‑Order Window for Refurbished PlayStation 5 Amid Shortage",
     "description": "Sony now lets gamers pre‑order refurbished PS5 units as the console remains scarce in retail stores.",
@@ -1788,24 +1806,6 @@
       "https://www.androidauthority.com/ice-blue-konkr-pocket-advance-3741052/",
       "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
       "https://www.wired.com/story/best-black-friday-deals-11-27-2026/"
-    ]
-  },
-  {
-    "id": "lenovo-loq-notebook-with-arc-b390-graphics-hits-799-this-black-friday-2026-11-28",
-    "title": "Lenovo LOQ Notebook with Arc B390 Graphics Hits $799 This Black Friday",
-    "description": "Lenovo’s LOQ gaming notebook, powered by Intel Arc B390, is available for just $799 during Black Friday sales.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-28",
-    "readTime": "3 min read",
-    "excerpt": "Lenovo’s LOQ gaming notebook, powered by Intel Arc B390, is available for just $799 during Black Friday sales.",
-    "page": "articles/lenovo-loq-notebook-with-arc-b390-graphics-hits-799-this-black-friday-2026-11-28.html",
-    "source_urls": [
-      "https://www.tomshardware.com/laptops/gaming-laptops/this-lenovo-loq-notebook-with-arc-b390-graphics-is-just-usd799-this-black-friday-get-a-gaming-ready-panther-lake-laptop-for-a-super-low-price"
     ]
   }
 ]
