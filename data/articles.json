@@ -1,5 +1,23 @@
 [
   {
+    "id": "samsung-s-6k-odyssey-g8-falls-short-of-the-hype-2026-12-04",
+    "title": "Samsung’s 6K Odyssey G8 Falls Short of the Hype",
+    "description": "The first 6K gaming monitor from Samsung, the Odyssey G8, delivers stunning resolution but struggles with performance and price, leaving gamers questioning its value.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-04",
+    "readTime": "3 min read",
+    "excerpt": "The first 6K gaming monitor from Samsung, the Odyssey G8, delivers stunning resolution but struggles with performance and price, leaving gamers questioning its value.",
+    "page": "articles/samsung-s-6k-odyssey-g8-falls-short-of-the-hype-2026-12-04.html",
+    "source_urls": [
+      "https://www.engadget.com/2335006/samsung-odyssey-g8-6k-review/"
+    ]
+  },
+  {
     "id": "shunya-labs-partners-with-google-to-accelerate-voice-ai-innovation-in-india-2026-12-04",
     "title": "Shunya Labs Partners with Google to Accelerate Voice AI Innovation in India",
     "description": "Voice‑AI startup Shunya Labs joins forces with Google’s AI and startup programs to boost research, policy dialogue and investment in India’s evolving AI ecosystem.",
@@ -1782,24 +1800,6 @@
     "page": "articles/protecting-your-google-gemini-experience-essential-security-settings-you-should-enable-2026-11-28.html",
     "source_urls": [
       "https://www.engadget.com/2325814/important-gemini-security-settings-should-be-using/"
-    ]
-  },
-  {
-    "id": "sakana-ai-s-homegrown-models-aim-to-boost-japan-s-industrial-competitiveness-2026-11-28",
-    "title": "Sakana AI’s Homegrown Models Aim to Boost Japan’s Industrial Competitiveness",
-    "description": "Sakana AI is developing domestic AI models to strengthen Japan’s industrial sector and address national security concerns.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-28",
-    "readTime": "3 min read",
-    "excerpt": "Sakana AI is developing domestic AI models to strengthen Japan’s industrial sector and address national security concerns.",
-    "page": "articles/sakana-ai-s-homegrown-models-aim-to-boost-japan-s-industrial-competitiveness-2026-11-28.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
     ]
   }
 ]
