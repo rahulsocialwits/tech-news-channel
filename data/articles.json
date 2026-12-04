@@ -1,5 +1,23 @@
 [
   {
+    "id": "lego-unveils-standalone-smart-brick-bringing-smart-building-to-every-creator-2026-12-04",
+    "title": "LEGO Unveils Standalone SMART Brick, Bringing Smart Building to Every Creator",
+    "description": "LEGO’s new SMART Brick will ship next year as a $30 standalone kit, enabling users to build smart, connected models without a full set.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-04",
+    "readTime": "3 min read",
+    "excerpt": "LEGO’s new SMART Brick will ship next year as a $30 standalone kit, enabling users to build smart, connected models without a full set.",
+    "page": "articles/lego-unveils-standalone-smart-brick-bringing-smart-building-to-every-creator-2026-12-04.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/lego-is-finally-selling-the-smart-brick-alone-for-usd30-including-an-all-in-one-activator-81-piece-set-with-a-smart-brick-and-charger-for-usd40"
+    ]
+  },
+  {
     "id": "vivo-unveils-watch-gt2-a-smartwatch-that-balances-design-health-features-and-battery-life-2026-12-04",
     "title": "Vivo Unveils Watch GT2, A Smartwatch That Balances Design, Health Features and Battery Life",
     "description": "Vivo’s new Watch GT2 offers a premium look, robust health tracking and a battery that lasts up to a week, according to the company’s first‑hand review.",
@@ -1782,24 +1800,6 @@
     "page": "articles/openai-fires-back-with-countersuit-against-apple-over-vendor-pressure-2026-11-28.html",
     "source_urls": [
       "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
-    ]
-  },
-  {
-    "id": "nvidia-blackwell-ai-racks-surface-in-china-amid-export-control-violations-2026-11-28",
-    "title": "Nvidia Blackwell AI Racks Surface in China Amid Export‑Control Violations",
-    "description": "Reports reveal banned Nvidia Blackwell AI chips installed in a Chinese data center linked to a suspected spy, raising concerns over export‑control compliance.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-28",
-    "readTime": "3 min read",
-    "excerpt": "Reports reveal banned Nvidia Blackwell AI chips installed in a Chinese data center linked to a suspected spy, raising concerns over export‑control compliance.",
-    "page": "articles/nvidia-blackwell-ai-racks-surface-in-china-amid-export-control-violations-2026-11-28.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang"
     ]
   }
 ]
