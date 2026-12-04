@@ -1,5 +1,23 @@
 [
   {
+    "id": "meta-enables-third-party-eu-apps-to-join-whatsapp-group-chats-2026-12-04",
+    "title": "Meta Enables Third‑Party EU Apps to Join WhatsApp Group Chats",
+    "description": "Meta’s new policy lets users add external EU messaging apps to WhatsApp group chats, expanding cross‑platform collaboration.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Gadgets"
+    ],
+    "feature_image": "",
+    "date": "2026-12-04",
+    "readTime": "3 min read",
+    "excerpt": "Meta’s new policy lets users add external EU messaging apps to WhatsApp group chats, expanding cross‑platform collaboration.",
+    "page": "articles/meta-enables-third-party-eu-apps-to-join-whatsapp-group-chats-2026-12-04.html",
+    "source_urls": [
+      "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/"
+    ]
+  },
+  {
     "id": "lithuania-s-tech-zity-vilnius-opens-as-europe-s-largest-tech-campus-2026-12-04",
     "title": "Lithuania’s Tech Zity Vilnius Opens as Europe’s Largest Tech Campus",
     "description": "Former textile factory turned tech campus aims to become Europe’s biggest hub for innovation and startups.",
@@ -1783,24 +1801,6 @@
     "source_urls": [
       "https://9to5google.com/2026/11/28/narwal-freo-20-robot-vacuum-review/",
       "https://www.androidauthority.com/sony-bravia-theater-trio-deal-3740575/"
-    ]
-  },
-  {
-    "id": "dual-gpu-pcs-return-powered-by-local-ai-workloads-2026-11-28",
-    "title": "Dual‑GPU PCs Return, Powered by Local AI Workloads",
-    "description": "Consumers can now run two GPUs in a single PC, a move driven by the rise of local AI applications rather than gaming.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-28",
-    "readTime": "3 min read",
-    "excerpt": "Consumers can now run two GPUs in a single PC, a move driven by the rise of local AI applications rather than gaming.",
-    "page": "articles/dual-gpu-pcs-return-powered-by-local-ai-workloads-2026-11-28.html",
-    "source_urls": [
-      "https://www.xda-developers.com/running-two-gpus-is-back-but-not-for-games/"
     ]
   }
 ]
