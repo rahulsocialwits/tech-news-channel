@@ -1,5 +1,23 @@
 [
   {
+    "id": "sony-opens-pre-order-window-for-refurbished-playstation-5-amid-shortage-2026-12-04",
+    "title": "Sony Opens Pre‑Order Window for Refurbished PlayStation 5 Amid Shortage",
+    "description": "Sony now lets gamers pre‑order refurbished PS5 units as the console remains scarce in retail stores.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-04",
+    "readTime": "3 min read",
+    "excerpt": "Sony now lets gamers pre‑order refurbished PS5 units as the console remains scarce in retail stores.",
+    "page": "articles/sony-opens-pre-order-window-for-refurbished-playstation-5-amid-shortage-2026-12-04.html",
+    "source_urls": [
+      "https://www.engadget.com/2335689/sony-will-now-let-you-pre-order-a-refurbished-playstation-5/"
+    ]
+  },
+  {
     "id": "google-pixel-11-pro-holds-black-friday-price-offering-350-savings-2026-12-03",
     "title": "Google Pixel 11 Pro Holds Black Friday Price, Offering $350 Savings",
     "description": "The Pixel 11 Pro remains at its Black Friday low of $749 on Amazon, giving buyers a $350 discount from launch price.",
@@ -1788,24 +1806,6 @@
     "page": "articles/lenovo-loq-notebook-with-arc-b390-graphics-hits-799-this-black-friday-2026-11-28.html",
     "source_urls": [
       "https://www.tomshardware.com/laptops/gaming-laptops/this-lenovo-loq-notebook-with-arc-b390-graphics-is-just-usd799-this-black-friday-get-a-gaming-ready-panther-lake-laptop-for-a-super-low-price"
-    ]
-  },
-  {
-    "id": "air-force-cloud-breach-highlights-need-for-robust-security-during-system-upgrades-2026-11-27",
-    "title": "Air Force Cloud Breach Highlights Need for Robust Security During System Upgrades",
-    "description": "A recent breach of the U.S. Air Force’s cloud infrastructure during a routine upgrade underscores the importance of stringent security protocols in government cloud environments.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-27",
-    "readTime": "3 min read",
-    "excerpt": "A recent breach of the U.S. Air Force’s cloud infrastructure during a routine upgrade underscores the importance of stringent security protocols in government cloud environments.",
-    "page": "articles/air-force-cloud-breach-highlights-need-for-robust-security-during-system-upgrades-2026-11-27.html",
-    "source_urls": [
-      "https://www.engadget.com/2329586/hackers-reportedly-infiltrated-the-air-force-cloud-systems/"
     ]
   }
 ]
