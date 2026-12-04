@@ -1,5 +1,23 @@
 [
   {
+    "id": "from-scripts-to-desktop-apps-google-antigravity-turns-python-into-a-full-featured-windows--2026-12-04",
+    "title": "From Scripts to Desktop Apps: Google Antigravity Turns Python Into a Full‑Featured Windows Program",
+    "description": "Learn how Google Antigravity lets developers package Python scripts into native desktop applications with minimal effort.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-04",
+    "readTime": "3 min read",
+    "excerpt": "Learn how Google Antigravity lets developers package Python scripts into native desktop applications with minimal effort.",
+    "page": "articles/from-scripts-to-desktop-apps-google-antigravity-turns-python-into-a-full-featured-windows--2026-12-04.html",
+    "source_urls": [
+      "https://www.xda-developers.com/used-google-antigravity-turn-python-scripts-real-desktop-app/"
+    ]
+  },
+  {
     "id": "governance-for-ai-at-scale-designing-invisible-frictionless-controls-2026-12-04",
     "title": "Governance for AI at Scale: Designing Invisible, Frictionless Controls",
     "description": "A new MIT Technology Review piece outlines how AI systems can be governed with minimal user friction, emphasizing the need for transparent, user‑centric design.",
@@ -1783,24 +1801,6 @@
     "page": "articles/lineageos-24-pc-port-brings-android-17-to-laptops-2026-11-28.html",
     "source_urls": [
       "https://www.androidauthority.com/lineageos-pc-port-3741004/"
-    ]
-  },
-  {
-    "id": "sandisk-unveils-record-low-2tb-pcie-5-0-ssd-for-black-friday-2026-11-28",
-    "title": "SanDisk Unveils Record‑Low 2TB PCIe 5.0 SSD for Black Friday",
-    "description": "SanDisk’s Optimus GX Pro 8100 2TB PCIe 5.0 SSD drops to $349, offering one of the cheapest Gen5 drives for gamers and creators.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-28",
-    "readTime": "3 min read",
-    "excerpt": "SanDisk’s Optimus GX Pro 8100 2TB PCIe 5.0 SSD drops to $349, offering one of the cheapest Gen5 drives for gamers and creators.",
-    "page": "articles/sandisk-unveils-record-low-2tb-pcie-5-0-ssd-for-black-friday-2026-11-28.html",
-    "source_urls": [
-      "https://www.tomshardware.com/pc-components/sandisks-lightning-fast-optimus-gx-pro-8100-2tb-nvme-ssd-is-21-percent-off-and-usd0-18-cents-per-gb-usd349-for-a-pcie-5-0-m-2-ssd-is-about-as-good-as-it-gets-for-black-friday"
     ]
   }
 ]
