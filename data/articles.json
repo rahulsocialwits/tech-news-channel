@@ -1,5 +1,23 @@
 [
   {
+    "id": "ibm-unveils-first-physical-quantum-computer-in-india-s-amaravati-quantum-valley-2026-12-04",
+    "title": "IBM Unveils First Physical Quantum Computer in India’s Amaravati Quantum Valley",
+    "description": "IBM’s arrival in Amaravati marks India’s entry as the eighth nation hosting a commercial quantum system, boosting local research and industry.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "AI"
+    ],
+    "feature_image": "",
+    "date": "2026-12-04",
+    "readTime": "3 min read",
+    "excerpt": "IBM’s arrival in Amaravati marks India’s entry as the eighth nation hosting a commercial quantum system, boosting local research and industry.",
+    "page": "articles/ibm-unveils-first-physical-quantum-computer-in-india-s-amaravati-quantum-valley-2026-12-04.html",
+    "source_urls": [
+      "https://www.thehindu.com/news/national/andhra-pradesh/amaravati-quantum-valleys-year-from-a-foundation-stone-to-ibms-quantum-hardware/article71772426.ece"
+    ]
+  },
+  {
     "id": "from-scripts-to-desktop-apps-google-antigravity-turns-python-into-a-full-featured-windows--2026-12-04",
     "title": "From Scripts to Desktop Apps: Google Antigravity Turns Python Into a Full‑Featured Windows Program",
     "description": "Learn how Google Antigravity lets developers package Python scripts into native desktop applications with minimal effort.",
@@ -1783,24 +1801,6 @@
     "page": "articles/openai-countersues-apple-over-alleged-trade-secret-theft-2026-11-28.html",
     "source_urls": [
       "https://indianexpress.com/article/technology/openai-countersues-apple-accuses-iphone-maker-of-stealing-trade-secrets-10982117/"
-    ]
-  },
-  {
-    "id": "lineageos-24-pc-port-brings-android-17-to-laptops-2026-11-28",
-    "title": "LineageOS 24 PC Port Brings Android 17 to Laptops",
-    "description": "The new LineageOS 24 PC port lets users run Android 17 on their laptops, offering a full Android experience on desktop hardware.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-28",
-    "readTime": "3 min read",
-    "excerpt": "The new LineageOS 24 PC port lets users run Android 17 on their laptops, offering a full Android experience on desktop hardware.",
-    "page": "articles/lineageos-24-pc-port-brings-android-17-to-laptops-2026-11-28.html",
-    "source_urls": [
-      "https://www.androidauthority.com/lineageos-pc-port-3741004/"
     ]
   }
 ]
