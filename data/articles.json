@@ -1,5 +1,22 @@
 [
   {
+    "id": "intel-eyes-new-capex-surge-as-foundry-clients-consider-equity-stakes-2026-12-04",
+    "title": "Intel Eyes New CapEx Surge as Foundry Clients Consider Equity Stakes",
+    "description": "Intel plans a significant increase in capital spending for new production lines, while some customers weigh equity investments to secure future capacity.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-04",
+    "readTime": "3 min read",
+    "excerpt": "Intel plans a significant increase in capital spending for new production lines, while some customers weigh equity investments to secure future capacity.",
+    "page": "articles/intel-eyes-new-capex-surge-as-foundry-clients-consider-equity-stakes-2026-12-04.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered"
+    ]
+  },
+  {
     "id": "lego-unveils-standalone-smart-brick-bringing-smart-building-to-every-creator-2026-12-04",
     "title": "LEGO Unveils Standalone SMART Brick, Bringing Smart Building to Every Creator",
     "description": "LEGO’s new SMART Brick will ship next year as a $30 standalone kit, enabling users to build smart, connected models without a full set.",
@@ -1782,24 +1799,6 @@
     "page": "articles/samsung-galaxy-s26-ultra-512gb-drops-450-on-amazon-2026-11-29.html",
     "source_urls": [
       "https://www.androidauthority.com/galaxy-s26-ultra-512gb-deal-2-3741049/"
-    ]
-  },
-  {
-    "id": "openai-fires-back-with-countersuit-against-apple-over-vendor-pressure-2026-11-28",
-    "title": "OpenAI Fires Back With Countersuit Against Apple Over Vendor Pressure",
-    "description": "OpenAI counters Apple’s lawsuit, alleging the tech giant unlawfully pressured vendors to limit competition.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-28",
-    "readTime": "3 min read",
-    "excerpt": "OpenAI counters Apple’s lawsuit, alleging the tech giant unlawfully pressured vendors to limit competition.",
-    "page": "articles/openai-fires-back-with-countersuit-against-apple-over-vendor-pressure-2026-11-28.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
     ]
   }
 ]
