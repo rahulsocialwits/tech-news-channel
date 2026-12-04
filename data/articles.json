@@ -1,5 +1,23 @@
 [
   {
+    "id": "lithuania-s-tech-zity-vilnius-opens-as-europe-s-largest-tech-campus-2026-12-04",
+    "title": "Lithuania’s Tech Zity Vilnius Opens as Europe’s Largest Tech Campus",
+    "description": "Former textile factory turned tech campus aims to become Europe’s biggest hub for innovation and startups.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Startups"
+    ],
+    "feature_image": "",
+    "date": "2026-12-04",
+    "readTime": "3 min read",
+    "excerpt": "Former textile factory turned tech campus aims to become Europe’s biggest hub for innovation and startups.",
+    "page": "articles/lithuania-s-tech-zity-vilnius-opens-as-europe-s-largest-tech-campus-2026-12-04.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/"
+    ]
+  },
+  {
     "id": "justin-bieber-debuts-25-usb-c-wired-earbuds-challenging-the-bluetooth-dominance-2026-12-04",
     "title": "Justin Bieber Debuts $25 USB‑C Wired Earbuds, Challenging the Bluetooth Dominance",
     "description": "Pop star Justin Bieber launches affordable USB‑C wired earbuds, sparking debate over the future of wired audio.",
@@ -1783,24 +1801,6 @@
     "page": "articles/dual-gpu-pcs-return-powered-by-local-ai-workloads-2026-11-28.html",
     "source_urls": [
       "https://www.xda-developers.com/running-two-gpus-is-back-but-not-for-games/"
-    ]
-  },
-  {
-    "id": "thermaltake-unveils-budget-rtx-5060-ti-gaming-desktops-at-1-299-2026-11-28",
-    "title": "Thermaltake Unveils Budget RTX 5060 Ti Gaming Desktops at $1,299",
-    "description": "Thermaltake offers new prebuilt gaming PCs featuring Nvidia RTX 5060 Ti graphics, 1TB storage, and an Intel AI software bundle for holiday shoppers.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-28",
-    "readTime": "3 min read",
-    "excerpt": "Thermaltake offers new prebuilt gaming PCs featuring Nvidia RTX 5060 Ti graphics, 1TB storage, and an Intel AI software bundle for holiday shoppers.",
-    "page": "articles/thermaltake-unveils-budget-rtx-5060-ti-gaming-desktops-at-1-299-2026-11-28.html",
-    "source_urls": [
-      "https://www.tomshardware.com/desktops/gaming-pcs/thermaltakes-budget-rtx-5060-ti-gaming-desktops-are-as-little-as-usd1-299-choose-between-ddr4-and-ddr5-configurations-with-up-to-usd100-off"
     ]
   }
 ]
