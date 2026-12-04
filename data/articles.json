@@ -1,5 +1,23 @@
 [
   {
+    "id": "big-tech-races-to-shield-encryption-from-ai-and-quantum-threats-2026-12-04",
+    "title": "Big Tech Races to Shield Encryption from AI and Quantum Threats",
+    "description": "Major technology firms accelerate upgrades to protect encryption against emerging AI and quantum computer attacks.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Cybersecurity"
+    ],
+    "feature_image": "",
+    "date": "2026-12-04",
+    "readTime": "3 min read",
+    "excerpt": "Major technology firms accelerate upgrades to protect encryption against emerging AI and quantum computer attacks.",
+    "page": "articles/big-tech-races-to-shield-encryption-from-ai-and-quantum-threats-2026-12-04.html",
+    "source_urls": [
+      "https://www.thehindu.com/sci-tech/technology/big-tech-races-to-protect-encryption-from-ai-and-quantum-computers/article71775703.ece"
+    ]
+  },
+  {
     "id": "dune-3-gets-an-imax-shaped-popcorn-bucket-a-new-fan-friendly-gadget-2026-12-04",
     "title": "Dune 3 Gets an IMAX‑Shaped Popcorn Bucket—A New Fan‑Friendly Gadget",
     "description": "The latest Dune 3 release includes a popcorn bucket shaped like an IMAX projector, offering fans a quirky, cinema‑themed snack container.",
@@ -1784,28 +1802,6 @@
     "page": "articles/sandisk-unveils-ultra-fast-2tb-portable-ssd-at-record-low-price-2026-11-28.html",
     "source_urls": [
       "https://www.androidauthority.com/sandisk-2tb-portable-ssd-deal-3741056/"
-    ]
-  },
-  {
-    "id": "black-friday-2026-top-tech-deals-for-every-budget-2026-11-28",
-    "title": "Black Friday 2026: Top Tech Deals for Every Budget",
-    "description": "Discover the best Black Friday tech bargains of 2026, from OLED gaming monitors to smart displays and gaming accessories, all highlighted by top reviewers.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-28",
-    "readTime": "3 min read",
-    "excerpt": "Discover the best Black Friday tech bargains of 2026, from OLED gaming monitors to smart displays and gaming accessories, all highlighted by top reviewers.",
-    "page": "articles/black-friday-2026-top-tech-deals-for-every-budget-2026-11-28.html",
-    "source_urls": [
-      "https://www.tomshardware.com/pc-components/get-a-perfect-alienware-4k-oled-32-display-with-rgb-subpixels-for-usd150-off-165-hz-refresh-rate-1000-nits-hdr-and-dolby-vision-support-with-the-aw3226q",
-      "https://9to5google.com/2026/11/27/amazon-echo-show-black-friday-google-nest-hub/",
-      "https://www.androidauthority.com/ice-blue-konkr-pocket-advance-3741052/",
-      "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-      "https://www.wired.com/story/best-black-friday-deals-11-27-2026/"
     ]
   }
 ]
