@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-unveils-android-18-beta-1-with-faster-responsiveness-and-easier-photo-sharing-2026-12-05",
+    "title": "Google Unveils Android 18 Beta 1 with Faster Responsiveness and Easier Photo Sharing",
+    "description": "Google’s latest Android 18 beta brings smoother performance and streamlined photo sharing, marking a step toward more frequent quarterly updates.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-05",
+    "readTime": "3 min read",
+    "excerpt": "Google’s latest Android 18 beta brings smoother performance and streamlined photo sharing, marking a step toward more frequent quarterly updates.",
+    "page": "articles/google-unveils-android-18-beta-1-with-faster-responsiveness-and-easier-photo-sharing-2026-12-05.html",
+    "source_urls": [
+      "https://www.androidauthority.com/android-18-release-schedule-timeline-3743208/"
+    ]
+  },
+  {
     "id": "android-18-beta-brings-new-lock-screen-shortcuts-and-notification-badges-to-pixel-2026-12-05",
     "title": "Android 18 Beta Brings New Lock‑Screen Shortcuts and Notification Badges to Pixel",
     "description": "Google’s first Android 18 Beta introduces lock‑screen shortcut previews and notification badge support for Pixel phones, enhancing quick‑access functionality.",
@@ -1779,24 +1797,6 @@
     "page": "articles/diy-smart-air-purifier-build-your-own-esp32-s3-air-quality-monitor-2026-11-29.html",
     "source_urls": [
       "https://www.xda-developers.com/someone-built-a-smart-air-purifier-with-an-esp32-s3-and-so-can-you/"
-    ]
-  },
-  {
-    "id": "cyber-monday-gaming-pc-deals-heat-up-as-rtx-5090-and-5070-models-go-live-2026-11-29",
-    "title": "Cyber Monday Gaming PC Deals Heat Up as RTX 5090 and 5070 Models Go Live",
-    "description": "Gamers can snag the latest RTX 5090, 5070, and 5060 PCs at Cyber Monday prices, with top picks already available for purchase.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Gaming"
-    ],
-    "feature_image": "",
-    "date": "2026-11-29",
-    "readTime": "3 min read",
-    "excerpt": "Gamers can snag the latest RTX 5090, 5070, and 5060 PCs at Cyber Monday prices, with top picks already available for purchase.",
-    "page": "articles/cyber-monday-gaming-pc-deals-heat-up-as-rtx-5090-and-5070-models-go-live-2026-11-29.html",
-    "source_urls": [
-      "https://www.tomshardware.com/live/news/cyber-monday-gaming-pc-deals-2026"
     ]
   }
 ]
