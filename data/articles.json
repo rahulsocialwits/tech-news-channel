@@ -1,5 +1,23 @@
 [
   {
+    "id": "matter-enabled-smart-plugs-hit-20-for-a-3-pack-offering-local-control-and-scheduling-2026-12-05",
+    "title": "Matter‑Enabled Smart Plugs Hit $20 for a 3‑Pack, Offering Local Control and Scheduling",
+    "description": "A new bundle of three mini smart plugs, now available for $20, supports Matter, local control, and scheduling features for home automation.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-05",
+    "readTime": "3 min read",
+    "excerpt": "A new bundle of three mini smart plugs, now available for $20, supports Matter, local control, and scheduling features for home automation.",
+    "page": "articles/matter-enabled-smart-plugs-hit-20-for-a-3-pack-offering-local-control-and-scheduling-2026-12-05.html",
+    "source_urls": [
+      "https://www.xda-developers.com/this-3-pack-of-small-smart-plugs-drops-to-20/"
+    ]
+  },
+  {
     "id": "youtube-moves-to-exclude-ai-generated-music-from-subscription-revenue-2026-12-05",
     "title": "YouTube Moves to Exclude AI‑Generated Music from Subscription Revenue",
     "description": "YouTube will no longer count AI‑generated music toward its subscription earnings, a shift that could reshape the platform’s monetization model for creators and advertisers.",
@@ -1779,24 +1797,6 @@
     "page": "articles/spacex-s-starlink-satellite-network-used-in-iran-s-military-operations-reports-techcrunch-2026-11-29.html",
     "source_urls": [
       "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
-    ]
-  },
-  {
-    "id": "offline-ai-on-a-raspberry-pi-5-a-new-frontier-for-edge-development-2026-11-29",
-    "title": "Offline AI on a Raspberry Pi 5: A New Frontier for Edge Development",
-    "description": "A Raspberry Pi 5 with the AI HAT+ 2 now runs a private, offline GitHub Copilot CLI, opening possibilities for developers who need local code assistance without cloud connectivity.",
-    "category": "Software",
-    "labels": [
-      "AI",
-      "Software"
-    ],
-    "feature_image": "",
-    "date": "2026-11-29",
-    "readTime": "3 min read",
-    "excerpt": "A Raspberry Pi 5 with the AI HAT+ 2 now runs a private, offline GitHub Copilot CLI, opening possibilities for developers who need local code assistance without cloud connectivity.",
-    "page": "articles/offline-ai-on-a-raspberry-pi-5-a-new-frontier-for-edge-development-2026-11-29.html",
-    "source_urls": [
-      "https://www.xda-developers.com/someone-got-a-private-offline-github-copilot-cli-on-a-raspberry-pi-5-with-the-ai-hat-2/"
     ]
   }
 ]
