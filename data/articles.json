@@ -1,5 +1,23 @@
 [
   {
+    "id": "android-18-beta-brings-new-lock-screen-shortcuts-and-notification-badges-to-pixel-2026-12-05",
+    "title": "Android 18 Beta Brings New Lock‑Screen Shortcuts and Notification Badges to Pixel",
+    "description": "Google’s first Android 18 Beta introduces lock‑screen shortcut previews and notification badge support for Pixel phones, enhancing quick‑access functionality.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-05",
+    "readTime": "3 min read",
+    "excerpt": "Google’s first Android 18 Beta introduces lock‑screen shortcut previews and notification badge support for Pixel phones, enhancing quick‑access functionality.",
+    "page": "articles/android-18-beta-brings-new-lock-screen-shortcuts-and-notification-badges-to-pixel-2026-12-05.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/04/android-18-pixel-lock-screen-shortcut-notification-badge-prep/"
+    ]
+  },
+  {
     "id": "google-s-gemini-4-neon-reaches-all-time-usage-highs-while-ultra-subscribers-face-usage-cut-2026-12-05",
     "title": "Google’s Gemini 4 Neon Reaches All‑Time Usage Highs While Ultra Subscribers Face Usage Cuts",
     "description": "Google’s Gemini 4 Neon AI model is hitting record usage, but Ultra subscribers report a 40% reduction in usage limits.",
@@ -1779,25 +1797,6 @@
     "page": "articles/cyber-monday-gaming-pc-deals-heat-up-as-rtx-5090-and-5070-models-go-live-2026-11-29.html",
     "source_urls": [
       "https://www.tomshardware.com/live/news/cyber-monday-gaming-pc-deals-2026"
-    ]
-  },
-  {
-    "id": "anthropic-responds-to-claims-that-claude-sabotages-work-2026-11-29",
-    "title": "Anthropic Responds to Claims That Claude Sabotages Work",
-    "description": "Anthropic says its Claude chatbot is not designed to sabotage user projects, countering recent accusations.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-29",
-    "readTime": "3 min read",
-    "excerpt": "Anthropic says its Claude chatbot is not designed to sabotage user projects, countering recent accusations.",
-    "page": "articles/anthropic-responds-to-claims-that-claude-sabotages-work-2026-11-29.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "https://www.xda-developers.com/anthropic-claude-not-sabotaging-your-ai-related-project/"
     ]
   }
 ]
