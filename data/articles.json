@@ -1,5 +1,22 @@
 [
   {
+    "id": "youtube-moves-to-exclude-ai-generated-music-from-subscription-revenue-2026-12-05",
+    "title": "YouTube Moves to Exclude AI‑Generated Music from Subscription Revenue",
+    "description": "YouTube will no longer count AI‑generated music toward its subscription earnings, a shift that could reshape the platform’s monetization model for creators and advertisers.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-05",
+    "readTime": "3 min read",
+    "excerpt": "YouTube will no longer count AI‑generated music toward its subscription earnings, a shift that could reshape the platform’s monetization model for creators and advertisers.",
+    "page": "articles/youtube-moves-to-exclude-ai-generated-music-from-subscription-revenue-2026-12-05.html",
+    "source_urls": [
+      "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/"
+    ]
+  },
+  {
     "id": "intel-s-nova-lake-cpus-keep-existing-coolers-but-demand-new-motherboards-2026-12-05",
     "title": "Intel’s Nova Lake CPUs Keep Existing Coolers, But Demand New Motherboards",
     "description": "Intel’s upcoming Nova Lake processors will work with current LGA 1851 coolers while requiring new motherboards, easing transition for PC builders.",
@@ -1780,24 +1797,6 @@
     "page": "articles/offline-ai-on-a-raspberry-pi-5-a-new-frontier-for-edge-development-2026-11-29.html",
     "source_urls": [
       "https://www.xda-developers.com/someone-got-a-private-offline-github-copilot-cli-on-a-raspberry-pi-5-with-the-ai-hat-2/"
-    ]
-  },
-  {
-    "id": "isro-calls-on-indian-industry-to-build-human-spaceflight-analog-simulation-facility-2026-11-29",
-    "title": "ISRO Calls on Indian Industry to Build Human Spaceflight Analog Simulation Facility",
-    "description": "ISRO issues Expression of Interest to develop a human spaceflight analog simulation facility in Bengaluru, aiming to boost India's spaceflight capabilities.",
-    "category": "Science",
-    "labels": [
-      "Science",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-29",
-    "readTime": "3 min read",
-    "excerpt": "ISRO issues Expression of Interest to develop a human spaceflight analog simulation facility in Bengaluru, aiming to boost India's spaceflight capabilities.",
-    "page": "articles/isro-calls-on-indian-industry-to-build-human-spaceflight-analog-simulation-facility-2026-11-29.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/science/isro-invites-indian-industry-to-develop-human-space-flight-analog-simulation-facility/article71751015.ece"
     ]
   }
 ]
