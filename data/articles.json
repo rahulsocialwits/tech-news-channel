@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-s-gemini-4-neon-reaches-all-time-usage-highs-while-ultra-subscribers-face-usage-cut-2026-12-05",
+    "title": "Google’s Gemini 4 Neon Reaches All‑Time Usage Highs While Ultra Subscribers Face Usage Cuts",
+    "description": "Google’s Gemini 4 Neon AI model is hitting record usage, but Ultra subscribers report a 40% reduction in usage limits.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-05",
+    "readTime": "3 min read",
+    "excerpt": "Google’s Gemini 4 Neon AI model is hitting record usage, but Ultra subscribers report a 40% reduction in usage limits.",
+    "page": "articles/google-s-gemini-4-neon-reaches-all-time-usage-highs-while-ultra-subscribers-face-usage-cut-2026-12-05.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/",
+      "https://www.androidauthority.com/gemini-ai-ultra-usage-reduction-3743159/"
+    ]
+  },
+  {
     "id": "matter-enabled-smart-plugs-hit-20-for-a-3-pack-offering-local-control-and-scheduling-2026-12-05",
     "title": "Matter‑Enabled Smart Plugs Hit $20 for a 3‑Pack, Offering Local Control and Scheduling",
     "description": "A new bundle of three mini smart plugs, now available for $20, supports Matter, local control, and scheduling features for home automation.",
@@ -1780,23 +1798,6 @@
     "source_urls": [
       "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "https://www.xda-developers.com/anthropic-claude-not-sabotaging-your-ai-related-project/"
-    ]
-  },
-  {
-    "id": "spacex-s-starlink-satellite-network-used-in-iran-s-military-operations-reports-techcrunch-2026-11-29",
-    "title": "SpaceX’s Starlink Satellite Network Used in Iran’s Military Operations, Reports TechCrunch",
-    "description": "TechCrunch reports that Iran reportedly deployed Starlink satellites to support military operations against the United States, raising concerns over commercial satellite services being used for warfare.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-29",
-    "readTime": "3 min read",
-    "excerpt": "TechCrunch reports that Iran reportedly deployed Starlink satellites to support military operations against the United States, raising concerns over commercial satellite services being used for warfare.",
-    "page": "articles/spacex-s-starlink-satellite-network-used-in-iran-s-military-operations-reports-techcrunch-2026-11-29.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
     ]
   }
 ]
