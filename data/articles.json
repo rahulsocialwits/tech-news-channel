@@ -1,5 +1,23 @@
 [
   {
+    "id": "micron-shifts-focus-from-mobile-nand-to-data-center-ssds-2026-12-05",
+    "title": "Micron Shifts Focus From Mobile NAND to Data‑Center SSDs",
+    "description": "Micron CEO announces exit from mobile 3D NAND, doubling down on high‑margin data‑center SSDs.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Hardware"
+    ],
+    "feature_image": "",
+    "date": "2026-12-05",
+    "readTime": "3 min read",
+    "excerpt": "Micron CEO announces exit from mobile 3D NAND, doubling down on high‑margin data‑center SSDs.",
+    "page": "articles/micron-shifts-focus-from-mobile-nand-to-data-center-ssds-2026-12-05.html",
+    "source_urls": [
+      "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6"
+    ]
+  },
+  {
     "id": "google-unveils-android-18-beta-1-boosting-responsiveness-and-photo-sharing-2026-12-05",
     "title": "Google Unveils Android 18 Beta 1, Boosting Responsiveness and Photo Sharing",
     "description": "Google’s latest Android 18 Beta 1 delivers faster performance and streamlined photo sharing, part of the company’s quarterly update strategy.",
@@ -1778,24 +1796,6 @@
     "page": "articles/ring-launches-indoor-drone-and-roving-guard-cam-to-boost-home-security-2026-11-29.html",
     "source_urls": [
       "https://www.technewsworld.com/story/amazons-ring-unveils-home-security-drone-roving-guard-cam-180729.html?rss=1"
-    ]
-  },
-  {
-    "id": "urban-skyscrapers-turn-into-ai-data-centers-facing-new-challenges-2026-11-29",
-    "title": "Urban Skyscrapers Turn Into AI Data Centers, Facing New Challenges",
-    "description": "Developers propose building AI data centers in downtown towers, but the move brings unique constraints and power demands.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-29",
-    "readTime": "3 min read",
-    "excerpt": "Developers propose building AI data centers in downtown towers, but the move brings unique constraints and power demands.",
-    "page": "articles/urban-skyscrapers-turn-into-ai-data-centers-facing-new-challenges-2026-11-29.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain"
     ]
   }
 ]
