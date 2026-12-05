@@ -1,5 +1,22 @@
 [
   {
+    "id": "paramount-faces-class-action-lawsuit-over-employee-data-breach-2026-12-05",
+    "title": "Paramount Faces Class‑Action Lawsuit Over Employee Data Breach",
+    "description": "A new lawsuit alleges Paramount failed to protect 5.9 terabytes of employee data, citing a breach by a group called Inception.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-05",
+    "readTime": "3 min read",
+    "excerpt": "A new lawsuit alleges Paramount failed to protect 5.9 terabytes of employee data, citing a breach by a group called Inception.",
+    "page": "articles/paramount-faces-class-action-lawsuit-over-employee-data-breach-2026-12-05.html",
+    "source_urls": [
+      "https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/"
+    ]
+  },
+  {
     "id": "google-unveils-android-18-beta-1-with-faster-responsiveness-and-easier-photo-sharing-2026-12-05",
     "title": "Google Unveils Android 18 Beta 1 with Faster Responsiveness and Easier Photo Sharing",
     "description": "Google’s latest Android 18 beta brings smoother performance and streamlined photo sharing, marking a step toward more frequent quarterly updates.",
@@ -1780,23 +1797,6 @@
     "source_urls": [
       "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-claude-user-reports-sabotage-work-10983132/",
       "https://www.technewsworld.com/story/could-an-ai-conscience-have-told-jensen-huang-what-he-needed-to-hear-180732.html?rss=1"
-    ]
-  },
-  {
-    "id": "diy-smart-air-purifier-build-your-own-esp32-s3-air-quality-monitor-2026-11-29",
-    "title": "DIY Smart Air Purifier: Build Your Own ESP32‑S3 Air Quality Monitor",
-    "description": "Learn how to turn an ESP32‑S3 into a smart air purifier that tracks air quality and controls a fan, all for under $50.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-29",
-    "readTime": "3 min read",
-    "excerpt": "Learn how to turn an ESP32‑S3 into a smart air purifier that tracks air quality and controls a fan, all for under $50.",
-    "page": "articles/diy-smart-air-purifier-build-your-own-esp32-s3-air-quality-monitor-2026-11-29.html",
-    "source_urls": [
-      "https://www.xda-developers.com/someone-built-a-smart-air-purifier-with-an-esp32-s3-and-so-can-you/"
     ]
   }
 ]
