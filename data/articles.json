@@ -1,5 +1,22 @@
 [
   {
+    "id": "california-mandates-human-agents-for-chatbot-customers-starting-2027-2026-12-05",
+    "title": "California Mandates Human Agents for Chatbot Customers Starting 2027",
+    "description": "California law will require companies to offer a real person within 15 minutes for chatbot‑handled inquiries, a move aimed at protecting consumer rights.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-05",
+    "readTime": "3 min read",
+    "excerpt": "California law will require companies to offer a real person within 15 minutes for chatbot‑handled inquiries, a move aimed at protecting consumer rights.",
+    "page": "articles/california-mandates-human-agents-for-chatbot-customers-starting-2027-2026-12-05.html",
+    "source_urls": [
+      "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+    ]
+  },
+  {
     "id": "rockstar-donates-8-year-gta-vi-development-archive-to-france-s-national-library-2026-12-04",
     "title": "Rockstar Donates 8‑Year GTA VI Development Archive to France’s National Library",
     "description": "Rockstar Games has submitted a hard drive containing the full development history of GTA VI to the National Library of France, preserving the game’s creation for future generations.",
@@ -1781,24 +1798,6 @@
     "page": "articles/russian-ai-model-completes-unfinished-gogol-novel-sparks-debate-2026-11-29.html",
     "source_urls": [
       "https://indianexpress.com/article/technology/artificial-intelligence/russian-ai-model-fills-void-in-unfinished-gogol-novel-not-everyone-is-happy-10983010/"
-    ]
-  },
-  {
-    "id": "deepfakes-and-revenge-porn-fuel-surge-in-online-abuse-report-finds-2026-11-29",
-    "title": "Deepfakes and Revenge Porn Fuel Surge in Online Abuse, Report Finds",
-    "description": "Investigators report a doubling of cybercrime cases involving deepfakes, revenge porn and stalking, highlighting the growing threat of AI‑generated content.",
-    "category": "Technology",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-29",
-    "readTime": "3 min read",
-    "excerpt": "Investigators report a doubling of cybercrime cases involving deepfakes, revenge porn and stalking, highlighting the growing threat of AI‑generated content.",
-    "page": "articles/deepfakes-and-revenge-porn-fuel-surge-in-online-abuse-report-finds-2026-11-29.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/cybercrime-takes-a-darker-turn-deepfakes-revenge-and-stalking-fuel-surge-in-online-abuse/article71752293.ece"
     ]
   }
 ]
