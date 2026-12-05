@@ -1,5 +1,23 @@
 [
   {
+    "id": "intel-s-nova-lake-cpus-keep-existing-coolers-but-demand-new-motherboards-2026-12-05",
+    "title": "Intel’s Nova Lake CPUs Keep Existing Coolers, But Demand New Motherboards",
+    "description": "Intel’s upcoming Nova Lake processors will work with current LGA 1851 coolers while requiring new motherboards, easing transition for PC builders.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-05",
+    "readTime": "3 min read",
+    "excerpt": "Intel’s upcoming Nova Lake processors will work with current LGA 1851 coolers while requiring new motherboards, easing transition for PC builders.",
+    "page": "articles/intel-s-nova-lake-cpus-keep-existing-coolers-but-demand-new-motherboards-2026-12-05.html",
+    "source_urls": [
+      "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support"
+    ]
+  },
+  {
     "id": "california-mandates-human-agents-for-chatbot-customers-starting-2027-2026-12-05",
     "title": "California Mandates Human Agents for Chatbot Customers Starting 2027",
     "description": "California law will require companies to offer a real person within 15 minutes for chatbot‑handled inquiries, a move aimed at protecting consumer rights.",
@@ -1780,24 +1798,6 @@
     "page": "articles/isro-calls-on-indian-industry-to-build-human-spaceflight-analog-simulation-facility-2026-11-29.html",
     "source_urls": [
       "https://www.thehindu.com/sci-tech/science/isro-invites-indian-industry-to-develop-human-space-flight-analog-simulation-facility/article71751015.ece"
-    ]
-  },
-  {
-    "id": "russian-ai-model-completes-unfinished-gogol-novel-sparks-debate-2026-11-29",
-    "title": "Russian AI Model Completes Unfinished Gogol Novel, Sparks Debate",
-    "description": "A Russian AI model has finished the unfinished novel of Nikolai Gogol, prompting mixed reactions from literary circles.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-29",
-    "readTime": "3 min read",
-    "excerpt": "A Russian AI model has finished the unfinished novel of Nikolai Gogol, prompting mixed reactions from literary circles.",
-    "page": "articles/russian-ai-model-completes-unfinished-gogol-novel-sparks-debate-2026-11-29.html",
-    "source_urls": [
-      "https://indianexpress.com/article/technology/artificial-intelligence/russian-ai-model-fills-void-in-unfinished-gogol-novel-not-everyone-is-happy-10983010/"
     ]
   }
 ]
