@@ -1,5 +1,23 @@
 [
   {
+    "id": "how-to-keep-outlook-data-off-microsoft-cloud-servers-2026-12-06",
+    "title": "How to Keep Outlook Data Off Microsoft Cloud Servers",
+    "description": "Step‑by‑step guide to disabling Outlook’s automatic cloud sync and protecting personal data.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Software"
+    ],
+    "feature_image": "",
+    "date": "2026-12-06",
+    "readTime": "3 min read",
+    "excerpt": "Step‑by‑step guide to disabling Outlook’s automatic cloud sync and protecting personal data.",
+    "page": "articles/how-to-keep-outlook-data-off-microsoft-cloud-servers-2026-12-06.html",
+    "source_urls": [
+      "https://www.engadget.com/2333475/stop-outlook-from-syncing-to-microsoft-cloud/"
+    ]
+  },
+  {
     "id": "tidal-to-remove-29-million-ai-generated-tracks-in-bid-to-protect-artists-2026-12-06",
     "title": "Tidal to Remove 29 Million AI‑Generated Tracks in Bid to Protect Artists",
     "description": "The streaming giant will scrub AI‑generated songs and ban future uploads to safeguard creators and listeners.",
@@ -1781,24 +1799,6 @@
       "https://www.tomshardware.com/laptops/gaming-laptops/best-gaming-laptop-deals-rtx-5090-5080-5060",
       "https://www.androidauthority.com/razer-blackwidow-v4-x-deal-3741033/",
       "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMN3ZiRGZqbHpaNFd4eG5IWEh0YWtqRGtpRGZhcmlyUmZfX19PdFVwejdpVkhPU3VmdFpPZlE3QmhVejZTSnFUeUd6NGNEdmlYTWJjZ1M3eFlOcU1XY2VkQkhENllRNWxZdWEzbWx0ckNXYWM?oc=5"
-    ]
-  },
-  {
-    "id": "amazon-unveils-ai-native-docs-sheets-and-slides-to-rivals-microsoft-and-google-2026-11-30",
-    "title": "Amazon Unveils AI‑Native Docs, Sheets and Slides to Rivals Microsoft and Google",
-    "description": "AWS launches Quick Docs, Quick Sheets and Quick Slides, AI‑powered productivity apps that aim to compete with Microsoft Office and Google Workspace.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-30",
-    "readTime": "3 min read",
-    "excerpt": "AWS launches Quick Docs, Quick Sheets and Quick Slides, AI‑powered productivity apps that aim to compete with Microsoft Office and Google Workspace.",
-    "page": "articles/amazon-unveils-ai-native-docs-sheets-and-slides-to-rivals-microsoft-and-google-2026-11-30.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
     ]
   }
 ]
