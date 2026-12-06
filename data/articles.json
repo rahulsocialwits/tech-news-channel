@@ -1,5 +1,23 @@
 [
   {
+    "id": "anthropic-s-ai-push-signals-a-shift-in-drug-development-2026-12-06",
+    "title": "Anthropic’s AI Push Signals a Shift in Drug Development",
+    "description": "Anthropic’s new AI tools are reshaping how pharmaceutical companies design drugs, according to a recent MIT Technology Review piece.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-06",
+    "readTime": "3 min read",
+    "excerpt": "Anthropic’s new AI tools are reshaping how pharmaceutical companies design drugs, according to a recent MIT Technology Review piece.",
+    "page": "articles/anthropic-s-ai-push-signals-a-shift-in-drug-development-2026-12-06.html",
+    "source_urls": [
+      "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
+    ]
+  },
+  {
     "id": "corsair-tc80-gaming-chair-delivers-comfort-without-breaking-the-bank-2026-12-06",
     "title": "Corsair TC80 Gaming Chair Delivers Comfort Without Breaking the Bank",
     "description": "Corsair’s new TC80 gaming chair offers a budget-friendly blend of ergonomic support and style, making it a top pick for gamers on a budget.",
@@ -1781,24 +1799,6 @@
     "page": "articles/nerdy3d-unveils-first-3d-printed-pocket-watch-with-glow-in-the-dark-dial-2026-11-30.html",
     "source_urls": [
       "https://www.tomshardware.com/3d-printing/maker-designs-a-working-3d-printed-pocket-watch-packs-a-tunable-escapement-glow-in-the-dark-dial-and-clear-exhibition-windows"
-    ]
-  },
-  {
-    "id": "amazon-s-cyber-monday-deals-heat-up-the-tech-shelf-2026-11-30",
-    "title": "Amazon’s Cyber Monday Deals Heat Up the Tech Shelf",
-    "description": "Amazon’s final Cyber Monday sale offers deep discounts on headphones, laptops and more, driving shoppers to grab tech bargains before the clock runs out.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-30",
-    "readTime": "3 min read",
-    "excerpt": "Amazon’s final Cyber Monday sale offers deep discounts on headphones, laptops and more, driving shoppers to grab tech bargains before the clock runs out.",
-    "page": "articles/amazon-s-cyber-monday-deals-heat-up-the-tech-shelf-2026-11-30.html",
-    "source_urls": [
-      "https://9to5toys.com/2026/11/30/amazon-2026-cyber-monday-sale-now-live/"
     ]
   }
 ]
