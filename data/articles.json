@@ -1,5 +1,23 @@
 [
   {
+    "id": "tidal-to-remove-29-million-ai-generated-tracks-in-bid-to-protect-artists-2026-12-06",
+    "title": "Tidal to Remove 29 Million AI‑Generated Tracks in Bid to Protect Artists",
+    "description": "The streaming giant will scrub AI‑generated songs and ban future uploads to safeguard creators and listeners.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-06",
+    "readTime": "3 min read",
+    "excerpt": "The streaming giant will scrub AI‑generated songs and ban future uploads to safeguard creators and listeners.",
+    "page": "articles/tidal-to-remove-29-million-ai-generated-tracks-in-bid-to-protect-artists-2026-12-06.html",
+    "source_urls": [
+      "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+    ]
+  },
+  {
     "id": "hisense-smart-tvs-track-your-viewing-every-2-7-seconds-raising-privacy-concerns-2026-12-06",
     "title": "Hisense Smart TVs Track Your Viewing Every 2.7 Seconds, Raising Privacy Concerns",
     "description": "A new study reveals that Hisense smart TVs can fingerprint content with just a few seconds of audio, sending data to a third‑party analytics firm.",
@@ -1781,24 +1799,6 @@
     "page": "articles/amazon-unveils-ai-native-docs-sheets-and-slides-to-rivals-microsoft-and-google-2026-11-30.html",
     "source_urls": [
       "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
-    ]
-  },
-  {
-    "id": "belkin-unveils-slim-qi2-magnetic-power-bank-with-15w-wireless-charging-2026-11-30",
-    "title": "Belkin Unveils Slim Qi2 Magnetic Power Bank with 15W Wireless Charging",
-    "description": "Belkin’s new 10,000mAh Qi2 power bank offers magnetic snap‑on design and 15W wireless charging, now available at a discounted price of $54.99.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-30",
-    "readTime": "3 min read",
-    "excerpt": "Belkin’s new 10,000mAh Qi2 power bank offers magnetic snap‑on design and 15W wireless charging, now available at a discounted price of $54.99.",
-    "page": "articles/belkin-unveils-slim-qi2-magnetic-power-bank-with-15w-wireless-charging-2026-11-30.html",
-    "source_urls": [
-      "https://www.androidauthority.com/belkin-qi2-slim-magnetic-power-bank-deal-3741032/"
     ]
   }
 ]
