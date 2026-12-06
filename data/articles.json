@@ -1,5 +1,23 @@
 [
   {
+    "id": "hisense-smart-tvs-track-your-viewing-every-2-7-seconds-raising-privacy-concerns-2026-12-06",
+    "title": "Hisense Smart TVs Track Your Viewing Every 2.7 Seconds, Raising Privacy Concerns",
+    "description": "A new study reveals that Hisense smart TVs can fingerprint content with just a few seconds of audio, sending data to a third‑party analytics firm.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Privacy"
+    ],
+    "feature_image": "",
+    "date": "2026-12-06",
+    "readTime": "3 min read",
+    "excerpt": "A new study reveals that Hisense smart TVs can fingerprint content with just a few seconds of audio, sending data to a third‑party analytics firm.",
+    "page": "articles/hisense-smart-tvs-track-your-viewing-every-2-7-seconds-raising-privacy-concerns-2026-12-06.html",
+    "source_urls": [
+      "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen"
+    ]
+  },
+  {
     "id": "anthropic-s-ai-push-signals-a-shift-in-drug-development-2026-12-06",
     "title": "Anthropic’s AI Push Signals a Shift in Drug Development",
     "description": "Anthropic’s new AI tools are reshaping how pharmaceutical companies design drugs, according to a recent MIT Technology Review piece.",
@@ -1781,24 +1799,6 @@
     "page": "articles/belkin-unveils-slim-qi2-magnetic-power-bank-with-15w-wireless-charging-2026-11-30.html",
     "source_urls": [
       "https://www.androidauthority.com/belkin-qi2-slim-magnetic-power-bank-deal-3741032/"
-    ]
-  },
-  {
-    "id": "nerdy3d-unveils-first-3d-printed-pocket-watch-with-glow-in-the-dark-dial-2026-11-30",
-    "title": "Nerdy3D Unveils First 3D‑Printed Pocket Watch with Glow‑in‑the‑Dark Dial",
-    "description": "Maker Nerdy3D builds a fully functional 3D‑printed pocket watch featuring a tunable escapement and glow‑in‑the‑dark dial, showcasing the potential of additive manufacturing for precision timepieces.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-30",
-    "readTime": "3 min read",
-    "excerpt": "Maker Nerdy3D builds a fully functional 3D‑printed pocket watch featuring a tunable escapement and glow‑in‑the‑dark dial, showcasing the potential of additive manufacturing for precision timepieces.",
-    "page": "articles/nerdy3d-unveils-first-3d-printed-pocket-watch-with-glow-in-the-dark-dial-2026-11-30.html",
-    "source_urls": [
-      "https://www.tomshardware.com/3d-printing/maker-designs-a-working-3d-printed-pocket-watch-packs-a-tunable-escapement-glow-in-the-dark-dial-and-clear-exhibition-windows"
     ]
   }
 ]
