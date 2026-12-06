@@ -1,5 +1,23 @@
 [
   {
+    "id": "epipad-turns-your-forearm-into-a-high-precision-touchpad-2026-12-06",
+    "title": "EpiPad Turns Your Forearm Into a High‑Precision Touchpad",
+    "description": "A wrist‑mounted radar device called the EpiPad lets users control devices with forearm gestures, achieving over 92% accuracy after a brief AI calibration.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-06",
+    "readTime": "3 min read",
+    "excerpt": "A wrist‑mounted radar device called the EpiPad lets users control devices with forearm gestures, achieving over 92% accuracy after a brief AI calibration.",
+    "page": "articles/epipad-turns-your-forearm-into-a-high-precision-touchpad-2026-12-06.html",
+    "source_urls": [
+      "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration"
+    ]
+  },
+  {
     "id": "how-to-keep-outlook-data-off-microsoft-cloud-servers-2026-12-06",
     "title": "How to Keep Outlook Data Off Microsoft Cloud Servers",
     "description": "Step‑by‑step guide to disabling Outlook’s automatic cloud sync and protecting personal data.",
@@ -1777,28 +1795,6 @@
     "page": "articles/india-s-5g-rollout-poised-to-reach-1-2-billion-subscribers-by-2032-2026-11-30.html",
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/indias-5g-subscriptions-to-hit-12-billion-and-data-usage-to-reach-77-gb-by-2032/article71760636.ece"
-    ]
-  },
-  {
-    "id": "cyber-monday-tech-deals-from-espresso-machines-to-gaming-laptops-and-apple-gear-2026-11-30",
-    "title": "Cyber Monday Tech Deals: From Espresso Machines to Gaming Laptops and Apple Gear",
-    "description": "A roundup of the hottest Cyber Monday tech bargains, covering espresso machines, Xbox storage solutions, gaming laptops, mechanical keyboards, and Apple products.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-30",
-    "readTime": "3 min read",
-    "excerpt": "A roundup of the hottest Cyber Monday tech bargains, covering espresso machines, Xbox storage solutions, gaming laptops, mechanical keyboards, and Apple products.",
-    "page": "articles/cyber-monday-tech-deals-from-espresso-machines-to-gaming-laptops-and-apple-gear-2026-11-30.html",
-    "source_urls": [
-      "https://www.wired.com/story/cyber-monday-coffee-espresso-deals-11-30-2026/",
-      "https://www.engadget.com/2327910/how-to-free-up-storage-on-your-xbox-series-x/",
-      "https://www.tomshardware.com/laptops/gaming-laptops/best-gaming-laptop-deals-rtx-5090-5080-5060",
-      "https://www.androidauthority.com/razer-blackwidow-v4-x-deal-3741033/",
-      "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMN3ZiRGZqbHpaNFd4eG5IWEh0YWtqRGtpRGZhcmlyUmZfX19PdFVwejdpVkhPU3VmdFpPZlE3QmhVejZTSnFUeUd6NGNEdmlYTWJjZ1M3eFlOcU1XY2VkQkhENllRNWxZdWEzbWx0ckNXYWM?oc=5"
     ]
   }
 ]
