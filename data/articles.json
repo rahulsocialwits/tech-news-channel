@@ -1,5 +1,23 @@
 [
   {
+    "id": "over-300-companies-ship-nvidia-gpus-to-russia-amid-sanctions-report-finds-2026-12-06",
+    "title": "Over 300 Companies Ship Nvidia GPUs to Russia Amid Sanctions, Report Finds",
+    "description": "A new investigation reveals that more than 300 firms have shipped $108 million worth of Nvidia GPUs to Russia, bypassing U.S. sanctions and potentially fueling military technology.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Cybersecurity"
+    ],
+    "feature_image": "",
+    "date": "2026-12-06",
+    "readTime": "3 min read",
+    "excerpt": "A new investigation reveals that more than 300 firms have shipped $108 million worth of Nvidia GPUs to Russia, bypassing U.S. sanctions and potentially fueling military technology.",
+    "page": "articles/over-300-companies-ship-nvidia-gpus-to-russia-amid-sanctions-report-finds-2026-12-06.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage"
+    ]
+  },
+  {
     "id": "pangram-s-ai-detector-a-cautionary-tale-for-the-tech-community-2026-12-06",
     "title": "Pangram’s AI Detector: A Cautionary Tale for the Tech Community",
     "description": "Pangram CEO Max Spero urges developers to treat the startup’s AI detection tool as a helpful aid, not a silver bullet, after recent scrutiny.",
@@ -1777,25 +1795,6 @@
     "page": "articles/edge-data-centers-rise-as-ai-processing-demands-grow-2026-12-01.html",
     "source_urls": [
       "https://www.technewsworld.com/story/ai-processing-fuels-demand-for-edge-data-centers-180744.html?rss=1"
-    ]
-  },
-  {
-    "id": "ai-s-emerging-threat-to-encryption-raises-global-security-concerns-2026-11-30",
-    "title": "AI’s Emerging Threat to Encryption Raises Global Security Concerns",
-    "description": "Experts warn that a new mathematical breakthrough could make factoring large numbers easier, potentially undermining modern encryption methods.",
-    "category": "Technology",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-30",
-    "readTime": "3 min read",
-    "excerpt": "Experts warn that a new mathematical breakthrough could make factoring large numbers easier, potentially undermining modern encryption methods.",
-    "page": "articles/ai-s-emerging-threat-to-encryption-raises-global-security-concerns-2026-11-30.html",
-    "source_urls": [
-      "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
     ]
   }
 ]
