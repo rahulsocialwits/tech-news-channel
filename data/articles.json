@@ -1,5 +1,23 @@
 [
   {
+    "id": "best-buy-accused-of-replacing-customer-s-4tb-ssd-with-1tb-during-warranty-repair-2026-12-06",
+    "title": "Best Buy Accused of Replacing Customer’s 4TB SSD with 1TB During Warranty Repair",
+    "description": "A customer alleges Best Buy swapped a 4TB Samsung SSD for a 1TB drive while repairing a laptop, sparking a police report.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-06",
+    "readTime": "3 min read",
+    "excerpt": "A customer alleges Best Buy swapped a 4TB Samsung SSD for a 1TB drive while repairing a laptop, sparking a police report.",
+    "page": "articles/best-buy-accused-of-replacing-customer-s-4tb-ssd-with-1tb-during-warranty-repair-2026-12-06.html",
+    "source_urls": [
+      "https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware"
+    ]
+  },
+  {
     "id": "apple-users-can-now-rename-bluetooth-devices-on-iphone-ipad-and-mac-2026-12-06",
     "title": "Apple Users Can Now Rename Bluetooth Devices on iPhone, iPad, and Mac",
     "description": "Apple has added a simple way to rename Bluetooth devices across its iOS, iPadOS, and macOS platforms, helping users keep track of multiple connections.",
@@ -1780,24 +1798,6 @@
     "page": "articles/google-expands-sms-verification-to-cut-account-suspensions-2026-11-30.html",
     "source_urls": [
       "https://9to5google.com/2026/11/29/google-account-suspensions-sms/"
-    ]
-  },
-  {
-    "id": "wearable-tech-advances-smart-contact-lenses-and-bandages-move-closer-to-everyday-use-2026-11-30",
-    "title": "Wearable Tech Advances: Smart Contact Lenses and Bandages Move Closer to Everyday Use",
-    "description": "Two startups are pushing wearable technology into the body, developing smart contact lenses and smart bandages that could transform health monitoring and treatment.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-30",
-    "readTime": "4 min read",
-    "excerpt": "Two startups are pushing wearable technology into the body, developing smart contact lenses and smart bandages that could transform health monitoring and treatment.",
-    "page": "articles/wearable-tech-advances-smart-contact-lenses-and-bandages-move-closer-to-everyday-use-2026-11-30.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
     ]
   }
 ]
