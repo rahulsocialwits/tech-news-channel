@@ -1,5 +1,23 @@
 [
   {
+    "id": "pangram-s-ai-detector-a-cautionary-tale-for-the-tech-community-2026-12-06",
+    "title": "Pangram’s AI Detector: A Cautionary Tale for the Tech Community",
+    "description": "Pangram CEO Max Spero urges developers to treat the startup’s AI detection tool as a helpful aid, not a silver bullet, after recent scrutiny.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-06",
+    "readTime": "3 min read",
+    "excerpt": "Pangram CEO Max Spero urges developers to treat the startup’s AI detection tool as a helpful aid, not a silver bullet, after recent scrutiny.",
+    "page": "articles/pangram-s-ai-detector-a-cautionary-tale-for-the-tech-community-2026-12-06.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    ]
+  },
+  {
     "id": "steam-s-canceled-next-fest-leaves-indie-developers-scrambling-2026-12-06",
     "title": "Steam’s Canceled Next Fest Leaves Indie Developers Scrambling",
     "description": "Steam’s decision to cancel its Next Fest event has left many indie studios on the brink of insolvency, forcing them to seek alternative funding and exposure routes.",
@@ -1778,24 +1796,6 @@
     "source_urls": [
       "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
       "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
-    ]
-  },
-  {
-    "id": "msi-crosshair-a16-hx-gaming-laptop-drops-400-in-early-black-friday-deals-2026-11-30",
-    "title": "MSI Crosshair A16 HX Gaming Laptop Drops $400 in Early Black Friday Deals",
-    "description": "MSI’s Crosshair A16 HX, featuring an RTX 5070 GPU and Ryzen 9 CPU, is now discounted by $400 and includes a free copy of Onimusha: The Way of the Sword.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-30",
-    "readTime": "3 min read",
-    "excerpt": "MSI’s Crosshair A16 HX, featuring an RTX 5070 GPU and Ryzen 9 CPU, is now discounted by $400 and includes a free copy of Onimusha: The Way of the Sword.",
-    "page": "articles/msi-crosshair-a16-hx-gaming-laptop-drops-400-in-early-black-friday-deals-2026-11-30.html",
-    "source_urls": [
-      "https://www.tomshardware.com/laptops/gaming-laptops/msi-crosshair-a16-hx-gaming-laptop-with-an-rtx-5070-gpu-and-a-ryzen-9-cpu-gets-usd400-off-at-amazon-comes-with-a-free-game"
     ]
   }
 ]
