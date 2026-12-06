@@ -1,5 +1,23 @@
 [
   {
+    "id": "cryptography-concerns-eased-as-openai-and-anthropic-clarify-new-vulnerabilities-2026-12-06",
+    "title": "Cryptography Concerns Eased as OpenAI and Anthropic Clarify New Vulnerabilities",
+    "description": "OpenAI and Anthropic jointly state that recent cryptographic research does not pose an immediate threat, calming industry fears.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-06",
+    "readTime": "3 min read",
+    "excerpt": "OpenAI and Anthropic jointly state that recent cryptographic research does not pose an immediate threat, calming industry fears.",
+    "page": "articles/cryptography-concerns-eased-as-openai-and-anthropic-clarify-new-vulnerabilities-2026-12-06.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+    ]
+  },
+  {
     "id": "best-buy-accused-of-replacing-customer-s-4tb-ssd-with-1tb-during-warranty-repair-2026-12-06",
     "title": "Best Buy Accused of Replacing Customer’s 4TB SSD with 1TB During Warranty Repair",
     "description": "A customer alleges Best Buy swapped a 4TB Samsung SSD for a 1TB drive while repairing a laptop, sparking a police report.",
@@ -1780,24 +1798,6 @@
     "page": "articles/smartphone-prices-surge-17-in-2026-laptops-and-tablets-follow-suit-2026-11-30.html",
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/smartphone-prices-surged-around-17-in-last-12-months-laptops-and-tablets-rose-135-and-133/article71753854.ece"
-    ]
-  },
-  {
-    "id": "google-expands-sms-verification-to-cut-account-suspensions-2026-11-30",
-    "title": "Google Expands SMS Verification to Cut Account Suspensions",
-    "description": "Google is rolling out broader SMS verification to reduce accidental account suspensions after a viral suspension incident.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-11-30",
-    "readTime": "3 min read",
-    "excerpt": "Google is rolling out broader SMS verification to reduce accidental account suspensions after a viral suspension incident.",
-    "page": "articles/google-expands-sms-verification-to-cut-account-suspensions-2026-11-30.html",
-    "source_urls": [
-      "https://9to5google.com/2026/11/29/google-account-suspensions-sms/"
     ]
   }
 ]
