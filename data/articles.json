@@ -1,5 +1,23 @@
 [
   {
+    "id": "oneplus-12r-gets-android-17-ahead-of-schedule-boosting-us-r-series-experience-2026-12-07",
+    "title": "OnePlus 12R Gets Android 17 Ahead of Schedule, Boosting US R-Series Experience",
+    "description": "OnePlus 12R in the US receives a stable Android 17 update over a week early, enhancing performance and security for the R-series flagship.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-07",
+    "readTime": "3 min read",
+    "excerpt": "OnePlus 12R in the US receives a stable Android 17 update over a week early, enhancing performance and security for the R-series flagship.",
+    "page": "articles/oneplus-12r-gets-android-17-ahead-of-schedule-boosting-us-r-series-experience-2026-12-07.html",
+    "source_urls": [
+      "https://www.androidauthority.com/oneplus-12r-stable-android-17-update-3743531/"
+    ]
+  },
+  {
     "id": "hp-s-ai-powered-pcs-gain-momentum-after-hpe-split-2026-12-07",
     "title": "HP’s AI‑Powered PCs Gain Momentum After HPE Split",
     "description": "HP’s focus on AI desktop computing positions it ahead of competitors following the Hewlett‑Packard split.",
@@ -1776,24 +1794,6 @@
     "page": "articles/threads-adds-community-proposals-and-voting-to-let-users-shape-their-own-content-2026-12-01.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/"
-    ]
-  },
-  {
-    "id": "google-unveils-favorites-feature-to-boost-your-preferred-sites-in-search-and-discover-2026-12-01",
-    "title": "Google Unveils Favorites Feature to Boost Your Preferred Sites in Search and Discover",
-    "description": "Google’s new Favorites tool lets users pin favorite websites so they appear higher in Search results and on Discover, enhancing personalized browsing.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-01",
-    "readTime": "3 min read",
-    "excerpt": "Google’s new Favorites tool lets users pin favorite websites so they appear higher in Search results and on Discover, enhancing personalized browsing.",
-    "page": "articles/google-unveils-favorites-feature-to-boost-your-preferred-sites-in-search-and-discover-2026-12-01.html",
-    "source_urls": [
-      "https://www.androidauthority.com/google-preferred-sources-discover-favorites-3741582/"
     ]
   }
 ]
