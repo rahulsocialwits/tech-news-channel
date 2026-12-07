@@ -1,5 +1,23 @@
 [
   {
+    "id": "echo-dot-max-returns-to-black-friday-price-offering-smart-home-hub-at-49-99-2026-12-07",
+    "title": "Echo Dot Max Returns to Black Friday Price, Offering Smart Home Hub at $49.99",
+    "description": "Amazon’s Echo Dot Max drops back to its Black Friday low of $49.99, combining a smart speaker with a smart home hub in one compact device.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-07",
+    "readTime": "3 min read",
+    "excerpt": "Amazon’s Echo Dot Max drops back to its Black Friday low of $49.99, combining a smart speaker with a smart home hub in one compact device.",
+    "page": "articles/echo-dot-max-returns-to-black-friday-price-offering-smart-home-hub-at-49-99-2026-12-07.html",
+    "source_urls": [
+      "https://www.androidauthority.com/deal-echo-dot-max-3743561/"
+    ]
+  },
+  {
     "id": "oneplus-12r-gets-android-17-ahead-of-schedule-boosting-us-r-series-experience-2026-12-07",
     "title": "OnePlus 12R Gets Android 17 Ahead of Schedule, Boosting US R-Series Experience",
     "description": "OnePlus 12R in the US receives a stable Android 17 update over a week early, enhancing performance and security for the R-series flagship.",
@@ -1776,24 +1794,6 @@
     "page": "articles/ugreen-s-nexode-air-65w-gan-charger-hits-40-off-after-black-friday-2026-12-01.html",
     "source_urls": [
       "https://www.androidauthority.com/ugreen-nexode-air-65w-deal-3741772/"
-    ]
-  },
-  {
-    "id": "threads-adds-community-proposals-and-voting-to-let-users-shape-their-own-content-2026-12-01",
-    "title": "Threads Adds Community Proposals and Voting to Let Users Shape Their Own Content",
-    "description": "Meta’s Threads platform now lets users suggest and vote on new communities, giving them more control over the algorithmic feed.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-01",
-    "readTime": "3 min read",
-    "excerpt": "Meta’s Threads platform now lets users suggest and vote on new communities, giving them more control over the algorithmic feed.",
-    "page": "articles/threads-adds-community-proposals-and-voting-to-let-users-shape-their-own-content-2026-12-01.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/"
     ]
   }
 ]
