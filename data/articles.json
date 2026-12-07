@@ -1,5 +1,23 @@
 [
   {
+    "id": "windows-users-get-linux-based-file-encryption-in-one-click-2026-12-07",
+    "title": "Windows Users Get Linux‑Based File Encryption in One Click",
+    "description": "A new Windows port of a Linux file‑encryption tool offers robust security and easy setup for everyday users.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Security"
+    ],
+    "feature_image": "",
+    "date": "2026-12-07",
+    "readTime": "3 min read",
+    "excerpt": "A new Windows port of a Linux file‑encryption tool offers robust security and easy setup for everyday users.",
+    "page": "articles/windows-users-get-linux-based-file-encryption-in-one-click-2026-12-07.html",
+    "source_urls": [
+      "https://www.xda-developers.com/best-file-encryption-windows-linux-port/"
+    ]
+  },
+  {
     "id": "vibe-coding-startup-anything-shuts-down-ai-app-builder-after-reaching-100m-valuation-2026-12-07",
     "title": "Vibe-Coding Startup Anything Shuts Down AI App Builder After Reaching $100M Valuation",
     "description": "After a year of rapid growth, Vibe-Coding’s AI app builder has closed, urging users to migrate to Replit.",
@@ -1778,23 +1796,6 @@
     "page": "articles/safari-s-battery-friendly-edge-how-a-browser-switch-can-add-hours-to-your-macbook-2026-12-01.html",
     "source_urls": [
       "https://www.engadget.com/2328320/add-hours-macbook-battery-life-safari-switch/"
-    ]
-  },
-  {
-    "id": "allstate-s-second-week-outage-highlights-the-fragility-of-modern-insurance-tech-2026-12-01",
-    "title": "Allstate’s Second‑Week Outage Highlights the Fragility of Modern Insurance Tech",
-    "description": "After a week of service disruptions, Allstate’s cloud‑based systems are slowly returning to life, exposing gaps in the insurer’s digital resilience.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-01",
-    "readTime": "3 min read",
-    "excerpt": "After a week of service disruptions, Allstate’s cloud‑based systems are slowly returning to life, exposing gaps in the insurer’s digital resilience.",
-    "page": "articles/allstate-s-second-week-outage-highlights-the-fragility-of-modern-insurance-tech-2026-12-01.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/"
     ]
   }
 ]
