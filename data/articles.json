@@ -1,5 +1,23 @@
 [
   {
+    "id": "local-llms-get-real-time-internet-access-with-self-hosted-app-2026-12-07",
+    "title": "Local LLMs Get Real‑Time Internet Access With Self‑Hosted App",
+    "description": "A new self‑hosted application lets locally run language models pull fresh data from the web, eliminating stale responses and boosting accuracy.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "AI"
+    ],
+    "feature_image": "",
+    "date": "2026-12-07",
+    "readTime": "3 min read",
+    "excerpt": "A new self‑hosted application lets locally run language models pull fresh data from the web, eliminating stale responses and boosting accuracy.",
+    "page": "articles/local-llms-get-real-time-internet-access-with-self-hosted-app-2026-12-07.html",
+    "source_urls": [
+      "https://www.xda-developers.com/i-gave-my-local-llm-live-internet-access-with-a-self-hosted-app/"
+    ]
+  },
+  {
     "id": "google-health-5-14-adds-customizable-today-tab-sleep-tracking-enhancements-2026-12-07",
     "title": "Google Health 5.14 Adds Customizable Today Tab, Sleep Tracking Enhancements",
     "description": "Google Health’s latest 5.14 update introduces a customizable Today tab, new sleep features, and a Data button for metric searches.",
@@ -1778,24 +1796,6 @@
     "page": "articles/loop-earplugs-offer-25-off-on-quiet-2-and-gift-sets-for-better-sleep-and-focus-2026-12-01.html",
     "source_urls": [
       "https://www.wired.com/story/loop-earplugs-discount-code/"
-    ]
-  },
-  {
-    "id": "lenovo-s-idea-tab-pro-slashes-price-to-299-99-adds-144hz-display-for-media-fans-2026-12-01",
-    "title": "Lenovo’s Idea Tab Pro Slashes Price to $299.99, Adds 144Hz Display for Media Fans",
-    "description": "Lenovo’s new Idea Tab Pro tablet drops to $299.99 and now sports a 144Hz screen, boosting its appeal for media consumption and gaming.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-01",
-    "readTime": "3 min read",
-    "excerpt": "Lenovo’s new Idea Tab Pro tablet drops to $299.99 and now sports a 144Hz screen, boosting its appeal for media consumption and gaming.",
-    "page": "articles/lenovo-s-idea-tab-pro-slashes-price-to-299-99-adds-144hz-display-for-media-fans-2026-12-01.html",
-    "source_urls": [
-      "https://www.xda-developers.com/lenovos-idea-tab-pro-drops-to-just-29999-win-for-media/"
     ]
   }
 ]
