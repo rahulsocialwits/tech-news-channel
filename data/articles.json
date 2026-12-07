@@ -1,5 +1,23 @@
 [
   {
+    "id": "iphone-18-pro-a-powerful-camera-but-still-not-a-full-time-dslr-replacement-2026-12-07",
+    "title": "iPhone 18 Pro: A Powerful Camera, But Still Not a Full‑Time DSLR Replacement",
+    "description": "Apple’s latest flagship offers impressive photography, yet experts say it still falls short of a dedicated digital camera in skilled hands.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-07",
+    "readTime": "3 min read",
+    "excerpt": "Apple’s latest flagship offers impressive photography, yet experts say it still falls short of a dedicated digital camera in skilled hands.",
+    "page": "articles/iphone-18-pro-a-powerful-camera-but-still-not-a-full-time-dslr-replacement-2026-12-07.html",
+    "source_urls": [
+      "https://www.engadget.com/2335331/can-iphone-18-pro-replace-digital-camera/"
+    ]
+  },
+  {
     "id": "samsung-s-32-inch-odyssey-g8-4k-oled-gaming-monitor-hits-400-off-2026-12-07",
     "title": "Samsung’s 32‑inch Odyssey G8 4K OLED Gaming Monitor Hits $400 Off",
     "description": "Samsung’s flagship 32‑inch Odyssey G8 4K OLED gaming monitor is now available at a $400 discount, bringing the price to $699.99.",
@@ -1776,24 +1794,6 @@
     "source_urls": [
       "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
       "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
-    ]
-  },
-  {
-    "id": "google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts-2026-12-01",
-    "title": "Google Fixes Authenticator Bug That Locked iPhone Users Out of Their Accounts",
-    "description": "Google resolves critical Authenticator app issue that prevented iPhone users from accessing their accounts, restoring two‑factor authentication functionality.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-01",
-    "readTime": "3 min read",
-    "excerpt": "Google resolves critical Authenticator app issue that prevented iPhone users from accessing their accounts, restoring two‑factor authentication functionality.",
-    "page": "articles/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts-2026-12-01.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/"
     ]
   }
 ]
