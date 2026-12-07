@@ -1,5 +1,23 @@
 [
   {
+    "id": "air-breathing-electric-propulsion-the-new-frontier-for-low-earth-orbit-satellites-2026-12-07",
+    "title": "Air‑Breathing Electric Propulsion: The New Frontier for Low‑Earth Orbit Satellites",
+    "description": "Scientists race to develop engines that use Earth’s atmosphere to power satellites in very low orbit, promising longer missions and lower launch costs.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Software"
+    ],
+    "feature_image": "",
+    "date": "2026-12-07",
+    "readTime": "3 min read",
+    "excerpt": "Scientists race to develop engines that use Earth’s atmosphere to power satellites in very low orbit, promising longer missions and lower launch costs.",
+    "page": "articles/air-breathing-electric-propulsion-the-new-frontier-for-low-earth-orbit-satellites-2026-12-07.html",
+    "source_urls": [
+      "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
+    ]
+  },
+  {
     "id": "thermal-paste-the-overlooked-pc-maintenance-task-that-saves-money-2026-12-07",
     "title": "Thermal Paste: The Overlooked PC Maintenance Task That Saves Money",
     "description": "Learn why regular thermal paste replacement can prevent costly PC repairs and keep your system running smoothly.",
@@ -1778,24 +1796,6 @@
     "page": "articles/google-tightens-antigravity-terms-to-protect-users-from-account-bans-2026-12-01.html",
     "source_urls": [
       "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/"
-    ]
-  },
-  {
-    "id": "security-teams-struggle-to-keep-pace-with-software-vulnerability-backlog-2026-12-01",
-    "title": "Security Teams Struggle to Keep Pace with Software Vulnerability Backlog",
-    "description": "A growing backlog of software security findings is leaving teams scrambling to prioritize fixes, according to a recent report.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-01",
-    "readTime": "3 min read",
-    "excerpt": "A growing backlog of software security findings is leaving teams scrambling to prioritize fixes, according to a recent report.",
-    "page": "articles/security-teams-struggle-to-keep-pace-with-software-vulnerability-backlog-2026-12-01.html",
-    "source_urls": [
-      "https://www.technewsworld.com/story/security-teams-falling-further-behind-on-fixing-software-flaws-180734.html?rss=1"
     ]
   }
 ]
