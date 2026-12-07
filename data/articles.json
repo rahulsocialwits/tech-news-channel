@@ -1,5 +1,22 @@
 [
   {
+    "id": "astronomers-unveil-the-most-detailed-3d-map-of-the-milky-way-yet-2026-12-07",
+    "title": "Astronomers Unveil the Most Detailed 3D Map of the Milky Way Yet",
+    "description": "A new 3D map built from 1.5 trillion observations reveals thousands of exoplanets, dozens of black holes, and millions of stars, offering an unprecedented view of our galaxy.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-07",
+    "readTime": "3 min read",
+    "excerpt": "A new 3D map built from 1.5 trillion observations reveals thousands of exoplanets, dozens of black holes, and millions of stars, offering an unprecedented view of our galaxy.",
+    "page": "articles/astronomers-unveil-the-most-detailed-3d-map-of-the-milky-way-yet-2026-12-07.html",
+    "source_urls": [
+      "https://www.wired.com/story/most-detailed-3d-milky-way-map/"
+    ]
+  },
+  {
     "id": "samsung-s-galaxy-a18-5g-leak-reveals-possible-shift-from-exynos-to-snapdragon-2026-12-07",
     "title": "Samsung’s Galaxy A18 5G Leak Reveals Possible Shift from Exynos to Snapdragon",
     "description": "A leaked report suggests Samsung may replace the Exynos processor in its upcoming Galaxy A18 5G with a Snapdragon chip, marking a rare move in the brand’s mid‑range lineup.",
@@ -1778,24 +1795,6 @@
     "page": "articles/nvidia-s-kyber-galaxy-gpus-gear-up-for-elon-musk-s-orbital-ai-data-centers-2026-12-01.html",
     "source_urls": [
       "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/"
-    ]
-  },
-  {
-    "id": "anthropic-unveils-quantum-resistant-cryptography-breakthrough-2026-12-01",
-    "title": "Anthropic Unveils Quantum‑Resistant Cryptography Breakthrough",
-    "description": "Anthropic’s new encryption technique could safeguard AI models against future quantum attacks.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-01",
-    "readTime": "3 min read",
-    "excerpt": "Anthropic’s new encryption technique could safeguard AI models against future quantum attacks.",
-    "page": "articles/anthropic-unveils-quantum-resistant-cryptography-breakthrough-2026-12-01.html",
-    "source_urls": [
-      "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
     ]
   }
 ]
