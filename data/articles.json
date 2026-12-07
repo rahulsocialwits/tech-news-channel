@@ -1,5 +1,23 @@
 [
   {
+    "id": "vibe-coding-startup-anything-shuts-down-ai-app-builder-after-reaching-100m-valuation-2026-12-07",
+    "title": "Vibe-Coding Startup Anything Shuts Down AI App Builder After Reaching $100M Valuation",
+    "description": "After a year of rapid growth, Vibe-Coding’s AI app builder has closed, urging users to migrate to Replit.",
+    "category": "Startups",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-07",
+    "readTime": "3 min read",
+    "excerpt": "After a year of rapid growth, Vibe-Coding’s AI app builder has closed, urging users to migrate to Replit.",
+    "page": "articles/vibe-coding-startup-anything-shuts-down-ai-app-builder-after-reaching-100m-valuation-2026-12-07.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    ]
+  },
+  {
     "id": "google-s-gemini-4-neon-hits-the-market-amid-rising-security-concerns-2026-12-07",
     "title": "Google’s Gemini 4 Neon Hits the Market Amid Rising Security Concerns",
     "description": "Google’s new Gemini 4 Neon model launches, sparking excitement and fresh worries about AI‑driven security threats.",
@@ -1777,24 +1795,6 @@
     "page": "articles/allstate-s-second-week-outage-highlights-the-fragility-of-modern-insurance-tech-2026-12-01.html",
     "source_urls": [
       "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/"
-    ]
-  },
-  {
-    "id": "vmware-migration-cuts-romanoff-renovations-it-costs-by-40-2026-12-01",
-    "title": "VMware Migration Cuts Romanoff Renovations IT Costs by 40%",
-    "description": "Romanoff Renovations slashed IT expenses by 40% after moving to VMware, boosting accounting efficiency.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-01",
-    "readTime": "3 min read",
-    "excerpt": "Romanoff Renovations slashed IT expenses by 40% after moving to VMware, boosting accounting efficiency.",
-    "page": "articles/vmware-migration-cuts-romanoff-renovations-it-costs-by-40-2026-12-01.html",
-    "source_urls": [
-      "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/"
     ]
   }
 ]
