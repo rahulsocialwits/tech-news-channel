@@ -1,5 +1,23 @@
 [
   {
+    "id": "hp-omnibook-5-a-budget-premium-laptop-that-keeps-professionals-ahead-2026-12-07",
+    "title": "HP OmniBook 5: A Budget‑Premium Laptop That Keeps Professionals Ahead",
+    "description": "HP’s OmniBook 5 offers a solid mix of performance, battery life and affordability for non‑technical professionals.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-07",
+    "readTime": "3 min read",
+    "excerpt": "HP’s OmniBook 5 offers a solid mix of performance, battery life and affordability for non‑technical professionals.",
+    "page": "articles/hp-omnibook-5-a-budget-premium-laptop-that-keeps-professionals-ahead-2026-12-07.html",
+    "source_urls": [
+      "https://www.thehindu.com/sci-tech/technology/gadgets/hp-omnibook-5-review-sensible-budget-premium-laptop-for-professionals/article71786145.ece"
+    ]
+  },
+  {
     "id": "air-breathing-electric-propulsion-the-new-frontier-for-low-earth-orbit-satellites-2026-12-07",
     "title": "Air‑Breathing Electric Propulsion: The New Frontier for Low‑Earth Orbit Satellites",
     "description": "Scientists race to develop engines that use Earth’s atmosphere to power satellites in very low orbit, promising longer missions and lower launch costs.",
@@ -1778,24 +1796,6 @@
     "page": "articles/ikea-unveils-the-kulturell-a-20-watt-speaker-that-flips-dims-and-stares-back-2026-12-01.html",
     "source_urls": [
       "https://www.wired.com/story/ikea-flips-out-with-a-new-bendy-kulturell-speaker/"
-    ]
-  },
-  {
-    "id": "google-tightens-antigravity-terms-to-protect-users-from-account-bans-2026-12-01",
-    "title": "Google Tightens Antigravity Terms to Protect Users From Account Bans",
-    "description": "Google updates Antigravity policy to separate account bans from service restrictions, giving developers more flexibility.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-01",
-    "readTime": "3 min read",
-    "excerpt": "Google updates Antigravity policy to separate account bans from service restrictions, giving developers more flexibility.",
-    "page": "articles/google-tightens-antigravity-terms-to-protect-users-from-account-bans-2026-12-01.html",
-    "source_urls": [
-      "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/"
     ]
   }
 ]
