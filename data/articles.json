@@ -1,5 +1,23 @@
 [
   {
+    "id": "qiz-security-secures-19-million-to-strengthen-encryption-amid-rising-cyber-anxiety-2026-12-07",
+    "title": "QIZ Security Secures $19 Million to Strengthen Encryption Amid Rising Cyber Anxiety",
+    "description": "Startup QIZ Security raises Series A to deliver advanced encryption solutions as cyber threats grow.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Cybersecurity"
+    ],
+    "feature_image": "",
+    "date": "2026-12-07",
+    "readTime": "3 min read",
+    "excerpt": "Startup QIZ Security raises Series A to deliver advanced encryption solutions as cyber threats grow.",
+    "page": "articles/qiz-security-secures-19-million-to-strengthen-encryption-amid-rising-cyber-anxiety-2026-12-07.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
+    ]
+  },
+  {
     "id": "astronomers-unveil-the-most-detailed-3d-map-of-the-milky-way-yet-2026-12-07",
     "title": "Astronomers Unveil the Most Detailed 3D Map of the Milky Way Yet",
     "description": "A new 3D map built from 1.5 trillion observations reveals thousands of exoplanets, dozens of black holes, and millions of stars, offering an unprecedented view of our galaxy.",
@@ -1777,24 +1795,6 @@
     "page": "articles/enterprise-networks-brace-for-ai-driven-traffic-surge-2026-12-01.html",
     "source_urls": [
       "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
-    ]
-  },
-  {
-    "id": "nvidia-s-kyber-galaxy-gpus-gear-up-for-elon-musk-s-orbital-ai-data-centers-2026-12-01",
-    "title": "NVIDIA’s Kyber Galaxy GPUs Gear Up for Elon Musk’s Orbital AI Data Centers",
-    "description": "NVIDIA is building specialized GPUs for Elon Musk’s planned space‑based AI data centers, despite skepticism about the project’s feasibility.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-01",
-    "readTime": "3 min read",
-    "excerpt": "NVIDIA is building specialized GPUs for Elon Musk’s planned space‑based AI data centers, despite skepticism about the project’s feasibility.",
-    "page": "articles/nvidia-s-kyber-galaxy-gpus-gear-up-for-elon-musk-s-orbital-ai-data-centers-2026-12-01.html",
-    "source_urls": [
-      "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/"
     ]
   }
 ]
