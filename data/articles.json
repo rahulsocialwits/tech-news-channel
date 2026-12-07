@@ -1,5 +1,22 @@
 [
   {
+    "id": "hp-s-ai-powered-pcs-gain-momentum-after-hpe-split-2026-12-07",
+    "title": "HP’s AI‑Powered PCs Gain Momentum After HPE Split",
+    "description": "HP’s focus on AI desktop computing positions it ahead of competitors following the Hewlett‑Packard split.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-07",
+    "readTime": "3 min read",
+    "excerpt": "HP’s focus on AI desktop computing positions it ahead of competitors following the Hewlett‑Packard split.",
+    "page": "articles/hp-s-ai-powered-pcs-gain-momentum-after-hpe-split-2026-12-07.html",
+    "source_urls": [
+      "https://www.technewsworld.com/story/ai-pcs-make-hp-the-better-bet-after-the-hpe-split-180753.html?rss=1"
+    ]
+  },
+  {
     "id": "qiz-security-secures-19-million-to-strengthen-encryption-amid-rising-cyber-anxiety-2026-12-07",
     "title": "QIZ Security Secures $19 Million to Strengthen Encryption Amid Rising Cyber Anxiety",
     "description": "Startup QIZ Security raises Series A to deliver advanced encryption solutions as cyber threats grow.",
@@ -1777,24 +1794,6 @@
     "page": "articles/google-unveils-favorites-feature-to-boost-your-preferred-sites-in-search-and-discover-2026-12-01.html",
     "source_urls": [
       "https://www.androidauthority.com/google-preferred-sources-discover-favorites-3741582/"
-    ]
-  },
-  {
-    "id": "enterprise-networks-brace-for-ai-driven-traffic-surge-2026-12-01",
-    "title": "Enterprise Networks Brace for AI‑Driven Traffic Surge",
-    "description": "Companies face a 450% spike in network traffic as AI agents replace human tasks, prompting a push for smarter network infrastructure.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Software"
-    ],
-    "feature_image": "",
-    "date": "2026-12-01",
-    "readTime": "3 min read",
-    "excerpt": "Companies face a 450% spike in network traffic as AI agents replace human tasks, prompting a push for smarter network infrastructure.",
-    "page": "articles/enterprise-networks-brace-for-ai-driven-traffic-surge-2026-12-01.html",
-    "source_urls": [
-      "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
     ]
   }
 ]
