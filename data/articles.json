@@ -1,5 +1,23 @@
 [
   {
+    "id": "samsung-s-galaxy-a18-5g-leak-reveals-possible-shift-from-exynos-to-snapdragon-2026-12-07",
+    "title": "Samsung’s Galaxy A18 5G Leak Reveals Possible Shift from Exynos to Snapdragon",
+    "description": "A leaked report suggests Samsung may replace the Exynos processor in its upcoming Galaxy A18 5G with a Snapdragon chip, marking a rare move in the brand’s mid‑range lineup.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-07",
+    "readTime": "3 min read",
+    "excerpt": "A leaked report suggests Samsung may replace the Exynos processor in its upcoming Galaxy A18 5G with a Snapdragon chip, marking a rare move in the brand’s mid‑range lineup.",
+    "page": "articles/samsung-s-galaxy-a18-5g-leak-reveals-possible-shift-from-exynos-to-snapdragon-2026-12-07.html",
+    "source_urls": [
+      "https://www.androidauthority.com/galaxy-a18-5g-xcover-fr-leak-3743422/"
+    ]
+  },
+  {
     "id": "hp-omnibook-5-a-budget-premium-laptop-that-keeps-professionals-ahead-2026-12-07",
     "title": "HP OmniBook 5: A Budget‑Premium Laptop That Keeps Professionals Ahead",
     "description": "HP’s OmniBook 5 offers a solid mix of performance, battery life and affordability for non‑technical professionals.",
@@ -1778,24 +1796,6 @@
     "page": "articles/anthropic-unveils-quantum-resistant-cryptography-breakthrough-2026-12-01.html",
     "source_urls": [
       "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
-    ]
-  },
-  {
-    "id": "ikea-unveils-the-kulturell-a-20-watt-speaker-that-flips-dims-and-stares-back-2026-12-01",
-    "title": "IKEA Unveils the Kulturell: A 20‑Watt Speaker That Flips, Dims, and Stares Back",
-    "description": "IKEA’s new Kulturell speaker combines playful design with practical audio, offering a 20‑watt, dimmable, flip‑up speaker that can be set upright or flat.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-01",
-    "readTime": "3 min read",
-    "excerpt": "IKEA’s new Kulturell speaker combines playful design with practical audio, offering a 20‑watt, dimmable, flip‑up speaker that can be set upright or flat.",
-    "page": "articles/ikea-unveils-the-kulturell-a-20-watt-speaker-that-flips-dims-and-stares-back-2026-12-01.html",
-    "source_urls": [
-      "https://www.wired.com/story/ikea-flips-out-with-a-new-bendy-kulturell-speaker/"
     ]
   }
 ]
