@@ -1,5 +1,23 @@
 [
   {
+    "id": "thermal-paste-the-overlooked-pc-maintenance-task-that-saves-money-2026-12-07",
+    "title": "Thermal Paste: The Overlooked PC Maintenance Task That Saves Money",
+    "description": "Learn why regular thermal paste replacement can prevent costly PC repairs and keep your system running smoothly.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-07",
+    "readTime": "3 min read",
+    "excerpt": "Learn why regular thermal paste replacement can prevent costly PC repairs and keep your system running smoothly.",
+    "page": "articles/thermal-paste-the-overlooked-pc-maintenance-task-that-saves-money-2026-12-07.html",
+    "source_urls": [
+      "https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/"
+    ]
+  },
+  {
     "id": "local-llms-get-real-time-internet-access-with-self-hosted-app-2026-12-07",
     "title": "Local LLMs Get Real‑Time Internet Access With Self‑Hosted App",
     "description": "A new self‑hosted application lets locally run language models pull fresh data from the web, eliminating stale responses and boosting accuracy.",
@@ -1778,24 +1796,6 @@
     "page": "articles/security-teams-struggle-to-keep-pace-with-software-vulnerability-backlog-2026-12-01.html",
     "source_urls": [
       "https://www.technewsworld.com/story/security-teams-falling-further-behind-on-fixing-software-flaws-180734.html?rss=1"
-    ]
-  },
-  {
-    "id": "loop-earplugs-offer-25-off-on-quiet-2-and-gift-sets-for-better-sleep-and-focus-2026-12-01",
-    "title": "Loop Earplugs Offer 25% Off on Quiet 2 and Gift Sets for Better Sleep and Focus",
-    "description": "Loop Earplugs are now available with a 25% discount on Quiet 2 and popular gift sets, boosting comfort and sleep quality.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-01",
-    "readTime": "3 min read",
-    "excerpt": "Loop Earplugs are now available with a 25% discount on Quiet 2 and popular gift sets, boosting comfort and sleep quality.",
-    "page": "articles/loop-earplugs-offer-25-off-on-quiet-2-and-gift-sets-for-better-sleep-and-focus-2026-12-01.html",
-    "source_urls": [
-      "https://www.wired.com/story/loop-earplugs-discount-code/"
     ]
   }
 ]
