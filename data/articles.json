@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-s-gemini-4-neon-hits-the-market-amid-rising-security-concerns-2026-12-07",
+    "title": "Google’s Gemini 4 Neon Hits the Market Amid Rising Security Concerns",
+    "description": "Google’s new Gemini 4 Neon model launches, sparking excitement and fresh worries about AI‑driven security threats.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-07",
+    "readTime": "3 min read",
+    "excerpt": "Google’s new Gemini 4 Neon model launches, sparking excitement and fresh worries about AI‑driven security threats.",
+    "page": "articles/google-s-gemini-4-neon-hits-the-market-amid-rising-security-concerns-2026-12-07.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/06/gemini-4-neon-is-a-hit-as-the-ai-era-spawns-harrowing-new-security-threats/"
+    ]
+  },
+  {
     "id": "over-300-companies-ship-nvidia-gpus-to-russia-amid-sanctions-report-finds-2026-12-06",
     "title": "Over 300 Companies Ship Nvidia GPUs to Russia Amid Sanctions, Report Finds",
     "description": "A new investigation reveals that more than 300 firms have shipped $108 million worth of Nvidia GPUs to Russia, bypassing U.S. sanctions and potentially fueling military technology.",
@@ -1777,24 +1795,6 @@
     "page": "articles/vmware-migration-cuts-romanoff-renovations-it-costs-by-40-2026-12-01.html",
     "source_urls": [
       "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/"
-    ]
-  },
-  {
-    "id": "edge-data-centers-rise-as-ai-processing-demands-grow-2026-12-01",
-    "title": "Edge Data Centers Rise as AI Processing Demands Grow",
-    "description": "Edge data centers are expanding to meet the low‑latency needs of AI workloads, moving processing closer to data sources across factories and repurposed buildings.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-01",
-    "readTime": "3 min read",
-    "excerpt": "Edge data centers are expanding to meet the low‑latency needs of AI workloads, moving processing closer to data sources across factories and repurposed buildings.",
-    "page": "articles/edge-data-centers-rise-as-ai-processing-demands-grow-2026-12-01.html",
-    "source_urls": [
-      "https://www.technewsworld.com/story/ai-processing-fuels-demand-for-edge-data-centers-180744.html?rss=1"
     ]
   }
 ]
