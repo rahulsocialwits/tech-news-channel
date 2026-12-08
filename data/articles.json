@@ -1,5 +1,23 @@
 [
   {
+    "id": "synology-nas-exploit-highlights-rapid-patch-cycle-risks-2026-12-08",
+    "title": "Synology NAS Exploit Highlights Rapid Patch Cycle Risks",
+    "description": "A newly discovered Synology NAS vulnerability was patched just a day before a user’s device was compromised, underscoring the challenges of keeping home networks secure.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Security"
+    ],
+    "feature_image": "",
+    "date": "2026-12-08",
+    "readTime": "3 min read",
+    "excerpt": "A newly discovered Synology NAS vulnerability was patched just a day before a user’s device was compromised, underscoring the challenges of keeping home networks secure.",
+    "page": "articles/synology-nas-exploit-highlights-rapid-patch-cycle-risks-2026-12-08.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/cyber-security/synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-only-one-day-old-owner-forced-to-yank-out-network-cables-a-few-minutes-after-intrusion"
+    ]
+  },
+  {
     "id": "new-study-shows-wi-fi-routers-can-handle-more-heat-than-you-think-2026-12-08",
     "title": "New Study Shows Wi‑Fi Routers Can Handle More Heat Than You Think",
     "description": "Research finds home routers survive higher temperatures, but overheating still poses risks.",
@@ -1774,24 +1792,6 @@
     "page": "articles/google-translate-unveils-floating-bottom-bar-and-new-icon-for-android-2026-12-02.html",
     "source_urls": [
       "https://9to5google.com/2026/12/01/google-translate-redesign-icon/"
-    ]
-  },
-  {
-    "id": "pixel-11-pro-gets-priority-notifications-with-hilight-in-android-17-beta-2026-12-02",
-    "title": "Pixel 11 Pro Gets Priority Notifications with HiLight in Android 17 Beta",
-    "description": "Google’s Android 17 beta adds HiLight support for Pixel 11 Pro, enabling priority notifications on the new QPR3 build.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-02",
-    "readTime": "3 min read",
-    "excerpt": "Google’s Android 17 beta adds HiLight support for Pixel 11 Pro, enabling priority notifications on the new QPR3 build.",
-    "page": "articles/pixel-11-pro-gets-priority-notifications-with-hilight-in-android-17-beta-2026-12-02.html",
-    "source_urls": [
-      "https://www.androidauthority.com/pixel-11-pro-hilight-priority-notifications-3742025/"
     ]
   }
 ]
