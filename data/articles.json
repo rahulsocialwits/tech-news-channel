@@ -1,5 +1,23 @@
 [
   {
+    "id": "eu-orders-amazon-and-microsoft-to-comply-with-big-tech-gatekeeper-rules-2026-12-08",
+    "title": "EU Orders Amazon and Microsoft to Comply with Big Tech Gatekeeper Rules",
+    "description": "The European Commission has mandated Amazon and Microsoft to adhere to new gatekeeper regulations, emphasizing the growing importance of cloud services for startups and public services.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-08",
+    "readTime": "3 min read",
+    "excerpt": "The European Commission has mandated Amazon and Microsoft to adhere to new gatekeeper regulations, emphasizing the growing importance of cloud services for startups and public services.",
+    "page": "articles/eu-orders-amazon-and-microsoft-to-comply-with-big-tech-gatekeeper-rules-2026-12-08.html",
+    "source_urls": [
+      "https://www.thehindu.com/sci-tech/technology/amazon-microsoft-ordered-to-comply-witheus-big-tech-gatekeeper-rules/article71790597.ece"
+    ]
+  },
+  {
     "id": "synology-nas-exploit-highlights-rapid-patch-cycle-risks-2026-12-08",
     "title": "Synology NAS Exploit Highlights Rapid Patch Cycle Risks",
     "description": "A newly discovered Synology NAS vulnerability was patched just a day before a user’s device was compromised, underscoring the challenges of keeping home networks secure.",
@@ -1774,24 +1792,6 @@
     "page": "articles/huawei-launches-global-wide-fold-2026-phone-expanding-foldable-market-2026-12-02.html",
     "source_urls": [
       "https://www.androidauthority.com/huawei-pura-x-max-global-launch-3742056/"
-    ]
-  },
-  {
-    "id": "google-translate-unveils-floating-bottom-bar-and-new-icon-for-android-2026-12-02",
-    "title": "Google Translate Unveils Floating Bottom Bar and New Icon for Android",
-    "description": "Google Translate for Android gets a fresh UI with a floating bottom navigation bar and a new gradient icon, enhancing usability and visual appeal.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-02",
-    "readTime": "3 min read",
-    "excerpt": "Google Translate for Android gets a fresh UI with a floating bottom navigation bar and a new gradient icon, enhancing usability and visual appeal.",
-    "page": "articles/google-translate-unveils-floating-bottom-bar-and-new-icon-for-android-2026-12-02.html",
-    "source_urls": [
-      "https://9to5google.com/2026/12/01/google-translate-redesign-icon/"
     ]
   }
 ]
