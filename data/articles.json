@@ -1,5 +1,23 @@
 [
   {
+    "id": "u-s-data-center-capacity-set-to-nearly-double-by-2028-despite-regulatory-hurdles-2026-12-08",
+    "title": "U.S. Data Center Capacity Set to Nearly Double by 2028, Despite Regulatory Hurdles",
+    "description": "New projections show U.S. data center construction will almost double by 2028, driven by rising demand for cloud services and resilient infrastructure.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-08",
+    "readTime": "3 min read",
+    "excerpt": "New projections show U.S. data center construction will almost double by 2028, driven by rising demand for cloud services and resilient infrastructure.",
+    "page": "articles/u-s-data-center-capacity-set-to-nearly-double-by-2028-despite-regulatory-hurdles-2026-12-08.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included"
+    ]
+  },
+  {
     "id": "teamviewer-urges-urgent-update-after-remote-access-bug-lets-hackers-take-control-2026-12-08",
     "title": "TeamViewer Urges Urgent Update After Remote‑Access Bug Lets Hackers Take Control",
     "description": "Remote‑access software TeamViewer has issued a critical update warning after a new vulnerability could allow attackers to hijack users’ devices.",
@@ -1773,24 +1791,6 @@
     "page": "articles/openai-expands-chatgpt-dots-to-europe-adding-new-capabilities-2026-12-02.html",
     "source_urls": [
       "https://9to5google.com/2026/12/02/openai-expands-chatgpt-dots-to-europe-as-new-capabilities-arrive/"
-    ]
-  },
-  {
-    "id": "fire-hd-8-tablet-slashes-prices-to-55-off-on-amazon-2026-12-02",
-    "title": "Fire HD 8 Tablet Slashes Prices to $55 Off on Amazon",
-    "description": "Amazon offers a steep discount on the 64GB Fire HD 8 tablet, making it an affordable entry point for Prime Video, Kindle and casual gaming.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-02",
-    "readTime": "3 min read",
-    "excerpt": "Amazon offers a steep discount on the 64GB Fire HD 8 tablet, making it an affordable entry point for Prime Video, Kindle and casual gaming.",
-    "page": "articles/fire-hd-8-tablet-slashes-prices-to-55-off-on-amazon-2026-12-02.html",
-    "source_urls": [
-      "https://www.androidauthority.com/fire-hd-8-tablet-deal-3742210/"
     ]
   }
 ]
