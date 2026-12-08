@@ -1,5 +1,23 @@
 [
   {
+    "id": "philips-unveils-quiet-2-in-1-air-purifier-humidifier-to-combat-delhi-s-pollution-spike-2026-12-08",
+    "title": "Philips Unveils Quiet 2‑in‑1 Air Purifier‑Humidifier to Combat Delhi’s Pollution Spike",
+    "description": "Philips launches a compact air purifier that doubles as a humidifier, targeting Delhi’s worsening air quality with low noise and high efficiency.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-08",
+    "readTime": "3 min read",
+    "excerpt": "Philips launches a compact air purifier that doubles as a humidifier, targeting Delhi’s worsening air quality with low noise and high efficiency.",
+    "page": "articles/philips-unveils-quiet-2-in-1-air-purifier-humidifier-to-combat-delhi-s-pollution-spike-2026-12-08.html",
+    "source_urls": [
+      "https://indianexpress.com/article/technology/tech-reviews/philips-2-in-1-air-purifier-humidifier-review-10996614/"
+    ]
+  },
+  {
     "id": "anthropic-and-openai-bolster-security-after-discovering-cryptographic-weaknesses-2026-12-08",
     "title": "Anthropic and OpenAI Bolster Security After Discovering Cryptographic Weaknesses",
     "description": "Both AI labs are accelerating post‑quantum migrations to address newly found cryptographic flaws.",
@@ -1773,24 +1791,6 @@
     "page": "articles/openai-s-gpt-6-2-astra-passes-uk-s-toughest-cybersecurity-test-in-five-hours-2026-12-02.html",
     "source_urls": [
       "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/"
-    ]
-  },
-  {
-    "id": "android-s-new-voice-broadcasting-feature-brings-accessibility-to-noisy-public-spaces-2026-12-02",
-    "title": "Android’s New Voice Broadcasting Feature Brings Accessibility to Noisy Public Spaces",
-    "description": "Google’s expanded Auracast support lets Android users stream announcements and muted TV audio in loud environments.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-02",
-    "readTime": "3 min read",
-    "excerpt": "Google’s expanded Auracast support lets Android users stream announcements and muted TV audio in loud environments.",
-    "page": "articles/android-s-new-voice-broadcasting-feature-brings-accessibility-to-noisy-public-spaces-2026-12-02.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/"
     ]
   }
 ]
