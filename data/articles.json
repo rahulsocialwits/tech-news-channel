@@ -1,5 +1,23 @@
 [
   {
+    "id": "nvidia-openai-and-microsoft-announce-consortium-to-standardize-ai-agent-interoperability-2026-12-08",
+    "title": "Nvidia, OpenAI, and Microsoft Announce Consortium to Standardize AI Agent Interoperability",
+    "description": "The three tech giants have formed a consortium to create a common API that will let AI agents from different platforms work together seamlessly.",
+    "category": "Technology",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-08",
+    "readTime": "3 min read",
+    "excerpt": "The three tech giants have formed a consortium to create a common API that will let AI agents from different platforms work together seamlessly.",
+    "page": "articles/nvidia-openai-and-microsoft-announce-consortium-to-standardize-ai-agent-interoperability-2026-12-08.html",
+    "source_urls": [
+      "https://www.thehindu.com/sci-tech/technology/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable/article71789883.ece"
+    ]
+  },
+  {
     "id": "whatsapp-auto-download-setting-slowly-swallows-phone-storage-2026-12-08",
     "title": "WhatsApp Auto‑Download Setting Slowly Swallows Phone Storage",
     "description": "WhatsApp’s auto‑download media setting can quietly fill up a phone’s storage, prompting users to manage downloads more carefully.",
@@ -1775,24 +1793,6 @@
     "source_urls": [
       "https://indianexpress.com/article/technology/artificial-intelligence/aws-reinvent-2026-from-new-ai-models-to-custom-chips-a-look-at-key-announcements-10987447/",
       "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
-    ]
-  },
-  {
-    "id": "apple-watch-gets-claude-hands-free-ai-on-your-wrist-2026-12-02",
-    "title": "Apple Watch Gets Claude: Hands‑Free AI on Your Wrist",
-    "description": "Apple Watch users can now access Claude via a new dedicated app, enabling voice‑controlled conversations directly from their wrist.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-02",
-    "readTime": "3 min read",
-    "excerpt": "Apple Watch users can now access Claude via a new dedicated app, enabling voice‑controlled conversations directly from their wrist.",
-    "page": "articles/apple-watch-gets-claude-hands-free-ai-on-your-wrist-2026-12-02.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
     ]
   }
 ]
