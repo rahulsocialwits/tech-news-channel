@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-sunsets-pixel-6-and-pixel-6-pro-after-five-years-of-updates-2026-12-08",
+    "title": "Google Sunsets Pixel 6 and Pixel 6 Pro After Five Years of Updates",
+    "description": "Google ends software support for its Pixel 6 line, marking the end of an era for the flagship phones.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-08",
+    "readTime": "3 min read",
+    "excerpt": "Google ends software support for its Pixel 6 line, marking the end of an era for the flagship phones.",
+    "page": "articles/google-sunsets-pixel-6-and-pixel-6-pro-after-five-years-of-updates-2026-12-08.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/07/google-pixel-6-updates-end/"
+    ]
+  },
+  {
     "id": "nvidia-openai-and-microsoft-announce-consortium-to-standardize-ai-agent-interoperability-2026-12-08",
     "title": "Nvidia, OpenAI, and Microsoft Announce Consortium to Standardize AI Agent Interoperability",
     "description": "The three tech giants have formed a consortium to create a common API that will let AI agents from different platforms work together seamlessly.",
@@ -1774,25 +1792,6 @@
     "page": "articles/how-to-spot-a-reliable-used-anker-power-station-2026-12-02.html",
     "source_urls": [
       "https://www.engadget.com/2329618/what-to-look-for-before-buying-used-anker-power-station/"
-    ]
-  },
-  {
-    "id": "aws-re-invent-2026-unveils-custom-ai-chips-and-new-models-2026-12-02",
-    "title": "AWS re:Invent 2026 Unveils Custom AI Chips and New Models",
-    "description": "AWS announced a suite of new AI models and custom chips at re:Invent 2026, signaling a push toward specialized hardware for machine learning workloads.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-02",
-    "readTime": "3 min read",
-    "excerpt": "AWS announced a suite of new AI models and custom chips at re:Invent 2026, signaling a push toward specialized hardware for machine learning workloads.",
-    "page": "articles/aws-re-invent-2026-unveils-custom-ai-chips-and-new-models-2026-12-02.html",
-    "source_urls": [
-      "https://indianexpress.com/article/technology/artificial-intelligence/aws-reinvent-2026-from-new-ai-models-to-custom-chips-a-look-at-key-announcements-10987447/",
-      "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
     ]
   }
 ]
