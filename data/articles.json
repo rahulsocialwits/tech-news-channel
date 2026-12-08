@@ -1,5 +1,23 @@
 [
   {
+    "id": "light-phone-gets-its-own-app-store-making-minimalist-life-easier-2026-12-08",
+    "title": "Light Phone Gets Its Own App Store, Making Minimalist Life Easier",
+    "description": "The Light Phone, a minimalist phone that only turns on for calls and texts, now offers a dedicated app store, expanding its functionality while keeping its focus on simplicity.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-08",
+    "readTime": "3 min read",
+    "excerpt": "The Light Phone, a minimalist phone that only turns on for calls and texts, now offers a dedicated app store, expanding its functionality while keeping its focus on simplicity.",
+    "page": "articles/light-phone-gets-its-own-app-store-making-minimalist-life-easier-2026-12-08.html",
+    "source_urls": [
+      "https://www.androidauthority.com/light-phone-app-store-tool-library-3743798/"
+    ]
+  },
+  {
     "id": "google-sunsets-pixel-6-and-pixel-6-pro-after-five-years-of-updates-2026-12-08",
     "title": "Google Sunsets Pixel 6 and Pixel 6 Pro After Five Years of Updates",
     "description": "Google ends software support for its Pixel 6 line, marking the end of an era for the flagship phones.",
@@ -1774,24 +1792,6 @@
     "page": "articles/google-begins-rolling-out-pixel-camera-11-update-to-older-pixel-devices-2026-12-02.html",
     "source_urls": [
       "https://www.androidauthority.com/pixel-camera-update-older-pixels-3742010/"
-    ]
-  },
-  {
-    "id": "how-to-spot-a-reliable-used-anker-power-station-2026-12-02",
-    "title": "How to Spot a Reliable Used Anker Power Station",
-    "description": "A guide to evaluating used Anker power stations before purchase, covering battery health, charging ports, and safety features.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-02",
-    "readTime": "3 min read",
-    "excerpt": "A guide to evaluating used Anker power stations before purchase, covering battery health, charging ports, and safety features.",
-    "page": "articles/how-to-spot-a-reliable-used-anker-power-station-2026-12-02.html",
-    "source_urls": [
-      "https://www.engadget.com/2329618/what-to-look-for-before-buying-used-anker-power-station/"
     ]
   }
 ]
