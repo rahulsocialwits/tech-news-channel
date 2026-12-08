@@ -1,5 +1,23 @@
 [
   {
+    "id": "whatsapp-launches-on-device-scam-alert-to-protect-users-from-fraudulent-messages-2026-12-08",
+    "title": "WhatsApp Launches On‑Device Scam Alert to Protect Users From Fraudulent Messages",
+    "description": "WhatsApp introduces a new on‑device model that flags potential scam messages, enhancing user safety without sending data to the cloud.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-08",
+    "readTime": "3 min read",
+    "excerpt": "WhatsApp introduces a new on‑device model that flags potential scam messages, enhancing user safety without sending data to the cloud.",
+    "page": "articles/whatsapp-launches-on-device-scam-alert-to-protect-users-from-fraudulent-messages-2026-12-08.html",
+    "source_urls": [
+      "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/"
+    ]
+  },
+  {
     "id": "nasa-s-roman-space-telescope-delivers-stunning-first-images-2026-12-08",
     "title": "NASA’s Roman Space Telescope Delivers Stunning First Images",
     "description": "NASA’s Nancy Grace Roman Space Telescope has released its inaugural images, revealing unprecedented detail of distant galaxies and confirming the telescope’s scientific readiness.",
@@ -1774,24 +1792,6 @@
     "page": "articles/garmin-adds-dog-profiles-and-google-maps-pin-support-in-latest-firmware-update-2026-12-02.html",
     "source_urls": [
       "https://www.androidauthority.com/garmin-november-2026-update-dog-profiles-group-ride-3742083/"
-    ]
-  },
-  {
-    "id": "lego-unveils-30-smart-bricks-and-40-all-in-one-activator-set-2026-12-02",
-    "title": "Lego Unveils $30 Smart Bricks and $40 All‑In‑One Activator Set",
-    "description": "Lego expands its Smart Bricks line with a new $30 individual brick and a $40 All‑In‑One Activator set that works across Star Wars and Pokémon themes.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-02",
-    "readTime": "3 min read",
-    "excerpt": "Lego expands its Smart Bricks line with a new $30 individual brick and a $40 All‑In‑One Activator set that works across Star Wars and Pokémon themes.",
-    "page": "articles/lego-unveils-30-smart-bricks-and-40-all-in-one-activator-set-2026-12-02.html",
-    "source_urls": [
-      "https://www.engadget.com/2332979/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/"
     ]
   }
 ]
