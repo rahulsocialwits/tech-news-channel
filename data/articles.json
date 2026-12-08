@@ -1,5 +1,23 @@
 [
   {
+    "id": "new-study-shows-wi-fi-routers-can-handle-more-heat-than-you-think-2026-12-08",
+    "title": "New Study Shows Wi‑Fi Routers Can Handle More Heat Than You Think",
+    "description": "Research finds home routers survive higher temperatures, but overheating still poses risks.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-08",
+    "readTime": "3 min read",
+    "excerpt": "Research finds home routers survive higher temperatures, but overheating still poses risks.",
+    "page": "articles/new-study-shows-wi-fi-routers-can-handle-more-heat-than-you-think-2026-12-08.html",
+    "source_urls": [
+      "https://www.engadget.com/2335539/wifi-router-temperature-limits-explained/"
+    ]
+  },
+  {
     "id": "light-phone-gets-its-own-app-store-making-minimalist-life-easier-2026-12-08",
     "title": "Light Phone Gets Its Own App Store, Making Minimalist Life Easier",
     "description": "The Light Phone, a minimalist phone that only turns on for calls and texts, now offers a dedicated app store, expanding its functionality while keeping its focus on simplicity.",
@@ -1774,24 +1792,6 @@
     "page": "articles/pixel-11-pro-gets-priority-notifications-with-hilight-in-android-17-beta-2026-12-02.html",
     "source_urls": [
       "https://www.androidauthority.com/pixel-11-pro-hilight-priority-notifications-3742025/"
-    ]
-  },
-  {
-    "id": "google-begins-rolling-out-pixel-camera-11-update-to-older-pixel-devices-2026-12-02",
-    "title": "Google Begins Rolling Out Pixel Camera 11 Update to Older Pixel Devices",
-    "description": "Google is expanding the Pixel Camera 11 update to older Pixel phones, adding new features and a beta program for the app.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-02",
-    "readTime": "3 min read",
-    "excerpt": "Google is expanding the Pixel Camera 11 update to older Pixel phones, adding new features and a beta program for the app.",
-    "page": "articles/google-begins-rolling-out-pixel-camera-11-update-to-older-pixel-devices-2026-12-02.html",
-    "source_urls": [
-      "https://www.androidauthority.com/pixel-camera-update-older-pixels-3742010/"
     ]
   }
 ]
