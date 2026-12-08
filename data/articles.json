@@ -1,5 +1,23 @@
 [
   {
+    "id": "inco-ai-raises-45-million-to-accelerate-ai-inference-with-agent-based-optimization-2026-12-08",
+    "title": "Inco AI Raises $45 Million to Accelerate AI Inference with Agent‑Based Optimization",
+    "description": "Six‑month‑old startup Inco AI secured $45 million to use AI agents for faster, cheaper inference, betting on engineering expertise over hardware cost.",
+    "category": "Startups",
+    "labels": [
+      "Startups",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-08",
+    "readTime": "3 min read",
+    "excerpt": "Six‑month‑old startup Inco AI secured $45 million to use AI agents for faster, cheaper inference, betting on engineering expertise over hardware cost.",
+    "page": "articles/inco-ai-raises-45-million-to-accelerate-ai-inference-with-agent-based-optimization-2026-12-08.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+    ]
+  },
+  {
     "id": "whatsapp-launches-on-device-scam-alert-to-protect-users-from-fraudulent-messages-2026-12-08",
     "title": "WhatsApp Launches On‑Device Scam Alert to Protect Users From Fraudulent Messages",
     "description": "WhatsApp introduces a new on‑device model that flags potential scam messages, enhancing user safety without sending data to the cloud.",
@@ -1774,24 +1792,6 @@
     "source_urls": [
       "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
       "https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huangs-five-page-statement-sheds-light-on-nvidias-next-steps-in-the-ai-race-securing-a-future-for-open-weight-ai-and-keeping-cuda-relevant"
-    ]
-  },
-  {
-    "id": "garmin-adds-dog-profiles-and-google-maps-pin-support-in-latest-firmware-update-2026-12-02",
-    "title": "Garmin Adds Dog Profiles and Google Maps Pin Support in Latest Firmware Update",
-    "description": "Garmin’s newest software release introduces dog profiles, enhanced Google Maps integration, and more features for fitness enthusiasts.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-02",
-    "readTime": "3 min read",
-    "excerpt": "Garmin’s newest software release introduces dog profiles, enhanced Google Maps integration, and more features for fitness enthusiasts.",
-    "page": "articles/garmin-adds-dog-profiles-and-google-maps-pin-support-in-latest-firmware-update-2026-12-02.html",
-    "source_urls": [
-      "https://www.androidauthority.com/garmin-november-2026-update-dog-profiles-group-ride-3742083/"
     ]
   }
 ]
