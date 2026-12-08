@@ -1,5 +1,23 @@
 [
   {
+    "id": "nasa-s-roman-space-telescope-delivers-stunning-first-images-2026-12-08",
+    "title": "NASA’s Roman Space Telescope Delivers Stunning First Images",
+    "description": "NASA’s Nancy Grace Roman Space Telescope has released its inaugural images, revealing unprecedented detail of distant galaxies and confirming the telescope’s scientific readiness.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-08",
+    "readTime": "3 min read",
+    "excerpt": "NASA’s Nancy Grace Roman Space Telescope has released its inaugural images, revealing unprecedented detail of distant galaxies and confirming the telescope’s scientific readiness.",
+    "page": "articles/nasa-s-roman-space-telescope-delivers-stunning-first-images-2026-12-08.html",
+    "source_urls": [
+      "https://www.engadget.com/2338864/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/",
+      "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/"
+    ]
+  },
+  {
     "id": "eu-orders-amazon-and-microsoft-to-comply-with-big-tech-gatekeeper-rules-2026-12-08",
     "title": "EU Orders Amazon and Microsoft to Comply with Big Tech Gatekeeper Rules",
     "description": "The European Commission has mandated Amazon and Microsoft to adhere to new gatekeeper regulations, emphasizing the growing importance of cloud services for startups and public services.",
@@ -1774,24 +1792,6 @@
     "page": "articles/lego-unveils-30-smart-bricks-and-40-all-in-one-activator-set-2026-12-02.html",
     "source_urls": [
       "https://www.engadget.com/2332979/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/"
-    ]
-  },
-  {
-    "id": "huawei-launches-global-wide-fold-2026-phone-expanding-foldable-market-2026-12-02",
-    "title": "Huawei Launches Global Wide‑Fold 2026 Phone, Expanding Foldable Market",
-    "description": "Huawei unveils its first Wide Fold 2026 model, the Purà X Max, for worldwide release, positioning it against Samsung and Apple foldables.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-02",
-    "readTime": "3 min read",
-    "excerpt": "Huawei unveils its first Wide Fold 2026 model, the Purà X Max, for worldwide release, positioning it against Samsung and Apple foldables.",
-    "page": "articles/huawei-launches-global-wide-fold-2026-phone-expanding-foldable-market-2026-12-02.html",
-    "source_urls": [
-      "https://www.androidauthority.com/huawei-pura-x-max-global-launch-3742056/"
     ]
   }
 ]
