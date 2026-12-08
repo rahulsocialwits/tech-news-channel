@@ -1,5 +1,23 @@
 [
   {
+    "id": "whatsapp-auto-download-setting-slowly-swallows-phone-storage-2026-12-08",
+    "title": "WhatsApp Auto‑Download Setting Slowly Swallows Phone Storage",
+    "description": "WhatsApp’s auto‑download media setting can quietly fill up a phone’s storage, prompting users to manage downloads more carefully.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-08",
+    "readTime": "3 min read",
+    "excerpt": "WhatsApp’s auto‑download media setting can quietly fill up a phone’s storage, prompting users to manage downloads more carefully.",
+    "page": "articles/whatsapp-auto-download-setting-slowly-swallows-phone-storage-2026-12-08.html",
+    "source_urls": [
+      "https://www.engadget.com/2335541/whatsapp-auto-download-media-setting-filling-up-phone/"
+    ]
+  },
+  {
     "id": "amazon-echo-time-gets-a-100-discount-adding-a-touchscreen-to-your-nightstand-2026-12-08",
     "title": "Amazon Echo Time Gets a $100 Discount, Adding a Touchscreen to Your Nightstand",
     "description": "Amazon’s Echo Time, a 3.2‑inch touchscreen smart speaker, is now available for $100 less, offering room‑sensing and Alexa integration for a lower price.",
@@ -1775,24 +1793,6 @@
     "page": "articles/apple-watch-gets-claude-hands-free-ai-on-your-wrist-2026-12-02.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
-    ]
-  },
-  {
-    "id": "waze-vs-google-maps-which-navigation-app-wins-depends-on-your-location-2026-12-02",
-    "title": "Waze vs Google Maps: Which Navigation App Wins Depends on Your Location",
-    "description": "A side‑by‑side look at how Waze and Google Maps perform in different regions, based on a recent Engadget comparison.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-02",
-    "readTime": "3 min read",
-    "excerpt": "A side‑by‑side look at how Waze and Google Maps perform in different regions, based on a recent Engadget comparison.",
-    "page": "articles/waze-vs-google-maps-which-navigation-app-wins-depends-on-your-location-2026-12-02.html",
-    "source_urls": [
-      "https://www.engadget.com/2329619/waze-vs-google-maps-which-more-reliable-depends-on-user-location/"
     ]
   }
 ]
