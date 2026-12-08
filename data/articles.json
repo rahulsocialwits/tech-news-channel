@@ -1,5 +1,23 @@
 [
   {
+    "id": "alibaba-s-qwen-4-model-makes-20-billion-parameter-ai-accessible-on-everyday-hardware-2026-12-08",
+    "title": "Alibaba’s Qwen‑4 Model Makes 20‑Billion‑Parameter AI Accessible on Everyday Hardware",
+    "description": "Alibaba’s new Qwen‑4 model can run a 20‑billion‑parameter n‑gram table from system RAM or an SSD, cutting the need for GPUs and lowering the entry barrier for local AI deployments.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "AI"
+    ],
+    "feature_image": "",
+    "date": "2026-12-08",
+    "readTime": "3 min read",
+    "excerpt": "Alibaba’s new Qwen‑4 model can run a 20‑billion‑parameter n‑gram table from system RAM or an SSD, cutting the need for GPUs and lowering the entry barrier for local AI deployments.",
+    "page": "articles/alibaba-s-qwen-4-model-makes-20-billion-parameter-ai-accessible-on-everyday-hardware-2026-12-08.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware"
+    ]
+  },
+  {
     "id": "commodore-returns-with-the-callback-8020-flip-phone-reclaiming-the-retro-mobile-market-2026-12-08",
     "title": "Commodore Returns with the Callback 8020 Flip Phone, Reclaiming the Retro Mobile Market",
     "description": "The Commodore Callback 8020 flip phone blends nostalgia with modern functionality, offering a new option for users who prefer a simple, durable handset.",
@@ -1773,24 +1791,6 @@
     "page": "articles/aws-launches-on-premises-anthropic-claude-through-ai-factories-2026-12-02.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
-    ]
-  },
-  {
-    "id": "fujifilm-unveils-x-t6-faster-autofocus-and-8k-video-in-a-mirrorless-classic-2026-12-02",
-    "title": "Fujifilm Unveils X‑T6: Faster Autofocus and 8K Video in a Mirrorless Classic",
-    "description": "Fujifilm’s new X‑T6 mirrorless camera brings rapid autofocus and 8K video, building on the success of the X‑5X and X‑5.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-02",
-    "readTime": "3 min read",
-    "excerpt": "Fujifilm’s new X‑T6 mirrorless camera brings rapid autofocus and 8K video, building on the success of the X‑5X and X‑5.",
-    "page": "articles/fujifilm-unveils-x-t6-faster-autofocus-and-8k-video-in-a-mirrorless-classic-2026-12-02.html",
-    "source_urls": [
-      "https://www.engadget.com/2333300/fujifilms-x-t6-camera-finally-arrives-with-faster-autofocus-and-8k-video/"
     ]
   }
 ]
