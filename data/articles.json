@@ -1,5 +1,23 @@
 [
   {
+    "id": "teamviewer-urges-urgent-update-after-remote-access-bug-lets-hackers-take-control-2026-12-08",
+    "title": "TeamViewer Urges Urgent Update After Remote‑Access Bug Lets Hackers Take Control",
+    "description": "Remote‑access software TeamViewer has issued a critical update warning after a new vulnerability could allow attackers to hijack users’ devices.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-08",
+    "readTime": "3 min read",
+    "excerpt": "Remote‑access software TeamViewer has issued a critical update warning after a new vulnerability could allow attackers to hijack users’ devices.",
+    "page": "articles/teamviewer-urges-urgent-update-after-remote-access-bug-lets-hackers-take-control-2026-12-08.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/"
+    ]
+  },
+  {
     "id": "alibaba-s-qwen-4-model-makes-20-billion-parameter-ai-accessible-on-everyday-hardware-2026-12-08",
     "title": "Alibaba’s Qwen‑4 Model Makes 20‑Billion‑Parameter AI Accessible on Everyday Hardware",
     "description": "Alibaba’s new Qwen‑4 model can run a 20‑billion‑parameter n‑gram table from system RAM or an SSD, cutting the need for GPUs and lowering the entry barrier for local AI deployments.",
@@ -1773,24 +1791,6 @@
     "page": "articles/fire-hd-8-tablet-slashes-prices-to-55-off-on-amazon-2026-12-02.html",
     "source_urls": [
       "https://www.androidauthority.com/fire-hd-8-tablet-deal-3742210/"
-    ]
-  },
-  {
-    "id": "aws-launches-on-premises-anthropic-claude-through-ai-factories-2026-12-02",
-    "title": "AWS Launches On‑Premises Anthropic Claude Through AI Factories",
-    "description": "AWS now offers Anthropic’s Claude model as a fully managed on‑premises option, expanding AI Factory capabilities to customer data centers.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-02",
-    "readTime": "3 min read",
-    "excerpt": "AWS now offers Anthropic’s Claude model as a fully managed on‑premises option, expanding AI Factory capabilities to customer data centers.",
-    "page": "articles/aws-launches-on-premises-anthropic-claude-through-ai-factories-2026-12-02.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
     ]
   }
 ]
