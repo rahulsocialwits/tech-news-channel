@@ -1,5 +1,23 @@
 [
   {
+    "id": "amazon-echo-time-gets-a-100-discount-adding-a-touchscreen-to-your-nightstand-2026-12-08",
+    "title": "Amazon Echo Time Gets a $100 Discount, Adding a Touchscreen to Your Nightstand",
+    "description": "Amazon’s Echo Time, a 3.2‑inch touchscreen smart speaker, is now available for $100 less, offering room‑sensing and Alexa integration for a lower price.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-08",
+    "readTime": "3 min read",
+    "excerpt": "Amazon’s Echo Time, a 3.2‑inch touchscreen smart speaker, is now available for $100 less, offering room‑sensing and Alexa integration for a lower price.",
+    "page": "articles/amazon-echo-time-gets-a-100-discount-adding-a-touchscreen-to-your-nightstand-2026-12-08.html",
+    "source_urls": [
+      "https://www.xda-developers.com/for-anyone-who-wants-a-smarter-nightstand-amazons-echo-time-is-now-100-off/"
+    ]
+  },
+  {
     "id": "iphone-18-pro-a-powerful-camera-but-still-not-a-full-time-dslr-replacement-2026-12-07",
     "title": "iPhone 18 Pro: A Powerful Camera, But Still Not a Full‑Time DSLR Replacement",
     "description": "Apple’s latest flagship offers impressive photography, yet experts say it still falls short of a dedicated digital camera in skilled hands.",
@@ -1775,25 +1793,6 @@
     "page": "articles/waze-vs-google-maps-which-navigation-app-wins-depends-on-your-location-2026-12-02.html",
     "source_urls": [
       "https://www.engadget.com/2329619/waze-vs-google-maps-which-more-reliable-depends-on-user-location/"
-    ]
-  },
-  {
-    "id": "amazon-unveils-first-open-weight-ai-model-ergo-to-shield-enterprise-data-2026-12-01",
-    "title": "Amazon Unveils First Open‑Weight AI Model, Ergo, to Shield Enterprise Data",
-    "description": "Amazon’s new open‑weight model, Ergo, aims to keep enterprise prompts and data private while competing with proprietary AI services.",
-    "category": "Software",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-01",
-    "readTime": "3 min read",
-    "excerpt": "Amazon’s new open‑weight model, Ergo, aims to keep enterprise prompts and data private while competing with proprietary AI services.",
-    "page": "articles/amazon-unveils-first-open-weight-ai-model-ergo-to-shield-enterprise-data-2026-12-01.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
     ]
   }
 ]
