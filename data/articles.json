@@ -1,5 +1,23 @@
 [
   {
+    "id": "commodore-returns-with-the-callback-8020-flip-phone-reclaiming-the-retro-mobile-market-2026-12-08",
+    "title": "Commodore Returns with the Callback 8020 Flip Phone, Reclaiming the Retro Mobile Market",
+    "description": "The Commodore Callback 8020 flip phone blends nostalgia with modern functionality, offering a new option for users who prefer a simple, durable handset.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-08",
+    "readTime": "3 min read",
+    "excerpt": "The Commodore Callback 8020 flip phone blends nostalgia with modern functionality, offering a new option for users who prefer a simple, durable handset.",
+    "page": "articles/commodore-returns-with-the-callback-8020-flip-phone-reclaiming-the-retro-mobile-market-2026-12-08.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/"
+    ]
+  },
+  {
     "id": "inco-ai-raises-45-million-to-accelerate-ai-inference-with-agent-based-optimization-2026-12-08",
     "title": "Inco AI Raises $45 Million to Accelerate AI Inference with Agent‑Based Optimization",
     "description": "Six‑month‑old startup Inco AI secured $45 million to use AI agents for faster, cheaper inference, betting on engineering expertise over hardware cost.",
@@ -1773,25 +1791,6 @@
     "page": "articles/fujifilm-unveils-x-t6-faster-autofocus-and-8k-video-in-a-mirrorless-classic-2026-12-02.html",
     "source_urls": [
       "https://www.engadget.com/2333300/fujifilms-x-t6-camera-finally-arrives-with-faster-autofocus-and-8k-video/"
-    ]
-  },
-  {
-    "id": "nvidia-ceo-jensen-huang-confesses-ai-chip-diversion-to-china-2026-12-02",
-    "title": "NVIDIA CEO Jensen Huang Confesses AI Chip Diversion to China",
-    "description": "NVIDIA CEO Jensen Huang admits to legislators that the company’s AI chips were shipped to China, sparking a congressional inquiry into U.S. tech exports.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-02",
-    "readTime": "3 min read",
-    "excerpt": "NVIDIA CEO Jensen Huang admits to legislators that the company’s AI chips were shipped to China, sparking a congressional inquiry into U.S. tech exports.",
-    "page": "articles/nvidia-ceo-jensen-huang-confesses-ai-chip-diversion-to-china-2026-12-02.html",
-    "source_urls": [
-      "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
-      "https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huangs-five-page-statement-sheds-light-on-nvidias-next-steps-in-the-ai-race-securing-a-future-for-open-weight-ai-and-keeping-cuda-relevant"
     ]
   }
 ]
