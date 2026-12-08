@@ -1,5 +1,23 @@
 [
   {
+    "id": "anthropic-and-openai-bolster-security-after-discovering-cryptographic-weaknesses-2026-12-08",
+    "title": "Anthropic and OpenAI Bolster Security After Discovering Cryptographic Weaknesses",
+    "description": "Both AI labs are accelerating post‑quantum migrations to address newly found cryptographic flaws.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-08",
+    "readTime": "3 min read",
+    "excerpt": "Both AI labs are accelerating post‑quantum migrations to address newly found cryptographic flaws.",
+    "page": "articles/anthropic-and-openai-bolster-security-after-discovering-cryptographic-weaknesses-2026-12-08.html",
+    "source_urls": [
+      "https://www.technewsworld.com/story/anthropic-openai-tighten-security-after-uncovering-cryptographic-weaknesses-180756.html?rss=1"
+    ]
+  },
+  {
     "id": "u-s-data-center-capacity-set-to-nearly-double-by-2028-despite-regulatory-hurdles-2026-12-08",
     "title": "U.S. Data Center Capacity Set to Nearly Double by 2028, Despite Regulatory Hurdles",
     "description": "New projections show U.S. data center construction will almost double by 2028, driven by rising demand for cloud services and resilient infrastructure.",
@@ -1773,24 +1791,6 @@
     "page": "articles/android-s-new-voice-broadcasting-feature-brings-accessibility-to-noisy-public-spaces-2026-12-02.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/"
-    ]
-  },
-  {
-    "id": "openai-expands-chatgpt-dots-to-europe-adding-new-capabilities-2026-12-02",
-    "title": "OpenAI Expands ChatGPT Dots to Europe, Adding New Capabilities",
-    "description": "OpenAI rolls out its Dots AI agents to users in Europe, the UK, and Switzerland, bringing enhanced features to the ChatGPT platform.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-02",
-    "readTime": "3 min read",
-    "excerpt": "OpenAI rolls out its Dots AI agents to users in Europe, the UK, and Switzerland, bringing enhanced features to the ChatGPT platform.",
-    "page": "articles/openai-expands-chatgpt-dots-to-europe-adding-new-capabilities-2026-12-02.html",
-    "source_urls": [
-      "https://9to5google.com/2026/12/02/openai-expands-chatgpt-dots-to-europe-as-new-capabilities-arrive/"
     ]
   }
 ]
