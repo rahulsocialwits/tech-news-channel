@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-s-pixel-11-pro-xl-hits-record-low-prices-including-1tb-variant-2026-12-09",
+    "title": "Google’s Pixel 11 Pro XL Hits Record Low Prices, Including 1TB Variant",
+    "description": "Google’s flagship Pixel 11 Pro XL drops to its lowest price ever, now covering the 1TB storage model as part of holiday sales.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-09",
+    "readTime": "3 min read",
+    "excerpt": "Google’s flagship Pixel 11 Pro XL drops to its lowest price ever, now covering the 1TB storage model as part of holiday sales.",
+    "page": "articles/google-s-pixel-11-pro-xl-hits-record-low-prices-including-1tb-variant-2026-12-09.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/08/pixel-11-pro-xl-lowest-price/"
+    ]
+  },
+  {
     "id": "apple-eyes-robotic-smart-display-to-challenge-google-home-2026-12-09",
     "title": "Apple Eyes Robotic Smart Display to Challenge Google Home",
     "description": "Apple plans a silent‑motorized smart display that could rival Google Home by the end of 2027.",
@@ -1773,24 +1791,6 @@
     "page": "articles/highpoint-rocket-7602l-delivers-dual-gen5-ssds-with-bootable-raid-and-active-cooling-2026-12-03.html",
     "source_urls": [
       "https://www.tomshardware.com/pc-components/ssds/highpoint-rocket-7602l-gen5-ssd-aic-review"
-    ]
-  },
-  {
-    "id": "openai-keeps-cursor-after-new-spacex-deal-2026-12-03",
-    "title": "OpenAI Keeps Cursor After New SpaceX Deal",
-    "description": "OpenAI has decided to retain its popular AI assistant Cursor following a fresh partnership with SpaceX, keeping the tool available for developers and users.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-03",
-    "readTime": "3 min read",
-    "excerpt": "OpenAI has decided to retain its popular AI assistant Cursor following a fresh partnership with SpaceX, keeping the tool available for developers and users.",
-    "page": "articles/openai-keeps-cursor-after-new-spacex-deal-2026-12-03.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
     ]
   }
 ]
