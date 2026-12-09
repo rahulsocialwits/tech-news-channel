@@ -1,5 +1,23 @@
 [
   {
+    "id": "motorola-unveils-signature-27-a-flagship-phone-powered-by-snapdragon-8-elite-extreme-gen-6-2026-12-09",
+    "title": "Motorola Unveils Signature 27, a Flagship Phone Powered by Snapdragon 8 Elite Extreme Gen 6",
+    "description": "Motorola’s new Signature 27 smartphone features a 12,000‑nit display, Agentic AI engine and advanced camera system, launching in India today.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-09",
+    "readTime": "3 min read",
+    "excerpt": "Motorola’s new Signature 27 smartphone features a 12,000‑nit display, Agentic AI engine and advanced camera system, launching in India today.",
+    "page": "articles/motorola-unveils-signature-27-a-flagship-phone-powered-by-snapdragon-8-elite-extreme-gen-6-2026-12-09.html",
+    "source_urls": [
+      "https://www.thehindu.com/sci-tech/technology/gadgets/motorola-launches-signature-27-with-snapdragon-8-elite-extreme-gen-6-in-india/article71794458.ece"
+    ]
+  },
+  {
     "id": "motorola-s-moto-g-power-2027-battery-powered-beast-for-2027-2026-12-09",
     "title": "Motorola’s Moto G Power 2027: Battery‑Powered Beast for 2027",
     "description": "Motorola’s latest Moto G Power 2027 promises a 5000‑mAh battery, a new camera island and 5G support, positioning it as a top budget phone for 2027.",
@@ -1773,24 +1791,6 @@
     "page": "articles/anthropic-and-other-tech-firms-back-u-s-post-quantum-encryption-guidance-2026-12-03.html",
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/anthropic-others-support-us-post-quantum-encryption-guidance/article71771892.ece"
-    ]
-  },
-  {
-    "id": "openai-faces-human-rights-complaint-over-carbon-footprint-2026-12-03",
-    "title": "OpenAI Faces Human Rights Complaint Over Carbon Footprint",
-    "description": "A United Nations complaint alleges that OpenAI’s AI models could match a medium‑size country’s emissions by 2030, prompting scrutiny of the company’s environmental impact.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-03",
-    "readTime": "3 min read",
-    "excerpt": "A United Nations complaint alleges that OpenAI’s AI models could match a medium‑size country’s emissions by 2030, prompting scrutiny of the company’s environmental impact.",
-    "page": "articles/openai-faces-human-rights-complaint-over-carbon-footprint-2026-12-03.html",
-    "source_urls": [
-      "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/"
     ]
   }
 ]
