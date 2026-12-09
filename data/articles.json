@@ -1,5 +1,23 @@
 [
   {
+    "id": "airpods-pro-3-hold-their-ground-at-150-after-black-friday-2026-12-09",
+    "title": "AirPods Pro 3 Hold Their Ground at $150 After Black Friday",
+    "description": "Apple’s AirPods Pro 3 remain at their lowest price ever, staying at $150 even after Cyber Monday sales have ended.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-09",
+    "readTime": "3 min read",
+    "excerpt": "Apple’s AirPods Pro 3 remain at their lowest price ever, staying at $150 even after Cyber Monday sales have ended.",
+    "page": "articles/airpods-pro-3-hold-their-ground-at-150-after-black-friday-2026-12-09.html",
+    "source_urls": [
+      "https://www.wired.com/story/apple-airpods-pro-3-deal-december-2026/"
+    ]
+  },
+  {
     "id": "how-simple-ipad-settings-can-transform-your-daily-workflow-2026-12-09",
     "title": "How Simple iPad Settings Can Transform Your Daily Workflow",
     "description": "Discover quick iPad tweaks that boost productivity, streamline note-taking, and improve overall usability.",
@@ -1772,24 +1790,6 @@
     "page": "articles/omron-cuts-blood-pressure-monitor-replenishment-to-one-day-in-india-2026-12-03.html",
     "source_urls": [
       "https://indiatechnologynews.in/omron-healthcares-new-chennai-factory-significantly-reduces-supply-lead-times-in-india/"
-    ]
-  },
-  {
-    "id": "laser-powered-drilling-could-slash-geothermal-costs-by-95-2026-12-03",
-    "title": "Laser‑Powered Drilling Could Slash Geothermal Costs by 95%",
-    "description": "A geothermal startup claims its laser drilling technology could cut drilling costs by up to 95%, potentially transforming the industry.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Startups"
-    ],
-    "feature_image": "",
-    "date": "2026-12-03",
-    "readTime": "3 min read",
-    "excerpt": "A geothermal startup claims its laser drilling technology could cut drilling costs by up to 95%, potentially transforming the industry.",
-    "page": "articles/laser-powered-drilling-could-slash-geothermal-costs-by-95-2026-12-03.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/"
     ]
   }
 ]
