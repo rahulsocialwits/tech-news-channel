@@ -1,5 +1,23 @@
 [
   {
+    "id": "oneplus-unveils-pad-go-2r-a-student-focused-tablet-with-built-in-stylus-2026-12-09",
+    "title": "OnePlus Unveils Pad Go 2r: A Student‑Focused Tablet with Built‑In Stylus",
+    "description": "OnePlus launches the Pad Go 2r in India, featuring a 3:2 screen, MediaTek Helio G200 Ultra, 11,000 mAh battery and an in‑box stylus for students.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-09",
+    "readTime": "3 min read",
+    "excerpt": "OnePlus launches the Pad Go 2r in India, featuring a 3:2 screen, MediaTek Helio G200 Ultra, 11,000 mAh battery and an in‑box stylus for students.",
+    "page": "articles/oneplus-unveils-pad-go-2r-a-student-focused-tablet-with-built-in-stylus-2026-12-09.html",
+    "source_urls": [
+      "https://www.thehindu.com/sci-tech/technology/gadgets/oneplus-pad-go-2r-launched-in-india-with-in-box-stylus/article71794510.ece"
+    ]
+  },
+  {
     "id": "lava-unveils-budget-5g-phone-with-multi-agent-ai-in-india-2026-12-09",
     "title": "Lava Unveils Budget 5G Phone with Multi‑Agent AI in India",
     "description": "Homegrown brand launches Bold N4 5G and Bold N4 Pro, offering multi‑agent AI and a 7,000mAh battery under ₹11,000.",
@@ -1773,24 +1791,6 @@
     "page": "articles/tech-giants-urge-shift-to-new-encryption-amid-ai-threats-2026-12-03.html",
     "source_urls": [
       "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/"
-    ]
-  },
-  {
-    "id": "amd-unveils-zen-6-overclocking-features-that-could-boost-desktop-performance-2026-12-03",
-    "title": "AMD Unveils Zen 6 Overclocking Features That Could Boost Desktop Performance",
-    "description": "Leaked details show AMD’s upcoming Zen 6 CPUs will offer per‑chiplet control and individual core clock floors, promising higher stability and overclocking limits.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Software"
-    ],
-    "feature_image": "",
-    "date": "2026-12-03",
-    "readTime": "3 min read",
-    "excerpt": "Leaked details show AMD’s upcoming Zen 6 CPUs will offer per‑chiplet control and individual core clock floors, promising higher stability and overclocking limits.",
-    "page": "articles/amd-unveils-zen-6-overclocking-features-that-could-boost-desktop-performance-2026-12-03.html",
-    "source_urls": [
-      "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits"
     ]
   }
 ]
