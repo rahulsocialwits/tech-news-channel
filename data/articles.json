@@ -1,5 +1,22 @@
 [
   {
+    "id": "fusion-startup-realta-hits-heat-milestone-paving-way-for-next-gen-power-plants-2026-12-09",
+    "title": "Fusion Startup Realta Hits Heat Milestone Paving Way for Next‑Gen Power Plants",
+    "description": "Realta Fusion reaches a critical temperature threshold, boosting prospects for commercial fusion energy.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-09",
+    "readTime": "3 min read",
+    "excerpt": "Realta Fusion reaches a critical temperature threshold, boosting prospects for commercial fusion energy.",
+    "page": "articles/fusion-startup-realta-hits-heat-milestone-paving-way-for-next-gen-power-plants-2026-12-09.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/"
+    ]
+  },
+  {
     "id": "oneplus-unveils-pad-go-2r-a-student-focused-tablet-with-built-in-stylus-2026-12-09",
     "title": "OnePlus Unveils Pad Go 2r: A Student‑Focused Tablet with Built‑In Stylus",
     "description": "OnePlus launches the Pad Go 2r in India, featuring a 3:2 screen, MediaTek Helio G200 Ultra, 11,000 mAh battery and an in‑box stylus for students.",
@@ -1773,24 +1790,6 @@
     "page": "articles/tiger-global-eyes-100-million-investment-in-bharatpe-amid-valuation-shake-down-2026-12-03.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/"
-    ]
-  },
-  {
-    "id": "tech-giants-urge-shift-to-new-encryption-amid-ai-threats-2026-12-03",
-    "title": "Tech Giants Urge Shift to New Encryption Amid AI Threats",
-    "description": "Major tech firms and U.S. security agencies warn that current encryption standards are vulnerable to AI-driven attacks, calling for a transition to more robust methods.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-03",
-    "readTime": "3 min read",
-    "excerpt": "Major tech firms and U.S. security agencies warn that current encryption standards are vulnerable to AI-driven attacks, calling for a transition to more robust methods.",
-    "page": "articles/tech-giants-urge-shift-to-new-encryption-amid-ai-threats-2026-12-03.html",
-    "source_urls": [
-      "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/"
     ]
   }
 ]
