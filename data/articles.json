@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-unveils-next-gen-ai-art-interface-to-push-beyond-text-prompts-2026-12-09",
+    "title": "Google Unveils Next‑Gen AI Art Interface to Push Beyond Text Prompts",
+    "description": "Google launches a new AI art tool that lets users refine images with advanced controls, moving past simple text prompts.",
+    "category": "Software",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-09",
+    "readTime": "3 min read",
+    "excerpt": "Google launches a new AI art tool that lets users refine images with advanced controls, moving past simple text prompts.",
+    "page": "articles/google-unveils-next-gen-ai-art-interface-to-push-beyond-text-prompts-2026-12-09.html",
+    "source_urls": [
+      "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/"
+    ]
+  },
+  {
     "id": "niantic-s-new-ai-model-vega-accelerates-real-world-mapping-2026-12-09",
     "title": "Niantic’s New AI Model Vega Accelerates Real‑World Mapping",
     "description": "Niantic Spatial has unveiled Vega, an AI model that converts photos and sensor data into detailed 3D maps faster than previous methods, promising faster navigation for autonomous systems.",
@@ -1773,25 +1791,6 @@
     "page": "articles/google-expands-gemini-tasks-to-190-countries-offering-free-ai-task-management-2026-12-03.html",
     "source_urls": [
       "https://9to5google.com/2026/12/02/gemini-tasks-free-world/"
-    ]
-  },
-  {
-    "id": "google-expands-calculator-with-unit-and-currency-conversion-while-refreshing-brand-identit-2026-12-03",
-    "title": "Google Expands Calculator with Unit and Currency Conversion, While Refreshing Brand Identity",
-    "description": "Google rolls out new unit and currency tools in its Calculator app and unveils a comprehensive gradient redesign across its product line.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-03",
-    "readTime": "3 min read",
-    "excerpt": "Google rolls out new unit and currency tools in its Calculator app and unveils a comprehensive gradient redesign across its product line.",
-    "page": "articles/google-expands-calculator-with-unit-and-currency-conversion-while-refreshing-brand-identit-2026-12-03.html",
-    "source_urls": [
-      "https://www.androidauthority.com/google-calculator-unit-conversion-rollout-3742394/",
-      "https://9to5google.com/2026/12/02/google-gradient-redesign/"
     ]
   }
 ]
