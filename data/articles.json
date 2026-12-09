@@ -1,5 +1,23 @@
 [
   {
+    "id": "lava-unveils-budget-5g-phone-with-multi-agent-ai-in-india-2026-12-09",
+    "title": "Lava Unveils Budget 5G Phone with Multi‑Agent AI in India",
+    "description": "Homegrown brand launches Bold N4 5G and Bold N4 Pro, offering multi‑agent AI and a 7,000mAh battery under ₹11,000.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-09",
+    "readTime": "3 min read",
+    "excerpt": "Homegrown brand launches Bold N4 5G and Bold N4 Pro, offering multi‑agent AI and a 7,000mAh battery under ₹11,000.",
+    "page": "articles/lava-unveils-budget-5g-phone-with-multi-agent-ai-in-india-2026-12-09.html",
+    "source_urls": [
+      "https://www.thehindu.com/sci-tech/technology/gadgets/lava-launches-bold-n4-5g-with-vayu-ai-and-bold-n4-pro-in-india/article71794617.ece"
+    ]
+  },
+  {
     "id": "motorola-unveils-signature-27-a-flagship-phone-powered-by-snapdragon-8-elite-extreme-gen-6-2026-12-09",
     "title": "Motorola Unveils Signature 27, a Flagship Phone Powered by Snapdragon 8 Elite Extreme Gen 6",
     "description": "Motorola’s new Signature 27 smartphone features a 12,000‑nit display, Agentic AI engine and advanced camera system, launching in India today.",
@@ -1773,24 +1791,6 @@
     "page": "articles/amd-unveils-zen-6-overclocking-features-that-could-boost-desktop-performance-2026-12-03.html",
     "source_urls": [
       "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits"
-    ]
-  },
-  {
-    "id": "anthropic-and-other-tech-firms-back-u-s-post-quantum-encryption-guidance-2026-12-03",
-    "title": "Anthropic and Other Tech Firms Back U.S. Post‑Quantum Encryption Guidance",
-    "description": "Leading AI and tech companies endorse new U.S. encryption standards aimed at protecting data against quantum‑computing threats.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Security"
-    ],
-    "feature_image": "",
-    "date": "2026-12-03",
-    "readTime": "3 min read",
-    "excerpt": "Leading AI and tech companies endorse new U.S. encryption standards aimed at protecting data against quantum‑computing threats.",
-    "page": "articles/anthropic-and-other-tech-firms-back-u-s-post-quantum-encryption-guidance-2026-12-03.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/anthropic-others-support-us-post-quantum-encryption-guidance/article71771892.ece"
     ]
   }
 ]
