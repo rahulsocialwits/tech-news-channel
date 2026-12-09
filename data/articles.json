@@ -1,5 +1,23 @@
 [
   {
+    "id": "niantic-s-new-ai-model-vega-accelerates-real-world-mapping-2026-12-09",
+    "title": "Niantic’s New AI Model Vega Accelerates Real‑World Mapping",
+    "description": "Niantic Spatial has unveiled Vega, an AI model that converts photos and sensor data into detailed 3D maps faster than previous methods, promising faster navigation for autonomous systems.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-09",
+    "readTime": "3 min read",
+    "excerpt": "Niantic Spatial has unveiled Vega, an AI model that converts photos and sensor data into detailed 3D maps faster than previous methods, promising faster navigation for autonomous systems.",
+    "page": "articles/niantic-s-new-ai-model-vega-accelerates-real-world-mapping-2026-12-09.html",
+    "source_urls": [
+      "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+    ]
+  },
+  {
     "id": "philips-unveils-quiet-2-in-1-air-purifier-humidifier-to-combat-delhi-s-pollution-spike-2026-12-08",
     "title": "Philips Unveils Quiet 2‑in‑1 Air Purifier‑Humidifier to Combat Delhi’s Pollution Spike",
     "description": "Philips launches a compact air purifier that doubles as a humidifier, targeting Delhi’s worsening air quality with low noise and high efficiency.",
@@ -1774,23 +1792,6 @@
     "source_urls": [
       "https://www.androidauthority.com/google-calculator-unit-conversion-rollout-3742394/",
       "https://9to5google.com/2026/12/02/google-gradient-redesign/"
-    ]
-  },
-  {
-    "id": "openai-s-gpt-6-2-astra-passes-uk-s-toughest-cybersecurity-test-in-five-hours-2026-12-02",
-    "title": "OpenAI’s GPT‑6.2 Astra Passes UK’s Toughest Cybersecurity Test in Five Hours",
-    "description": "OpenAI’s new GPT‑6.2 model, Astra, completed the UK’s most demanding cybersecurity assessment in just five hours, outperforming expectations.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-02",
-    "readTime": "3 min read",
-    "excerpt": "OpenAI’s new GPT‑6.2 model, Astra, completed the UK’s most demanding cybersecurity assessment in just five hours, outperforming expectations.",
-    "page": "articles/openai-s-gpt-6-2-astra-passes-uk-s-toughest-cybersecurity-test-in-five-hours-2026-12-02.html",
-    "source_urls": [
-      "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/"
     ]
   }
 ]
