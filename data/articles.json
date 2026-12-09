@@ -1,5 +1,24 @@
 [
   {
+    "id": "google-unveils-gemini-minis-tiny-ai-assistants-for-everyday-work-2026-12-09",
+    "title": "Google Unveils Gemini Minis, Tiny AI Assistants for Everyday Work",
+    "description": "Google rolls out Gemini Minis, compact AI helpers designed to streamline tasks across Workspace and other apps.",
+    "category": "Software",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-09",
+    "readTime": "3 min read",
+    "excerpt": "Google rolls out Gemini Minis, compact AI helpers designed to streamline tasks across Workspace and other apps.",
+    "page": "articles/google-unveils-gemini-minis-tiny-ai-assistants-for-everyday-work-2026-12-09.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "https://indianexpress.com/article/technology/artificial-intelligence/google-expands-gemini-agent-workspace-globally-10998669/"
+    ]
+  },
+  {
     "id": "amazon-s-bee-eclipse-raises-privacy-concerns-after-four-day-listening-test-2026-12-09",
     "title": "Amazon’s Bee Eclipse Raises Privacy Concerns After Four-Day Listening Test",
     "description": "Amazon’s new always‑on device, the Bee Eclipse, was found to record conversations for four days, sparking a debate over privacy and surveillance.",
@@ -1772,24 +1791,6 @@
     "page": "articles/cloudflare-launches-serverless-minecraft-hosting-2026-12-03.html",
     "source_urls": [
       "https://www.xda-developers.com/cloudflare-can-now-run-your-minecraft-server-and-it-sleeps-when-nobodys-online/"
-    ]
-  },
-  {
-    "id": "motorola-unveils-north-america-s-first-smartphone-with-tandem-oled-display-2026-12-03",
-    "title": "Motorola Unveils North America’s First Smartphone with Tandem OLED Display",
-    "description": "Motorola’s Signature 27 introduces a tandem OLED screen, setting a new benchmark for brightness and color accuracy in smartphones.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-03",
-    "readTime": "3 min read",
-    "excerpt": "Motorola’s Signature 27 introduces a tandem OLED screen, setting a new benchmark for brightness and color accuracy in smartphones.",
-    "page": "articles/motorola-unveils-north-america-s-first-smartphone-with-tandem-oled-display-2026-12-03.html",
-    "source_urls": [
-      "https://9to5google.com/2026/12/03/exclusive-how-motorola-made-the-worlds-brightest-smartphone-display/"
     ]
   }
 ]
