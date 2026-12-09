@@ -1,5 +1,23 @@
 [
   {
+    "id": "hercules-secures-41m-to-democratize-ai-generated-apps-for-businesses-2026-12-09",
+    "title": "Hercules Secures $41M to Democratize AI‑Generated Apps for Businesses",
+    "description": "Former Fig founder launches Hercules, backed by General Catalyst and a16z, to replace off‑the‑shelf software with custom AI apps.",
+    "category": "Startups",
+    "labels": [
+      "Startups",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-09",
+    "readTime": "3 min read",
+    "excerpt": "Former Fig founder launches Hercules, backed by General Catalyst and a16z, to replace off‑the‑shelf software with custom AI apps.",
+    "page": "articles/hercules-secures-41m-to-democratize-ai-generated-apps-for-businesses-2026-12-09.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+    ]
+  },
+  {
     "id": "agentphone-secures-4-5m-to-give-ai-agents-their-own-phone-numbers-2026-12-09",
     "title": "AgentPhone Secures $4.5M to Give AI Agents Their Own Phone Numbers",
     "description": "YC-backed AgentPhone raises $4.5 million to enable AI agents to sign up for phone numbers and communicate across messaging platforms.",
@@ -1773,24 +1791,6 @@
     "page": "articles/zzazz-unveils-liquid-pricing-model-real-time-market-value-for-information-2026-12-03.html",
     "source_urls": [
       "https://indiatechnologynews.in/zzazz-introduces-the-liquid-pricing-model-an-ai-model-that-prices-information/"
-    ]
-  },
-  {
-    "id": "motorola-s-signature-27-a-bold-return-to-the-candybar-flagship-form-2026-12-03",
-    "title": "Motorola’s Signature 27: A Bold Return to the Candybar Flagship Form",
-    "description": "Motorola’s new Signature 27 reintroduces the candybar flagship with high-end specs, a premium design, and a hefty price tag.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-03",
-    "readTime": "3 min read",
-    "excerpt": "Motorola’s new Signature 27 reintroduces the candybar flagship with high-end specs, a premium design, and a hefty price tag.",
-    "page": "articles/motorola-s-signature-27-a-bold-return-to-the-candybar-flagship-form-2026-12-03.html",
-    "source_urls": [
-      "https://www.wired.com/review/motorola-signature-27/"
     ]
   }
 ]
