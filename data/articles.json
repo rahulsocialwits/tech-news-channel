@@ -1,5 +1,23 @@
 [
   {
+    "id": "microsoft-outlook-outage-disrupts-email-flow-for-users-2026-12-09",
+    "title": "Microsoft Outlook Outage Disrupts Email Flow for Users",
+    "description": "Microsoft Outlook is experiencing a widespread outage that prevents users from sending emails, affecting businesses and personal accounts worldwide.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-09",
+    "readTime": "3 min read",
+    "excerpt": "Microsoft Outlook is experiencing a widespread outage that prevents users from sending emails, affecting businesses and personal accounts worldwide.",
+    "page": "articles/microsoft-outlook-outage-disrupts-email-flow-for-users-2026-12-09.html",
+    "source_urls": [
+      "https://www.androidauthority.com/microsoft-outlook-outage-dec-2026-3744739/"
+    ]
+  },
+  {
     "id": "hercules-secures-41m-to-democratize-ai-generated-apps-for-businesses-2026-12-09",
     "title": "Hercules Secures $41M to Democratize AI‑Generated Apps for Businesses",
     "description": "Former Fig founder launches Hercules, backed by General Catalyst and a16z, to replace off‑the‑shelf software with custom AI apps.",
@@ -1773,24 +1791,6 @@
     "page": "articles/google-pixel-11-pro-holds-black-friday-price-offering-350-savings-2026-12-03.html",
     "source_urls": [
       "https://www.androidauthority.com/pixel-11-pro-deal-2-3742649/"
-    ]
-  },
-  {
-    "id": "zzazz-unveils-liquid-pricing-model-real-time-market-value-for-information-2026-12-03",
-    "title": "ZZAZZ Unveils Liquid Pricing Model: Real‑Time Market Value for Information",
-    "description": "ZZAZZ introduces an AI system that assigns a live market price to every piece of data, publishing its confidence level alongside the value.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-03",
-    "readTime": "3 min read",
-    "excerpt": "ZZAZZ introduces an AI system that assigns a live market price to every piece of data, publishing its confidence level alongside the value.",
-    "page": "articles/zzazz-unveils-liquid-pricing-model-real-time-market-value-for-information-2026-12-03.html",
-    "source_urls": [
-      "https://indiatechnologynews.in/zzazz-introduces-the-liquid-pricing-model-an-ai-model-that-prices-information/"
     ]
   }
 ]
