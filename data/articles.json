@@ -1,5 +1,23 @@
 [
   {
+    "id": "amazon-s-bee-eclipse-raises-privacy-concerns-after-four-day-listening-test-2026-12-09",
+    "title": "Amazon’s Bee Eclipse Raises Privacy Concerns After Four-Day Listening Test",
+    "description": "Amazon’s new always‑on device, the Bee Eclipse, was found to record conversations for four days, sparking a debate over privacy and surveillance.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-09",
+    "readTime": "3 min read",
+    "excerpt": "Amazon’s new always‑on device, the Bee Eclipse, was found to record conversations for four days, sparking a debate over privacy and surveillance.",
+    "page": "articles/amazon-s-bee-eclipse-raises-privacy-concerns-after-four-day-listening-test-2026-12-09.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
+    ]
+  },
+  {
     "id": "microsoft-s-hidden-classroom-how-classic-windows-games-trained-users-for-decades-2026-12-09",
     "title": "Microsoft’s Hidden Classroom: How Classic Windows Games Trained Users for Decades",
     "description": "Discover how Microsoft secretly used Solitaire, Minesweeper, and other games to teach new Windows features and test performance, a strategy revealed by former developer Dave Plummer.",
@@ -1772,24 +1790,6 @@
     "page": "articles/motorola-unveils-north-america-s-first-smartphone-with-tandem-oled-display-2026-12-03.html",
     "source_urls": [
       "https://9to5google.com/2026/12/03/exclusive-how-motorola-made-the-worlds-brightest-smartphone-display/"
-    ]
-  },
-  {
-    "id": "nvidia-unveils-nemotron-4-super-and-nemotron-3-5-decision-model-at-gtc-washington-2026-12-03",
-    "title": "Nvidia Unveils Nemotron 4 Super and Nemotron 3.5 Decision Model at GTC Washington",
-    "description": "Nvidia announced its latest high‑end Nemotron 4 Super and a new Nemotron 3.5 decision model during the GTC Washington event, expanding its open‑model lineup amid shifting GPU export controls.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-03",
-    "readTime": "3 min read",
-    "excerpt": "Nvidia announced its latest high‑end Nemotron 4 Super and a new Nemotron 3.5 decision model during the GTC Washington event, expanding its open‑model lineup amid shifting GPU export controls.",
-    "page": "articles/nvidia-unveils-nemotron-4-super-and-nemotron-3-5-decision-model-at-gtc-washington-2026-12-03.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls"
     ]
   }
 ]
