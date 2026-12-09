@@ -1,5 +1,23 @@
 [
   {
+    "id": "apple-eyes-robotic-smart-display-to-challenge-google-home-2026-12-09",
+    "title": "Apple Eyes Robotic Smart Display to Challenge Google Home",
+    "description": "Apple plans a silent‑motorized smart display that could rival Google Home by the end of 2027.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-09",
+    "readTime": "3 min read",
+    "excerpt": "Apple plans a silent‑motorized smart display that could rival Google Home by the end of 2027.",
+    "page": "articles/apple-eyes-robotic-smart-display-to-challenge-google-home-2026-12-09.html",
+    "source_urls": [
+      "https://www.androidauthority.com/apple-robot-arm-smart-display-3744157/"
+    ]
+  },
+  {
     "id": "google-unveils-next-gen-ai-art-interface-to-push-beyond-text-prompts-2026-12-09",
     "title": "Google Unveils Next‑Gen AI Art Interface to Push Beyond Text Prompts",
     "description": "Google launches a new AI art tool that lets users refine images with advanced controls, moving past simple text prompts.",
@@ -1773,24 +1791,6 @@
     "page": "articles/openai-keeps-cursor-after-new-spacex-deal-2026-12-03.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
-    ]
-  },
-  {
-    "id": "google-expands-gemini-tasks-to-190-countries-offering-free-ai-task-management-2026-12-03",
-    "title": "Google Expands Gemini Tasks to 190 Countries, Offering Free AI Task Management",
-    "description": "Google rolls out free access to Gemini Tasks worldwide, extending the AI-powered productivity tool to 190 countries and territories.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-03",
-    "readTime": "3 min read",
-    "excerpt": "Google rolls out free access to Gemini Tasks worldwide, extending the AI-powered productivity tool to 190 countries and territories.",
-    "page": "articles/google-expands-gemini-tasks-to-190-countries-offering-free-ai-task-management-2026-12-03.html",
-    "source_urls": [
-      "https://9to5google.com/2026/12/02/gemini-tasks-free-world/"
     ]
   }
 ]
