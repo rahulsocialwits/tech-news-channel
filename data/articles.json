@@ -1,5 +1,23 @@
 [
   {
+    "id": "microsoft-s-hidden-classroom-how-classic-windows-games-trained-users-for-decades-2026-12-09",
+    "title": "Microsoft’s Hidden Classroom: How Classic Windows Games Trained Users for Decades",
+    "description": "Discover how Microsoft secretly used Solitaire, Minesweeper, and other games to teach new Windows features and test performance, a strategy revealed by former developer Dave Plummer.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-09",
+    "readTime": "3 min read",
+    "excerpt": "Discover how Microsoft secretly used Solitaire, Minesweeper, and other games to teach new Windows features and test performance, a strategy revealed by former developer Dave Plummer.",
+    "page": "articles/microsoft-s-hidden-classroom-how-classic-windows-games-trained-users-for-decades-2026-12-09.html",
+    "source_urls": [
+      "https://www.tomshardware.com/software/windows/classic-windows-games-like-minesweeper-were-secretly-used-to-train-users-on-its-operating-system-legendary-developer-reveals-task-manager-creator-dave-plummer-explains-how-microsoft-bundled-games-to-showcase-functions-and-stress-test-new-features"
+    ]
+  },
+  {
     "id": "airpods-pro-3-hold-their-ground-at-150-after-black-friday-2026-12-09",
     "title": "AirPods Pro 3 Hold Their Ground at $150 After Black Friday",
     "description": "Apple’s AirPods Pro 3 remain at their lowest price ever, staying at $150 even after Cyber Monday sales have ended.",
@@ -1772,24 +1790,6 @@
     "page": "articles/nvidia-unveils-nemotron-4-super-and-nemotron-3-5-decision-model-at-gtc-washington-2026-12-03.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls"
-    ]
-  },
-  {
-    "id": "omron-cuts-blood-pressure-monitor-replenishment-to-one-day-in-india-2026-12-03",
-    "title": "OMRON Cuts Blood‑Pressure Monitor Replenishment to One Day in India",
-    "description": "OMRON Healthcare’s new Chennai factory slashes supply lead times for its blood‑pressure monitors from three weeks to just one day, boosting availability for Indian patients.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Supply Chain"
-    ],
-    "feature_image": "",
-    "date": "2026-12-03",
-    "readTime": "3 min read",
-    "excerpt": "OMRON Healthcare’s new Chennai factory slashes supply lead times for its blood‑pressure monitors from three weeks to just one day, boosting availability for Indian patients.",
-    "page": "articles/omron-cuts-blood-pressure-monitor-replenishment-to-one-day-in-india-2026-12-03.html",
-    "source_urls": [
-      "https://indiatechnologynews.in/omron-healthcares-new-chennai-factory-significantly-reduces-supply-lead-times-in-india/"
     ]
   }
 ]
