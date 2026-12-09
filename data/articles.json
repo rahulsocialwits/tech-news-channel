@@ -1,5 +1,23 @@
 [
   {
+    "id": "agentphone-secures-4-5m-to-give-ai-agents-their-own-phone-numbers-2026-12-09",
+    "title": "AgentPhone Secures $4.5M to Give AI Agents Their Own Phone Numbers",
+    "description": "YC-backed AgentPhone raises $4.5 million to enable AI agents to sign up for phone numbers and communicate across messaging platforms.",
+    "category": "Startups",
+    "labels": [
+      "Startups",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-09",
+    "readTime": "3 min read",
+    "excerpt": "YC-backed AgentPhone raises $4.5 million to enable AI agents to sign up for phone numbers and communicate across messaging platforms.",
+    "page": "articles/agentphone-secures-4-5m-to-give-ai-agents-their-own-phone-numbers-2026-12-09.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
+    ]
+  },
+  {
     "id": "google-unveils-gemini-minis-tiny-ai-assistants-for-everyday-work-2026-12-09",
     "title": "Google Unveils Gemini Minis, Tiny AI Assistants for Everyday Work",
     "description": "Google rolls out Gemini Minis, compact AI helpers designed to streamline tasks across Workspace and other apps.",
@@ -1773,24 +1791,6 @@
     "page": "articles/motorola-s-signature-27-a-bold-return-to-the-candybar-flagship-form-2026-12-03.html",
     "source_urls": [
       "https://www.wired.com/review/motorola-signature-27/"
-    ]
-  },
-  {
-    "id": "cloudflare-launches-serverless-minecraft-hosting-2026-12-03",
-    "title": "Cloudflare Launches Serverless Minecraft Hosting",
-    "description": "Cloudflare now offers a serverless Minecraft hosting solution that automatically sleeps when idle, reducing costs for hobbyists and small communities.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-03",
-    "readTime": "3 min read",
-    "excerpt": "Cloudflare now offers a serverless Minecraft hosting solution that automatically sleeps when idle, reducing costs for hobbyists and small communities.",
-    "page": "articles/cloudflare-launches-serverless-minecraft-hosting-2026-12-03.html",
-    "source_urls": [
-      "https://www.xda-developers.com/cloudflare-can-now-run-your-minecraft-server-and-it-sleeps-when-nobodys-online/"
     ]
   }
 ]
