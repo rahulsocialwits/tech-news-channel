@@ -1,5 +1,23 @@
 [
   {
+    "id": "instinct-expands-reach-with-ai-agent-in-google-messages-via-rcs-2026-12-10",
+    "title": "Instinct Expands Reach with AI Agent in Google Messages via RCS",
+    "description": "Instinct’s AI assistant now works directly in Google Messages, letting users chat through RCS without a separate app.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-10",
+    "readTime": "3 min read",
+    "excerpt": "Instinct’s AI assistant now works directly in Google Messages, letting users chat through RCS without a separate app.",
+    "page": "articles/instinct-expands-reach-with-ai-agent-in-google-messages-via-rcs-2026-12-10.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+    ]
+  },
+  {
     "id": "google-expands-shopping-protocol-to-enable-in-app-purchases-on-youtube-2026-12-10",
     "title": "Google Expands Shopping Protocol to Enable In‑App Purchases on YouTube",
     "description": "Google’s new shopping protocol lets users buy products directly from YouTube ads on mobile and TV, streamlining the checkout flow for advertisers and shoppers.",
@@ -1772,24 +1790,6 @@
     "page": "articles/intel-eyes-new-capex-surge-as-foundry-clients-consider-equity-stakes-2026-12-04.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered"
-    ]
-  },
-  {
-    "id": "lego-unveils-standalone-smart-brick-bringing-smart-building-to-every-creator-2026-12-04",
-    "title": "LEGO Unveils Standalone SMART Brick, Bringing Smart Building to Every Creator",
-    "description": "LEGO’s new SMART Brick will ship next year as a $30 standalone kit, enabling users to build smart, connected models without a full set.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-04",
-    "readTime": "3 min read",
-    "excerpt": "LEGO’s new SMART Brick will ship next year as a $30 standalone kit, enabling users to build smart, connected models without a full set.",
-    "page": "articles/lego-unveils-standalone-smart-brick-bringing-smart-building-to-every-creator-2026-12-04.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/lego-is-finally-selling-the-smart-brick-alone-for-usd30-including-an-all-in-one-activator-81-piece-set-with-a-smart-brick-and-charger-for-usd40"
     ]
   }
 ]
