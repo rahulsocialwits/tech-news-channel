@@ -1,5 +1,23 @@
 [
   {
+    "id": "best-buy-unveils-dedicated-gemini-labs-for-google-s-new-ai-powered-hardware-2026-12-10",
+    "title": "Best Buy Unveils Dedicated Gemini Labs for Google’s New AI‑Powered Hardware",
+    "description": "Best Buy opens in‑store spaces showcasing Google Gemini‑enabled devices, including Pixel phones, Samsung gear, and Googlebook laptops.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-10",
+    "readTime": "3 min read",
+    "excerpt": "Best Buy opens in‑store spaces showcasing Google Gemini‑enabled devices, including Pixel phones, Samsung gear, and Googlebook laptops.",
+    "page": "articles/best-buy-unveils-dedicated-gemini-labs-for-google-s-new-ai-powered-hardware-2026-12-10.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/09/gemini-lab-best-buy/"
+    ]
+  },
+  {
     "id": "ppsspp-2-0-revives-classic-psp-experience-with-modern-enhancements-2026-12-10",
     "title": "PPSSPP 2.0 Revives Classic PSP Experience with Modern Enhancements",
     "description": "The latest PPSSPP 2.0 update brings a nostalgic PSP interface, improved non‑Snapdragon performance, and new features to the popular emulator.",
@@ -1772,24 +1790,6 @@
     "page": "articles/lithuania-s-tech-zity-vilnius-opens-as-europe-s-largest-tech-campus-2026-12-04.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/"
-    ]
-  },
-  {
-    "id": "justin-bieber-debuts-25-usb-c-wired-earbuds-challenging-the-bluetooth-dominance-2026-12-04",
-    "title": "Justin Bieber Debuts $25 USB‑C Wired Earbuds, Challenging the Bluetooth Dominance",
-    "description": "Pop star Justin Bieber launches affordable USB‑C wired earbuds, sparking debate over the future of wired audio.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-04",
-    "readTime": "3 min read",
-    "excerpt": "Pop star Justin Bieber launches affordable USB‑C wired earbuds, sparking debate over the future of wired audio.",
-    "page": "articles/justin-bieber-debuts-25-usb-c-wired-earbuds-challenging-the-bluetooth-dominance-2026-12-04.html",
-    "source_urls": [
-      "https://www.androidauthority.com/justin-bieber-wired-earbuds-3742961/"
     ]
   }
 ]
