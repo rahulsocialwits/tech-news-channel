@@ -1,5 +1,23 @@
 [
   {
+    "id": "grapheneos-expands-experimental-builds-to-all-pixel-11-models-2026-12-10",
+    "title": "GrapheneOS Expands Experimental Builds to All Pixel 11 Models",
+    "description": "GrapheneOS now offers experimental builds for every Pixel 11 variant, broadening security options for Android users.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-10",
+    "readTime": "3 min read",
+    "excerpt": "GrapheneOS now offers experimental builds for every Pixel 11 variant, broadening security options for Android users.",
+    "page": "articles/grapheneos-expands-experimental-builds-to-all-pixel-11-models-2026-12-10.html",
+    "source_urls": [
+      "https://www.androidauthority.com/grapheneos-experimental-builds-pixel-11-3744837/"
+    ]
+  },
+  {
     "id": "missouri-senator-proposes-one-year-moratorium-on-new-ai-data-center-construction-2026-12-10",
     "title": "Missouri Senator Proposes One‑Year Moratorium on New AI Data Center Construction",
     "description": "A Missouri senator has introduced a federal bill that would pause the building of new AI data centers for twelve months, marking the first Republican‑led effort to curb data center expansion.",
@@ -1773,24 +1791,6 @@
     "page": "articles/dune-3-gets-an-imax-shaped-popcorn-bucket-a-new-fan-friendly-gadget-2026-12-04.html",
     "source_urls": [
       "https://www.engadget.com/2335582/dune-3-is-getting-an-imax-projector-shaped-popcorn-bucket/"
-    ]
-  },
-  {
-    "id": "sony-opens-pre-order-window-for-refurbished-playstation-5-amid-shortage-2026-12-04",
-    "title": "Sony Opens Pre‑Order Window for Refurbished PlayStation 5 Amid Shortage",
-    "description": "Sony now lets gamers pre‑order refurbished PS5 units as the console remains scarce in retail stores.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-04",
-    "readTime": "3 min read",
-    "excerpt": "Sony now lets gamers pre‑order refurbished PS5 units as the console remains scarce in retail stores.",
-    "page": "articles/sony-opens-pre-order-window-for-refurbished-playstation-5-amid-shortage-2026-12-04.html",
-    "source_urls": [
-      "https://www.engadget.com/2335689/sony-will-now-let-you-pre-order-a-refurbished-playstation-5/"
     ]
   }
 ]
