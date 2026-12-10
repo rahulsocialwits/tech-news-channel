@@ -1,5 +1,22 @@
 [
   {
+    "id": "nvidia-issues-flood-of-new-warnings-amid-business-challenges-2026-12-10",
+    "title": "Nvidia Issues Flood of New Warnings Amid Business Challenges",
+    "description": "Nvidia’s latest 10‑Q reveals a cascade of new warnings covering export compliance, China sales, and neocloud issues, signaling growing operational turbulence.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-10",
+    "readTime": "3 min read",
+    "excerpt": "Nvidia’s latest 10‑Q reveals a cascade of new warnings covering export compliance, China sales, and neocloud issues, signaling growing operational turbulence.",
+    "page": "articles/nvidia-issues-flood-of-new-warnings-amid-business-challenges-2026-12-10.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+    ]
+  },
+  {
     "id": "whatsapp-adds-27-day-status-scheduling-feature-2026-12-10",
     "title": "WhatsApp Adds 27‑Day Status Scheduling Feature",
     "description": "WhatsApp will soon let users schedule status updates up to 27 days ahead, expanding its social messaging capabilities.",
@@ -1774,23 +1791,6 @@
     "page": "articles/governance-for-ai-at-scale-designing-invisible-frictionless-controls-2026-12-04.html",
     "source_urls": [
       "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
-    ]
-  },
-  {
-    "id": "t-rowe-price-mobilizes-880-million-to-back-late-stage-ai-and-data-giants-2026-12-04",
-    "title": "T. Rowe Price Mobilizes $880 Million to Back Late‑Stage AI and Data Giants",
-    "description": "The 89‑year‑old asset manager has committed nearly $880 million to invest in late‑stage startups such as Anthropic and Databricks, positioning itself for the next wave of AI and data‑science companies.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-04",
-    "readTime": "3 min read",
-    "excerpt": "The 89‑year‑old asset manager has committed nearly $880 million to invest in late‑stage startups such as Anthropic and Databricks, positioning itself for the next wave of AI and data‑science companies.",
-    "page": "articles/t-rowe-price-mobilizes-880-million-to-back-late-stage-ai-and-data-giants-2026-12-04.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
     ]
   }
 ]
