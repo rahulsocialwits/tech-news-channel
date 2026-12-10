@@ -1,5 +1,23 @@
 [
   {
+    "id": "spacex-secures-arizona-zoning-for-6-gigawatt-ai-data-center-2026-12-10",
+    "title": "SpaceX Secures Arizona Zoning for 6‑Gigawatt AI Data Center",
+    "description": "SpaceX wins a 7‑2 vote to build a 6‑GW AI data center in Arizona, sparking public debate over water, power and wildlife impacts.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-10",
+    "readTime": "3 min read",
+    "excerpt": "SpaceX wins a 7‑2 vote to build a 6‑GW AI data center in Arizona, sparking public debate over water, power and wildlife impacts.",
+    "page": "articles/spacex-secures-arizona-zoning-for-6-gigawatt-ai-data-center-2026-12-10.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife"
+    ]
+  },
+  {
     "id": "nvidia-unveils-reflex-2-bringing-low-latency-gaming-to-all-geforce-rtx-gpus-2026-12-10",
     "title": "Nvidia Unveils Reflex 2, Bringing Low‑Latency Gaming to All GeForce RTX GPUs",
     "description": "Nvidia’s new Reflex 2 driver reduces input lag across the entire GeForce RTX lineup, enhancing competitive play on both new and older cards.",
@@ -1772,24 +1790,6 @@
     "page": "articles/shunya-labs-partners-with-google-to-accelerate-voice-ai-innovation-in-india-2026-12-04.html",
     "source_urls": [
       "https://indiatechnologynews.in/voice-ai-startup-shunya-labs-engages-with-googles-ai-and-startup-ecosystem-initiatives/"
-    ]
-  },
-  {
-    "id": "meta-enables-third-party-eu-apps-to-join-whatsapp-group-chats-2026-12-04",
-    "title": "Meta Enables Third‑Party EU Apps to Join WhatsApp Group Chats",
-    "description": "Meta’s new policy lets users add external EU messaging apps to WhatsApp group chats, expanding cross‑platform collaboration.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Gadgets"
-    ],
-    "feature_image": "",
-    "date": "2026-12-04",
-    "readTime": "3 min read",
-    "excerpt": "Meta’s new policy lets users add external EU messaging apps to WhatsApp group chats, expanding cross‑platform collaboration.",
-    "page": "articles/meta-enables-third-party-eu-apps-to-join-whatsapp-group-chats-2026-12-04.html",
-    "source_urls": [
-      "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/"
     ]
   }
 ]
