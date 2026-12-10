@@ -1,5 +1,23 @@
 [
   {
+    "id": "ppsspp-2-0-revives-classic-psp-experience-with-modern-enhancements-2026-12-10",
+    "title": "PPSSPP 2.0 Revives Classic PSP Experience with Modern Enhancements",
+    "description": "The latest PPSSPP 2.0 update brings a nostalgic PSP interface, improved non‑Snapdragon performance, and new features to the popular emulator.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-10",
+    "readTime": "3 min read",
+    "excerpt": "The latest PPSSPP 2.0 update brings a nostalgic PSP interface, improved non‑Snapdragon performance, and new features to the popular emulator.",
+    "page": "articles/ppsspp-2-0-revives-classic-psp-experience-with-modern-enhancements-2026-12-10.html",
+    "source_urls": [
+      "https://www.androidauthority.com/ppsspp-v2-0-psp-emulator-update-3744987/"
+    ]
+  },
+  {
     "id": "nvidia-cuts-ceo-jensen-huang-s-salary-to-1-for-fiscal-year-2026-12-10",
     "title": "Nvidia Cuts CEO Jensen Huang’s Salary to $1 for Fiscal Year",
     "description": "Nvidia announced a symbolic salary reduction for CEO Jensen Huang to $1 through the end of the fiscal year, reflecting a shift in executive compensation strategy.",
@@ -1772,24 +1790,6 @@
     "page": "articles/justin-bieber-debuts-25-usb-c-wired-earbuds-challenging-the-bluetooth-dominance-2026-12-04.html",
     "source_urls": [
       "https://www.androidauthority.com/justin-bieber-wired-earbuds-3742961/"
-    ]
-  },
-  {
-    "id": "google-s-fitbit-air-outpaces-whoop-boosting-google-s-wearable-market-2026-12-04",
-    "title": "Google’s Fitbit Air Outpaces Whoop, Boosting Google’s Wearable Market",
-    "description": "Fitbit Air’s screenless design and price advantage drive sales above Whoop, while the Pixel Watch also gains traction.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-04",
-    "readTime": "3 min read",
-    "excerpt": "Fitbit Air’s screenless design and price advantage drive sales above Whoop, while the Pixel Watch also gains traction.",
-    "page": "articles/google-s-fitbit-air-outpaces-whoop-boosting-google-s-wearable-market-2026-12-04.html",
-    "source_urls": [
-      "https://9to5google.com/2026/12/03/fitbit-air-is-outselling-whoop-as-googles-tracker-shipments-skyrocket/"
     ]
   }
 ]
