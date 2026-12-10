@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-expands-shopping-protocol-to-enable-in-app-purchases-on-youtube-2026-12-10",
+    "title": "Google Expands Shopping Protocol to Enable In‑App Purchases on YouTube",
+    "description": "Google’s new shopping protocol lets users buy products directly from YouTube ads on mobile and TV, streamlining the checkout flow for advertisers and shoppers.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-10",
+    "readTime": "3 min read",
+    "excerpt": "Google’s new shopping protocol lets users buy products directly from YouTube ads on mobile and TV, streamlining the checkout flow for advertisers and shoppers.",
+    "page": "articles/google-expands-shopping-protocol-to-enable-in-app-purchases-on-youtube-2026-12-10.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/"
+    ]
+  },
+  {
     "id": "meta-expands-video-editing-app-with-paid-plan-offering-extra-storage-and-higher-ai-limits-2026-12-10",
     "title": "Meta Expands Video‑Editing App with Paid Plan Offering Extra Storage and Higher AI Limits",
     "description": "Meta’s new paid tier for its video‑editing app adds 10GB of free cloud storage and lifts AI usage caps, giving creators more flexibility.",
@@ -1772,24 +1790,6 @@
     "page": "articles/lego-unveils-standalone-smart-brick-bringing-smart-building-to-every-creator-2026-12-04.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/lego-is-finally-selling-the-smart-brick-alone-for-usd30-including-an-all-in-one-activator-81-piece-set-with-a-smart-brick-and-charger-for-usd40"
-    ]
-  },
-  {
-    "id": "vivo-unveils-watch-gt2-a-smartwatch-that-balances-design-health-features-and-battery-life-2026-12-04",
-    "title": "Vivo Unveils Watch GT2, A Smartwatch That Balances Design, Health Features and Battery Life",
-    "description": "Vivo’s new Watch GT2 offers a premium look, robust health tracking and a battery that lasts up to a week, according to the company’s first‑hand review.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-04",
-    "readTime": "3 min read",
-    "excerpt": "Vivo’s new Watch GT2 offers a premium look, robust health tracking and a battery that lasts up to a week, according to the company’s first‑hand review.",
-    "page": "articles/vivo-unveils-watch-gt2-a-smartwatch-that-balances-design-health-features-and-battery-life-2026-12-04.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/gadgets/vivo-watch-gt2-great-combo-of-crucial-features-and-battery-life/article71776039.ece"
     ]
   }
 ]
