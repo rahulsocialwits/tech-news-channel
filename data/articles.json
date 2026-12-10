@@ -1,5 +1,23 @@
 [
   {
+    "id": "whatsapp-adds-27-day-status-scheduling-feature-2026-12-10",
+    "title": "WhatsApp Adds 27‑Day Status Scheduling Feature",
+    "description": "WhatsApp will soon let users schedule status updates up to 27 days ahead, expanding its social messaging capabilities.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-10",
+    "readTime": "3 min read",
+    "excerpt": "WhatsApp will soon let users schedule status updates up to 27 days ahead, expanding its social messaging capabilities.",
+    "page": "articles/whatsapp-adds-27-day-status-scheduling-feature-2026-12-10.html",
+    "source_urls": [
+      "https://www.androidauthority.com/whatsapp-status-scheduling-3744816/"
+    ]
+  },
+  {
     "id": "nothing-eyes-ai-powered-wearables-but-stays-a-challenger-2026-12-10",
     "title": "Nothing Eyes AI‑Powered Wearables, but Stays a Challenger",
     "description": "Nothing founder Carl Pei says the company will not become an AI‑native firm, but aims to accelerate its wearable lineup.",
@@ -1773,24 +1791,6 @@
     "page": "articles/t-rowe-price-mobilizes-880-million-to-back-late-stage-ai-and-data-giants-2026-12-04.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
-    ]
-  },
-  {
-    "id": "big-tech-races-to-shield-encryption-from-ai-and-quantum-threats-2026-12-04",
-    "title": "Big Tech Races to Shield Encryption from AI and Quantum Threats",
-    "description": "Major technology firms accelerate upgrades to protect encryption against emerging AI and quantum computer attacks.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Cybersecurity"
-    ],
-    "feature_image": "",
-    "date": "2026-12-04",
-    "readTime": "3 min read",
-    "excerpt": "Major technology firms accelerate upgrades to protect encryption against emerging AI and quantum computer attacks.",
-    "page": "articles/big-tech-races-to-shield-encryption-from-ai-and-quantum-threats-2026-12-04.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/big-tech-races-to-protect-encryption-from-ai-and-quantum-computers/article71775703.ece"
     ]
   }
 ]
