@@ -1,5 +1,23 @@
 [
   {
+    "id": "nothing-eyes-ai-powered-wearables-but-stays-a-challenger-2026-12-10",
+    "title": "Nothing Eyes AI‑Powered Wearables, but Stays a Challenger",
+    "description": "Nothing founder Carl Pei says the company will not become an AI‑native firm, but aims to accelerate its wearable lineup.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-10",
+    "readTime": "3 min read",
+    "excerpt": "Nothing founder Carl Pei says the company will not become an AI‑native firm, but aims to accelerate its wearable lineup.",
+    "page": "articles/nothing-eyes-ai-powered-wearables-but-stays-a-challenger-2026-12-10.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
+    ]
+  },
+  {
     "id": "grapheneos-expands-experimental-builds-to-all-pixel-11-models-2026-12-10",
     "title": "GrapheneOS Expands Experimental Builds to All Pixel 11 Models",
     "description": "GrapheneOS now offers experimental builds for every Pixel 11 variant, broadening security options for Android users.",
@@ -1773,24 +1791,6 @@
     "page": "articles/big-tech-races-to-shield-encryption-from-ai-and-quantum-threats-2026-12-04.html",
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/big-tech-races-to-protect-encryption-from-ai-and-quantum-computers/article71775703.ece"
-    ]
-  },
-  {
-    "id": "dune-3-gets-an-imax-shaped-popcorn-bucket-a-new-fan-friendly-gadget-2026-12-04",
-    "title": "Dune 3 Gets an IMAX‑Shaped Popcorn Bucket—A New Fan‑Friendly Gadget",
-    "description": "The latest Dune 3 release includes a popcorn bucket shaped like an IMAX projector, offering fans a quirky, cinema‑themed snack container.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-04",
-    "readTime": "3 min read",
-    "excerpt": "The latest Dune 3 release includes a popcorn bucket shaped like an IMAX projector, offering fans a quirky, cinema‑themed snack container.",
-    "page": "articles/dune-3-gets-an-imax-shaped-popcorn-bucket-a-new-fan-friendly-gadget-2026-12-04.html",
-    "source_urls": [
-      "https://www.engadget.com/2335582/dune-3-is-getting-an-imax-projector-shaped-popcorn-bucket/"
     ]
   }
 ]
