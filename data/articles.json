@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-s-intelligent-eyewear-pushes-ambient-computing-into-everyday-life-2026-12-10",
+    "title": "Google’s Intelligent Eyewear Pushes Ambient Computing Into Everyday Life",
+    "description": "Google’s new Intelligent Eyewear, built with partners like Samsung and Warby Parker, offers a hands‑free interface that blends AR with everyday tasks.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-10",
+    "readTime": "3 min read",
+    "excerpt": "Google’s new Intelligent Eyewear, built with partners like Samsung and Warby Parker, offers a hands‑free interface that blends AR with everyday tasks.",
+    "page": "articles/google-s-intelligent-eyewear-pushes-ambient-computing-into-everyday-life-2026-12-10.html",
+    "source_urls": [
+      "https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+    ]
+  },
+  {
     "id": "spacex-secures-arizona-zoning-for-6-gigawatt-ai-data-center-2026-12-10",
     "title": "SpaceX Secures Arizona Zoning for 6‑Gigawatt AI Data Center",
     "description": "SpaceX wins a 7‑2 vote to build a 6‑GW AI data center in Arizona, sparking public debate over water, power and wildlife impacts.",
@@ -1772,24 +1790,6 @@
     "page": "articles/samsung-s-6k-odyssey-g8-falls-short-of-the-hype-2026-12-04.html",
     "source_urls": [
       "https://www.engadget.com/2335006/samsung-odyssey-g8-6k-review/"
-    ]
-  },
-  {
-    "id": "shunya-labs-partners-with-google-to-accelerate-voice-ai-innovation-in-india-2026-12-04",
-    "title": "Shunya Labs Partners with Google to Accelerate Voice AI Innovation in India",
-    "description": "Voice‑AI startup Shunya Labs joins forces with Google’s AI and startup programs to boost research, policy dialogue and investment in India’s evolving AI ecosystem.",
-    "category": "Startups",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-04",
-    "readTime": "3 min read",
-    "excerpt": "Voice‑AI startup Shunya Labs joins forces with Google’s AI and startup programs to boost research, policy dialogue and investment in India’s evolving AI ecosystem.",
-    "page": "articles/shunya-labs-partners-with-google-to-accelerate-voice-ai-innovation-in-india-2026-12-04.html",
-    "source_urls": [
-      "https://indiatechnologynews.in/voice-ai-startup-shunya-labs-engages-with-googles-ai-and-startup-ecosystem-initiatives/"
     ]
   }
 ]
