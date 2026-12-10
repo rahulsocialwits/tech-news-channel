@@ -1,5 +1,23 @@
 [
   {
+    "id": "meta-expands-video-editing-app-with-paid-plan-offering-extra-storage-and-higher-ai-limits-2026-12-10",
+    "title": "Meta Expands Video‑Editing App with Paid Plan Offering Extra Storage and Higher AI Limits",
+    "description": "Meta’s new paid tier for its video‑editing app adds 10GB of free cloud storage and lifts AI usage caps, giving creators more flexibility.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-10",
+    "readTime": "3 min read",
+    "excerpt": "Meta’s new paid tier for its video‑editing app adds 10GB of free cloud storage and lifts AI usage caps, giving creators more flexibility.",
+    "page": "articles/meta-expands-video-editing-app-with-paid-plan-offering-extra-storage-and-higher-ai-limits-2026-12-10.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/"
+    ]
+  },
+  {
     "id": "google-s-intelligent-eyewear-pushes-ambient-computing-into-everyday-life-2026-12-10",
     "title": "Google’s Intelligent Eyewear Pushes Ambient Computing Into Everyday Life",
     "description": "Google’s new Intelligent Eyewear, built with partners like Samsung and Warby Parker, offers a hands‑free interface that blends AR with everyday tasks.",
@@ -1772,24 +1790,6 @@
     "page": "articles/vivo-unveils-watch-gt2-a-smartwatch-that-balances-design-health-features-and-battery-life-2026-12-04.html",
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/gadgets/vivo-watch-gt2-great-combo-of-crucial-features-and-battery-life/article71776039.ece"
-    ]
-  },
-  {
-    "id": "samsung-s-6k-odyssey-g8-falls-short-of-the-hype-2026-12-04",
-    "title": "Samsung’s 6K Odyssey G8 Falls Short of the Hype",
-    "description": "The first 6K gaming monitor from Samsung, the Odyssey G8, delivers stunning resolution but struggles with performance and price, leaving gamers questioning its value.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-04",
-    "readTime": "3 min read",
-    "excerpt": "The first 6K gaming monitor from Samsung, the Odyssey G8, delivers stunning resolution but struggles with performance and price, leaving gamers questioning its value.",
-    "page": "articles/samsung-s-6k-odyssey-g8-falls-short-of-the-hype-2026-12-04.html",
-    "source_urls": [
-      "https://www.engadget.com/2335006/samsung-odyssey-g8-6k-review/"
     ]
   }
 ]
