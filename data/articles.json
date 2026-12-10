@@ -1,5 +1,23 @@
 [
   {
+    "id": "missouri-senator-proposes-one-year-moratorium-on-new-ai-data-center-construction-2026-12-10",
+    "title": "Missouri Senator Proposes One‑Year Moratorium on New AI Data Center Construction",
+    "description": "A Missouri senator has introduced a federal bill that would pause the building of new AI data centers for twelve months, marking the first Republican‑led effort to curb data center expansion.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-10",
+    "readTime": "3 min read",
+    "excerpt": "A Missouri senator has introduced a federal bill that would pause the building of new AI data centers for twelve months, marking the first Republican‑led effort to curb data center expansion.",
+    "page": "articles/missouri-senator-proposes-one-year-moratorium-on-new-ai-data-center-construction-2026-12-10.html",
+    "source_urls": [
+      "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/"
+    ]
+  },
+  {
     "id": "microsoft-outlook-outage-disrupts-email-flow-for-users-2026-12-09",
     "title": "Microsoft Outlook Outage Disrupts Email Flow for Users",
     "description": "Microsoft Outlook is experiencing a widespread outage that prevents users from sending emails, affecting businesses and personal accounts worldwide.",
@@ -1773,24 +1791,6 @@
     "page": "articles/sony-opens-pre-order-window-for-refurbished-playstation-5-amid-shortage-2026-12-04.html",
     "source_urls": [
       "https://www.engadget.com/2335689/sony-will-now-let-you-pre-order-a-refurbished-playstation-5/"
-    ]
-  },
-  {
-    "id": "google-pixel-11-pro-holds-black-friday-price-offering-350-savings-2026-12-03",
-    "title": "Google Pixel 11 Pro Holds Black Friday Price, Offering $350 Savings",
-    "description": "The Pixel 11 Pro remains at its Black Friday low of $749 on Amazon, giving buyers a $350 discount from launch price.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-03",
-    "readTime": "3 min read",
-    "excerpt": "The Pixel 11 Pro remains at its Black Friday low of $749 on Amazon, giving buyers a $350 discount from launch price.",
-    "page": "articles/google-pixel-11-pro-holds-black-friday-price-offering-350-savings-2026-12-03.html",
-    "source_urls": [
-      "https://www.androidauthority.com/pixel-11-pro-deal-2-3742649/"
     ]
   }
 ]
