@@ -1,5 +1,23 @@
 [
   {
+    "id": "valkai-secures-1-5-b-valuation-after-series-b-funding-2026-12-10",
+    "title": "Valkai Secures $1.5 B Valuation After Series B Funding",
+    "description": "AI‑driven drug discovery startup Valkai raises a Series B round that values the company at $1.5 billion, backed by Sequoia, Index, and a16z.",
+    "category": "Startups",
+    "labels": [
+      "Startups",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-10",
+    "readTime": "3 min read",
+    "excerpt": "AI‑driven drug discovery startup Valkai raises a Series B round that values the company at $1.5 billion, backed by Sequoia, Index, and a16z.",
+    "page": "articles/valkai-secures-1-5-b-valuation-after-series-b-funding-2026-12-10.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+    ]
+  },
+  {
     "id": "former-x-product-chief-launches-foil-to-help-companies-differentiate-good-bots-from-bad-2026-12-10",
     "title": "Former X Product Chief Launches Foil to Help Companies Differentiate Good Bots from Bad",
     "description": "A new trust‑infrastructure startup, Foil, aims to give businesses tools to identify and manage bot traffic, launched by a former product chief of X.",
@@ -1773,24 +1791,6 @@
     "page": "articles/ibm-unveils-first-physical-quantum-computer-in-india-s-amaravati-quantum-valley-2026-12-04.html",
     "source_urls": [
       "https://www.thehindu.com/news/national/andhra-pradesh/amaravati-quantum-valleys-year-from-a-foundation-stone-to-ibms-quantum-hardware/article71772426.ece"
-    ]
-  },
-  {
-    "id": "from-scripts-to-desktop-apps-google-antigravity-turns-python-into-a-full-featured-windows--2026-12-04",
-    "title": "From Scripts to Desktop Apps: Google Antigravity Turns Python Into a Full‑Featured Windows Program",
-    "description": "Learn how Google Antigravity lets developers package Python scripts into native desktop applications with minimal effort.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-04",
-    "readTime": "3 min read",
-    "excerpt": "Learn how Google Antigravity lets developers package Python scripts into native desktop applications with minimal effort.",
-    "page": "articles/from-scripts-to-desktop-apps-google-antigravity-turns-python-into-a-full-featured-windows--2026-12-04.html",
-    "source_urls": [
-      "https://www.xda-developers.com/used-google-antigravity-turn-python-scripts-real-desktop-app/"
     ]
   }
 ]
