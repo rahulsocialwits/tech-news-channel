@@ -1,5 +1,22 @@
 [
   {
+    "id": "nvidia-cuts-ceo-jensen-huang-s-salary-to-1-for-fiscal-year-2026-12-10",
+    "title": "Nvidia Cuts CEO Jensen Huang’s Salary to $1 for Fiscal Year",
+    "description": "Nvidia announced a symbolic salary reduction for CEO Jensen Huang to $1 through the end of the fiscal year, reflecting a shift in executive compensation strategy.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-10",
+    "readTime": "3 min read",
+    "excerpt": "Nvidia announced a symbolic salary reduction for CEO Jensen Huang to $1 through the end of the fiscal year, reflecting a shift in executive compensation strategy.",
+    "page": "articles/nvidia-cuts-ceo-jensen-huang-s-salary-to-1-for-fiscal-year-2026-12-10.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+    ]
+  },
+  {
     "id": "valkai-secures-1-5-b-valuation-after-series-b-funding-2026-12-10",
     "title": "Valkai Secures $1.5 B Valuation After Series B Funding",
     "description": "AI‑driven drug discovery startup Valkai raises a Series B round that values the company at $1.5 billion, backed by Sequoia, Index, and a16z.",
@@ -1773,24 +1790,6 @@
     "page": "articles/google-s-fitbit-air-outpaces-whoop-boosting-google-s-wearable-market-2026-12-04.html",
     "source_urls": [
       "https://9to5google.com/2026/12/03/fitbit-air-is-outselling-whoop-as-googles-tracker-shipments-skyrocket/"
-    ]
-  },
-  {
-    "id": "ibm-unveils-first-physical-quantum-computer-in-india-s-amaravati-quantum-valley-2026-12-04",
-    "title": "IBM Unveils First Physical Quantum Computer in India’s Amaravati Quantum Valley",
-    "description": "IBM’s arrival in Amaravati marks India’s entry as the eighth nation hosting a commercial quantum system, boosting local research and industry.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "AI"
-    ],
-    "feature_image": "",
-    "date": "2026-12-04",
-    "readTime": "3 min read",
-    "excerpt": "IBM’s arrival in Amaravati marks India’s entry as the eighth nation hosting a commercial quantum system, boosting local research and industry.",
-    "page": "articles/ibm-unveils-first-physical-quantum-computer-in-india-s-amaravati-quantum-valley-2026-12-04.html",
-    "source_urls": [
-      "https://www.thehindu.com/news/national/andhra-pradesh/amaravati-quantum-valleys-year-from-a-foundation-stone-to-ibms-quantum-hardware/article71772426.ece"
     ]
   }
 ]
