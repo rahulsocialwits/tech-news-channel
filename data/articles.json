@@ -1,5 +1,23 @@
 [
   {
+    "id": "nvidia-unveils-reflex-2-bringing-low-latency-gaming-to-all-geforce-rtx-gpus-2026-12-10",
+    "title": "Nvidia Unveils Reflex 2, Bringing Low‑Latency Gaming to All GeForce RTX GPUs",
+    "description": "Nvidia’s new Reflex 2 driver reduces input lag across the entire GeForce RTX lineup, enhancing competitive play on both new and older cards.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-10",
+    "readTime": "3 min read",
+    "excerpt": "Nvidia’s new Reflex 2 driver reduces input lag across the entire GeForce RTX lineup, enhancing competitive play on both new and older cards.",
+    "page": "articles/nvidia-unveils-reflex-2-bringing-low-latency-gaming-to-all-geforce-rtx-gpus-2026-12-10.html",
+    "source_urls": [
+      "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWVd3Q0FFTFlhUHZWcmNyb3o1ZlhnWWtCaTYyNktwTGhuOGhqdXdqcV96dHZnRU1ENDhsLXJ3bFJhdTJHM3RVcnVlRmxPbUdCYVhFZzlRZzJHNjNVcXNTZ3ZnMEZ4V2MyNnhtRjNDWjJYOVNpampSVWJwd25zanZRNGxYdw?oc=5"
+    ]
+  },
+  {
     "id": "best-buy-unveils-dedicated-gemini-labs-for-google-s-new-ai-powered-hardware-2026-12-10",
     "title": "Best Buy Unveils Dedicated Gemini Labs for Google’s New AI‑Powered Hardware",
     "description": "Best Buy opens in‑store spaces showcasing Google Gemini‑enabled devices, including Pixel phones, Samsung gear, and Googlebook laptops.",
@@ -1772,24 +1790,6 @@
     "page": "articles/meta-enables-third-party-eu-apps-to-join-whatsapp-group-chats-2026-12-04.html",
     "source_urls": [
       "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/"
-    ]
-  },
-  {
-    "id": "lithuania-s-tech-zity-vilnius-opens-as-europe-s-largest-tech-campus-2026-12-04",
-    "title": "Lithuania’s Tech Zity Vilnius Opens as Europe’s Largest Tech Campus",
-    "description": "Former textile factory turned tech campus aims to become Europe’s biggest hub for innovation and startups.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Startups"
-    ],
-    "feature_image": "",
-    "date": "2026-12-04",
-    "readTime": "3 min read",
-    "excerpt": "Former textile factory turned tech campus aims to become Europe’s biggest hub for innovation and startups.",
-    "page": "articles/lithuania-s-tech-zity-vilnius-opens-as-europe-s-largest-tech-campus-2026-12-04.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/"
     ]
   }
 ]
