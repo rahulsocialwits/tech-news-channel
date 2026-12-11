@@ -1,5 +1,23 @@
 [
   {
+    "id": "discord-s-rust-rewrite-promises-10-x-less-resource-use-for-gamers-2026-12-11",
+    "title": "Discord’s Rust Rewrite Promises 10‑X Less Resource Use for Gamers",
+    "description": "Discord is launching a Rust‑based core that could cut CPU and RAM usage by up to ten times, according to early access data for Nitro members.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-11",
+    "readTime": "3 min read",
+    "excerpt": "Discord is launching a Rust‑based core that could cut CPU and RAM usage by up to ten times, according to early access data for Nitro members.",
+    "page": "articles/discord-s-rust-rewrite-promises-10-x-less-resource-use-for-gamers-2026-12-11.html",
+    "source_urls": [
+      "https://www.tomshardware.com/software/applications/discord-rebuilt-using-rust-to-reduce-impact-on-pc-resources-and-gaming-performance-early-access-program-up-to-10x-less-resource-intensive-using-less-ram-and-cpu"
+    ]
+  },
+  {
     "id": "aura-frames-hit-holiday-sale-offering-smart-photo-displays-at-a-steal-2026-12-11",
     "title": "Aura Frames Hit Holiday Sale, Offering Smart Photo Displays at a Steal",
     "description": "Aura’s holiday promotion brings discounted smart photo frames to consumers, featuring Wi‑Fi connectivity, cloud storage, and voice control for a seamless digital photo experience.",
@@ -1775,24 +1793,6 @@
     "page": "articles/vivo-x500-pro-max-surpasses-sony-full-frame-camera-in-safari-shoot-2026-12-05.html",
     "source_urls": [
       "https://www.androidauthority.com/vivo-x500-pro-max-vs-sony-full-frame-camera-3741291/"
-    ]
-  },
-  {
-    "id": "foldable-phone-protection-gets-a-high-tech-upgrade-with-aulumu-s-aramid-fiber-case-2026-12-05",
-    "title": "Foldable Phone Protection Gets a High‑Tech Upgrade with AULUMU’s Aramid Fiber Case",
-    "description": "AULUMU’s new Aramid Fiber case for the Galaxy Z Fold 8 uses advanced thermodynamics to keep the foldable phone cooler and safer.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-05",
-    "readTime": "3 min read",
-    "excerpt": "AULUMU’s new Aramid Fiber case for the Galaxy Z Fold 8 uses advanced thermodynamics to keep the foldable phone cooler and safer.",
-    "page": "articles/foldable-phone-protection-gets-a-high-tech-upgrade-with-aulumu-s-aramid-fiber-case-2026-12-05.html",
-    "source_urls": [
-      "https://www.androidauthority.com/the-coolest-galaxy-z-fold-8-case-3736522/"
     ]
   }
 ]
