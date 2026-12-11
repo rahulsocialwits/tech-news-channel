@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-rolls-out-android-17-qpr3-beta-5-1-to-pixel-devices-2026-12-11",
+    "title": "Google Rolls Out Android 17 QPR3 Beta 5.1 to Pixel Devices",
+    "description": "Google has released the latest Android 17 QPR3 Beta 5.1 patch for Pixel phones, adding new features and security updates.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-11",
+    "readTime": "3 min read",
+    "excerpt": "Google has released the latest Android 17 QPR3 Beta 5.1 patch for Pixel phones, adding new features and security updates.",
+    "page": "articles/google-rolls-out-android-17-qpr3-beta-5-1-to-pixel-devices-2026-12-11.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/10/android-17-qpr3-beta-5-1-pixel/"
+    ]
+  },
+  {
     "id": "cloudflare-to-pull-1-1-1-1-dns-resolver-from-belgium-amid-streaming-dispute-2026-12-11",
     "title": "Cloudflare to Pull 1.1.1.1 DNS Resolver from Belgium Amid Streaming Dispute",
     "description": "Cloudflare will remove its popular 1.1.1.1 DNS service from Belgium after complaints from soccer streaming companies, sparking concerns over internet access and potential fines.",
@@ -1773,24 +1791,6 @@
     "page": "articles/california-mandates-human-agents-for-chatbot-customers-starting-2027-2026-12-05.html",
     "source_urls": [
       "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
-    ]
-  },
-  {
-    "id": "rockstar-donates-8-year-gta-vi-development-archive-to-france-s-national-library-2026-12-04",
-    "title": "Rockstar Donates 8‑Year GTA VI Development Archive to France’s National Library",
-    "description": "Rockstar Games has submitted a hard drive containing the full development history of GTA VI to the National Library of France, preserving the game’s creation for future generations.",
-    "category": "Gaming",
-    "labels": [
-      "Gaming",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-04",
-    "readTime": "3 min read",
-    "excerpt": "Rockstar Games has submitted a hard drive containing the full development history of GTA VI to the National Library of France, preserving the game’s creation for future generations.",
-    "page": "articles/rockstar-donates-8-year-gta-vi-development-archive-to-france-s-national-library-2026-12-04.html",
-    "source_urls": [
-      "https://www.tomshardware.com/video-games/rockstar-submits-gta-6-and-previously-unseen-archive-of-games-creation-to-national-library-of-france-on-a-hard-drive-unprecedented-donation-sees-game-sketches-transcripts-internal-documents-immortalized-alongside-mozart-victor-hugo"
     ]
   }
 ]
