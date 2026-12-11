@@ -1,5 +1,23 @@
 [
   {
+    "id": "galaxy-watch-7-now-works-with-iphone-a-free-open-source-solution-2026-12-11",
+    "title": "Galaxy Watch 7 Now Works with iPhone—A Free, Open‑Source Solution",
+    "description": "A new open‑source app lets Galaxy Watch 7 users pair their smartwatch with an iPhone, breaking the Android‑only barrier.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-11",
+    "readTime": "3 min read",
+    "excerpt": "A new open‑source app lets Galaxy Watch 7 users pair their smartwatch with an iPhone, breaking the Android‑only barrier.",
+    "page": "articles/galaxy-watch-7-now-works-with-iphone-a-free-open-source-solution-2026-12-11.html",
+    "source_urls": [
+      "https://www.androidauthority.com/galaxy-watch-iphone-support-3745594/"
+    ]
+  },
+  {
     "id": "gamesir-super-nova-wireless-controller-hits-39-99-after-20-discount-2026-12-11",
     "title": "GameSir Super Nova Wireless Controller Hits $39.99 After 20% Discount",
     "description": "GameSir’s Super Nova controller, featuring Hall‑effect sticks and a charging dock, is now available for $39.99 in a limited‑time offer.",
@@ -1775,24 +1793,6 @@
     "page": "articles/micron-shifts-focus-from-mobile-nand-to-data-center-ssds-2026-12-05.html",
     "source_urls": [
       "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6"
-    ]
-  },
-  {
-    "id": "google-unveils-android-18-beta-1-boosting-responsiveness-and-photo-sharing-2026-12-05",
-    "title": "Google Unveils Android 18 Beta 1, Boosting Responsiveness and Photo Sharing",
-    "description": "Google’s latest Android 18 Beta 1 delivers faster performance and streamlined photo sharing, part of the company’s quarterly update strategy.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Software"
-    ],
-    "feature_image": "",
-    "date": "2026-12-05",
-    "readTime": "3 min read",
-    "excerpt": "Google’s latest Android 18 Beta 1 delivers faster performance and streamlined photo sharing, part of the company’s quarterly update strategy.",
-    "page": "articles/google-unveils-android-18-beta-1-boosting-responsiveness-and-photo-sharing-2026-12-05.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/google-announces-android-18-beta-1-with-faster-responsiveness-easier-photo-sharing/article71780257.ece"
     ]
   }
 ]
