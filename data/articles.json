@@ -1,5 +1,23 @@
 [
   {
+    "id": "aura-frames-hit-holiday-sale-offering-smart-photo-displays-at-a-steal-2026-12-11",
+    "title": "Aura Frames Hit Holiday Sale, Offering Smart Photo Displays at a Steal",
+    "description": "Aura’s holiday promotion brings discounted smart photo frames to consumers, featuring Wi‑Fi connectivity, cloud storage, and voice control for a seamless digital photo experience.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-11",
+    "readTime": "3 min read",
+    "excerpt": "Aura’s holiday promotion brings discounted smart photo frames to consumers, featuring Wi‑Fi connectivity, cloud storage, and voice control for a seamless digital photo experience.",
+    "page": "articles/aura-frames-hit-holiday-sale-offering-smart-photo-displays-at-a-steal-2026-12-11.html",
+    "source_urls": [
+      "https://www.wired.com/story/aura-frames-holiday-sale-12-2026/"
+    ]
+  },
+  {
     "id": "galaxy-watch-7-now-works-with-iphone-a-free-open-source-solution-2026-12-11",
     "title": "Galaxy Watch 7 Now Works with iPhone—A Free, Open‑Source Solution",
     "description": "A new open‑source app lets Galaxy Watch 7 users pair their smartwatch with an iPhone, breaking the Android‑only barrier.",
@@ -1775,24 +1793,6 @@
     "page": "articles/foldable-phone-protection-gets-a-high-tech-upgrade-with-aulumu-s-aramid-fiber-case-2026-12-05.html",
     "source_urls": [
       "https://www.androidauthority.com/the-coolest-galaxy-z-fold-8-case-3736522/"
-    ]
-  },
-  {
-    "id": "micron-shifts-focus-from-mobile-nand-to-data-center-ssds-2026-12-05",
-    "title": "Micron Shifts Focus From Mobile NAND to Data‑Center SSDs",
-    "description": "Micron CEO announces exit from mobile 3D NAND, doubling down on high‑margin data‑center SSDs.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Hardware"
-    ],
-    "feature_image": "",
-    "date": "2026-12-05",
-    "readTime": "3 min read",
-    "excerpt": "Micron CEO announces exit from mobile 3D NAND, doubling down on high‑margin data‑center SSDs.",
-    "page": "articles/micron-shifts-focus-from-mobile-nand-to-data-center-ssds-2026-12-05.html",
-    "source_urls": [
-      "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6"
     ]
   }
 ]
