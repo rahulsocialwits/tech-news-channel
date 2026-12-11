@@ -1,5 +1,23 @@
 [
   {
+    "id": "prime-minute-secures-24-5-million-to-deploy-autonomous-water-dropping-for-wildfire-suppres-2026-12-11",
+    "title": "Prime Minute Secures $24.5 Million to Deploy Autonomous Water Dropping for Wildfire Suppression",
+    "description": "Veteran‑run startup Prime Minute raises $24.5 million to use self‑steering canisters for early wildfire containment.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-11",
+    "readTime": "3 min read",
+    "excerpt": "Veteran‑run startup Prime Minute raises $24.5 million to use self‑steering canisters for early wildfire containment.",
+    "page": "articles/prime-minute-secures-24-5-million-to-deploy-autonomous-water-dropping-for-wildfire-suppres-2026-12-11.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
+    ]
+  },
+  {
     "id": "android-17-qpr3-beta-5-1-rolls-out-to-pixel-with-stability-fixes-2026-12-11",
     "title": "Android 17 QPR3 Beta 5.1 Rolls Out to Pixel with Stability Fixes",
     "description": "Google releases Android 17 QPR3 Beta 5.1 for Pixel devices, focusing on stability improvements and bug fixes.",
@@ -1774,24 +1792,6 @@
     "source_urls": [
       "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/",
       "https://www.androidauthority.com/gemini-ai-ultra-usage-reduction-3743159/"
-    ]
-  },
-  {
-    "id": "matter-enabled-smart-plugs-hit-20-for-a-3-pack-offering-local-control-and-scheduling-2026-12-05",
-    "title": "Matter‑Enabled Smart Plugs Hit $20 for a 3‑Pack, Offering Local Control and Scheduling",
-    "description": "A new bundle of three mini smart plugs, now available for $20, supports Matter, local control, and scheduling features for home automation.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-05",
-    "readTime": "3 min read",
-    "excerpt": "A new bundle of three mini smart plugs, now available for $20, supports Matter, local control, and scheduling features for home automation.",
-    "page": "articles/matter-enabled-smart-plugs-hit-20-for-a-3-pack-offering-local-control-and-scheduling-2026-12-05.html",
-    "source_urls": [
-      "https://www.xda-developers.com/this-3-pack-of-small-smart-plugs-drops-to-20/"
     ]
   }
 ]
