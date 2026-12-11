@@ -1,5 +1,23 @@
 [
   {
+    "id": "yaber-l3-projector-launches-with-1-200-lumen-brightness-and-built-in-tv-channels-2026-12-11",
+    "title": "Yaber L3 Projector Launches with 1,200‑Lumen Brightness and Built‑In TV Channels",
+    "description": "Yaber unveils its L3 projector featuring 1,200 ISO lumens, JBL audio, and a custom VIDAA OS that streams over a thousand free TV channels.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-11",
+    "readTime": "3 min read",
+    "excerpt": "Yaber unveils its L3 projector featuring 1,200 ISO lumens, JBL audio, and a custom VIDAA OS that streams over a thousand free TV channels.",
+    "page": "articles/yaber-l3-projector-launches-with-1-200-lumen-brightness-and-built-in-tv-channels-2026-12-11.html",
+    "source_urls": [
+      "https://www.androidauthority.com/yaber-l3-projector-launch-3745499/"
+    ]
+  },
+  {
     "id": "google-s-latest-android-update-boosts-performance-and-security-with-background-ram-retenti-2026-12-11",
     "title": "Google’s Latest Android Update Boosts Performance and Security with Background RAM Retention",
     "description": "Google’s newest Android OS update introduces background RAM retention, memory‑safe code, and seamless media conversion to deliver faster, more efficient smartphones.",
@@ -1774,24 +1792,6 @@
     "page": "articles/google-unveils-android-18-beta-1-with-faster-responsiveness-and-easier-photo-sharing-2026-12-05.html",
     "source_urls": [
       "https://www.androidauthority.com/android-18-release-schedule-timeline-3743208/"
-    ]
-  },
-  {
-    "id": "android-18-beta-brings-new-lock-screen-shortcuts-and-notification-badges-to-pixel-2026-12-05",
-    "title": "Android 18 Beta Brings New Lock‑Screen Shortcuts and Notification Badges to Pixel",
-    "description": "Google’s first Android 18 Beta introduces lock‑screen shortcut previews and notification badge support for Pixel phones, enhancing quick‑access functionality.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-05",
-    "readTime": "3 min read",
-    "excerpt": "Google’s first Android 18 Beta introduces lock‑screen shortcut previews and notification badge support for Pixel phones, enhancing quick‑access functionality.",
-    "page": "articles/android-18-beta-brings-new-lock-screen-shortcuts-and-notification-badges-to-pixel-2026-12-05.html",
-    "source_urls": [
-      "https://9to5google.com/2026/12/04/android-18-pixel-lock-screen-shortcut-notification-badge-prep/"
     ]
   }
 ]
