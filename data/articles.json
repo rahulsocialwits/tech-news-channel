@@ -1,5 +1,23 @@
 [
   {
+    "id": "threads-adds-close-friends-style-feature-to-sharpen-personal-sharing-2026-12-11",
+    "title": "Threads Adds ‘Close Friends’‑Style Feature to Sharpen Personal Sharing",
+    "description": "Threads rolls out a new close‑friends‑like option, letting users share posts with up to 50 chosen contacts.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-11",
+    "readTime": "3 min read",
+    "excerpt": "Threads rolls out a new close‑friends‑like option, letting users share posts with up to 50 chosen contacts.",
+    "page": "articles/threads-adds-close-friends-style-feature-to-sharpen-personal-sharing-2026-12-11.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"
+    ]
+  },
+  {
     "id": "linux-media-player-brings-native-dolby-vision-and-hdr10-to-4k-pcs-2026-12-11",
     "title": "Linux Media Player Brings Native Dolby Vision and HDR10+ to 4K PCs",
     "description": "A new open‑source media player now supports Dolby Vision Profile 7 and HDR10+ on Linux, enabling high‑quality 4K playback using PC graphics hardware.",
@@ -1775,24 +1793,6 @@
     "page": "articles/xgimi-elfin-flip-4k-compact-projector-that-packs-a-punch-2026-12-05.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/"
-    ]
-  },
-  {
-    "id": "hp-hyperx-omen-15-gaming-laptop-hits-a-new-low-price-after-best-buy-slash-2026-12-05",
-    "title": "HP HyperX Omen 15 Gaming Laptop Hits a New Low Price After Best Buy Slash",
-    "description": "Best Buy cuts $890 off the HP HyperX Omen 15, featuring a 16‑core Ryzen 9 8940HX, RTX 5070 and 180 Hz 2.5K display, offering gamers a powerful machine at a bargain price.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-05",
-    "readTime": "3 min read",
-    "excerpt": "Best Buy cuts $890 off the HP HyperX Omen 15, featuring a 16‑core Ryzen 9 8940HX, RTX 5070 and 180 Hz 2.5K display, offering gamers a powerful machine at a bargain price.",
-    "page": "articles/hp-hyperx-omen-15-gaming-laptop-hits-a-new-low-price-after-best-buy-slash-2026-12-05.html",
-    "source_urls": [
-      "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory"
     ]
   }
 ]
