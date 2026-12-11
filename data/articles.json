@@ -1,5 +1,22 @@
 [
   {
+    "id": "north-korean-hackers-leave-keylogger-database-exposed-on-github-2026-12-11",
+    "title": "North Korean Hackers Leave Keylogger Database Exposed on GitHub",
+    "description": "Security researchers uncover a keylogger database left open by a sophisticated North Korean operation, exposing how the fake job interview scam worked.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-11",
+    "readTime": "3 min read",
+    "excerpt": "Security researchers uncover a keylogger database left open by a sophisticated North Korean operation, exposing how the fake job interview scam worked.",
+    "page": "articles/north-korean-hackers-leave-keylogger-database-exposed-on-github-2026-12-11.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/cyber-security/north-korean-fake-job-interview-hackers-leave-keylogger-database-open-security-researchers-discover-github-containing-source-code-revealing-how-operation-worked"
+    ]
+  },
+  {
     "id": "microsoft-urges-immediate-patch-for-critical-server-vulnerability-under-active-attack-2026-12-11",
     "title": "Microsoft Urges Immediate Patch for Critical Server Vulnerability Under Active Attack",
     "description": "Microsoft has released an emergency fix for a critical flaw affecting internet‑exposed servers and business‑critical applications, urging rapid deployment.",
@@ -1774,24 +1791,6 @@
     "page": "articles/youtube-moves-to-exclude-ai-generated-music-from-subscription-revenue-2026-12-05.html",
     "source_urls": [
       "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/"
-    ]
-  },
-  {
-    "id": "intel-s-nova-lake-cpus-keep-existing-coolers-but-demand-new-motherboards-2026-12-05",
-    "title": "Intel’s Nova Lake CPUs Keep Existing Coolers, But Demand New Motherboards",
-    "description": "Intel’s upcoming Nova Lake processors will work with current LGA 1851 coolers while requiring new motherboards, easing transition for PC builders.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-05",
-    "readTime": "3 min read",
-    "excerpt": "Intel’s upcoming Nova Lake processors will work with current LGA 1851 coolers while requiring new motherboards, easing transition for PC builders.",
-    "page": "articles/intel-s-nova-lake-cpus-keep-existing-coolers-but-demand-new-motherboards-2026-12-05.html",
-    "source_urls": [
-      "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support"
     ]
   }
 ]
