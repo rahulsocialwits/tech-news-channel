@@ -1,5 +1,23 @@
 [
   {
+    "id": "cloudflare-to-pull-1-1-1-1-dns-resolver-from-belgium-amid-streaming-dispute-2026-12-11",
+    "title": "Cloudflare to Pull 1.1.1.1 DNS Resolver from Belgium Amid Streaming Dispute",
+    "description": "Cloudflare will remove its popular 1.1.1.1 DNS service from Belgium after complaints from soccer streaming companies, sparking concerns over internet access and potential fines.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-11",
+    "readTime": "3 min read",
+    "excerpt": "Cloudflare will remove its popular 1.1.1.1 DNS service from Belgium after complaints from soccer streaming companies, sparking concerns over internet access and potential fines.",
+    "page": "articles/cloudflare-to-pull-1-1-1-1-dns-resolver-from-belgium-amid-streaming-dispute-2026-12-11.html",
+    "source_urls": [
+      "https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization"
+    ]
+  },
+  {
     "id": "instinct-expands-reach-with-ai-agent-in-google-messages-via-rcs-2026-12-10",
     "title": "Instinct Expands Reach with AI Agent in Google Messages via RCS",
     "description": "Instinct’s AI assistant now works directly in Google Messages, letting users chat through RCS without a separate app.",
@@ -1773,23 +1791,6 @@
     "page": "articles/rockstar-donates-8-year-gta-vi-development-archive-to-france-s-national-library-2026-12-04.html",
     "source_urls": [
       "https://www.tomshardware.com/video-games/rockstar-submits-gta-6-and-previously-unseen-archive-of-games-creation-to-national-library-of-france-on-a-hard-drive-unprecedented-donation-sees-game-sketches-transcripts-internal-documents-immortalized-alongside-mozart-victor-hugo"
-    ]
-  },
-  {
-    "id": "intel-eyes-new-capex-surge-as-foundry-clients-consider-equity-stakes-2026-12-04",
-    "title": "Intel Eyes New CapEx Surge as Foundry Clients Consider Equity Stakes",
-    "description": "Intel plans a significant increase in capital spending for new production lines, while some customers weigh equity investments to secure future capacity.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-04",
-    "readTime": "3 min read",
-    "excerpt": "Intel plans a significant increase in capital spending for new production lines, while some customers weigh equity investments to secure future capacity.",
-    "page": "articles/intel-eyes-new-capex-surge-as-foundry-clients-consider-equity-stakes-2026-12-04.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered"
     ]
   }
 ]
