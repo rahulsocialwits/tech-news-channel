@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-play-moves-biometric-purchase-verification-to-default-on-android-2026-12-11",
+    "title": "Google Play Moves Biometric Purchase Verification to Default on Android",
+    "description": "Google Play will soon require biometric verification for all purchases, enhancing security and streamlining the checkout process for Android users.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-11",
+    "readTime": "3 min read",
+    "excerpt": "Google Play will soon require biometric verification for all purchases, enhancing security and streamlining the checkout process for Android users.",
+    "page": "articles/google-play-moves-biometric-purchase-verification-to-default-on-android-2026-12-11.html",
+    "source_urls": [
+      "https://www.androidauthority.com/google-play-store-biometric-purchase-verification-3745519/"
+    ]
+  },
+  {
     "id": "yaber-l3-projector-launches-with-1-200-lumen-brightness-and-built-in-tv-channels-2026-12-11",
     "title": "Yaber L3 Projector Launches with 1,200‑Lumen Brightness and Built‑In TV Channels",
     "description": "Yaber unveils its L3 projector featuring 1,200 ISO lumens, JBL audio, and a custom VIDAA OS that streams over a thousand free TV channels.",
@@ -1774,24 +1792,6 @@
     "page": "articles/paramount-faces-class-action-lawsuit-over-employee-data-breach-2026-12-05.html",
     "source_urls": [
       "https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/"
-    ]
-  },
-  {
-    "id": "google-unveils-android-18-beta-1-with-faster-responsiveness-and-easier-photo-sharing-2026-12-05",
-    "title": "Google Unveils Android 18 Beta 1 with Faster Responsiveness and Easier Photo Sharing",
-    "description": "Google’s latest Android 18 beta brings smoother performance and streamlined photo sharing, marking a step toward more frequent quarterly updates.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-05",
-    "readTime": "3 min read",
-    "excerpt": "Google’s latest Android 18 beta brings smoother performance and streamlined photo sharing, marking a step toward more frequent quarterly updates.",
-    "page": "articles/google-unveils-android-18-beta-1-with-faster-responsiveness-and-easier-photo-sharing-2026-12-05.html",
-    "source_urls": [
-      "https://www.androidauthority.com/android-18-release-schedule-timeline-3743208/"
     ]
   }
 ]
