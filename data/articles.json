@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-s-latest-android-update-boosts-performance-and-security-with-background-ram-retenti-2026-12-11",
+    "title": "Google’s Latest Android Update Boosts Performance and Security with Background RAM Retention",
+    "description": "Google’s newest Android OS update introduces background RAM retention, memory‑safe code, and seamless media conversion to deliver faster, more efficient smartphones.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-11",
+    "readTime": "3 min read",
+    "excerpt": "Google’s newest Android OS update introduces background RAM retention, memory‑safe code, and seamless media conversion to deliver faster, more efficient smartphones.",
+    "page": "articles/google-s-latest-android-update-boosts-performance-and-security-with-background-ram-retenti-2026-12-11.html",
+    "source_urls": [
+      "https://www.thehindu.com/sci-tech/technology/how-androids-newest-os-update-can-change-your-smartphone/article71803103.ece"
+    ]
+  },
+  {
     "id": "prime-minute-secures-24-5-million-to-deploy-autonomous-water-dropping-for-wildfire-suppres-2026-12-11",
     "title": "Prime Minute Secures $24.5 Million to Deploy Autonomous Water Dropping for Wildfire Suppression",
     "description": "Veteran‑run startup Prime Minute raises $24.5 million to use self‑steering canisters for early wildfire containment.",
@@ -1774,24 +1792,6 @@
     "page": "articles/android-18-beta-brings-new-lock-screen-shortcuts-and-notification-badges-to-pixel-2026-12-05.html",
     "source_urls": [
       "https://9to5google.com/2026/12/04/android-18-pixel-lock-screen-shortcut-notification-badge-prep/"
-    ]
-  },
-  {
-    "id": "google-s-gemini-4-neon-reaches-all-time-usage-highs-while-ultra-subscribers-face-usage-cut-2026-12-05",
-    "title": "Google’s Gemini 4 Neon Reaches All‑Time Usage Highs While Ultra Subscribers Face Usage Cuts",
-    "description": "Google’s Gemini 4 Neon AI model is hitting record usage, but Ultra subscribers report a 40% reduction in usage limits.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-05",
-    "readTime": "3 min read",
-    "excerpt": "Google’s Gemini 4 Neon AI model is hitting record usage, but Ultra subscribers report a 40% reduction in usage limits.",
-    "page": "articles/google-s-gemini-4-neon-reaches-all-time-usage-highs-while-ultra-subscribers-face-usage-cut-2026-12-05.html",
-    "source_urls": [
-      "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/",
-      "https://www.androidauthority.com/gemini-ai-ultra-usage-reduction-3743159/"
     ]
   }
 ]
