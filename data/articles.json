@@ -1,5 +1,23 @@
 [
   {
+    "id": "microsoft-urges-immediate-patch-for-critical-server-vulnerability-under-active-attack-2026-12-11",
+    "title": "Microsoft Urges Immediate Patch for Critical Server Vulnerability Under Active Attack",
+    "description": "Microsoft has released an emergency fix for a critical flaw affecting internet‑exposed servers and business‑critical applications, urging rapid deployment.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-11",
+    "readTime": "3 min read",
+    "excerpt": "Microsoft has released an emergency fix for a critical flaw affecting internet‑exposed servers and business‑critical applications, urging rapid deployment.",
+    "page": "articles/microsoft-urges-immediate-patch-for-critical-server-vulnerability-under-active-attack-2026-12-11.html",
+    "source_urls": [
+      "https://www.thehindu.com/sci-tech/technology/microsoft-issues-emergency-fix-for-critical-flaw-under-active-attack/article71802617.ece"
+    ]
+  },
+  {
     "id": "google-rolls-out-android-17-qpr3-beta-5-1-to-pixel-devices-2026-12-11",
     "title": "Google Rolls Out Android 17 QPR3 Beta 5.1 to Pixel Devices",
     "description": "Google has released the latest Android 17 QPR3 Beta 5.1 patch for Pixel phones, adding new features and security updates.",
@@ -1774,23 +1792,6 @@
     "page": "articles/intel-s-nova-lake-cpus-keep-existing-coolers-but-demand-new-motherboards-2026-12-05.html",
     "source_urls": [
       "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support"
-    ]
-  },
-  {
-    "id": "california-mandates-human-agents-for-chatbot-customers-starting-2027-2026-12-05",
-    "title": "California Mandates Human Agents for Chatbot Customers Starting 2027",
-    "description": "California law will require companies to offer a real person within 15 minutes for chatbot‑handled inquiries, a move aimed at protecting consumer rights.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-05",
-    "readTime": "3 min read",
-    "excerpt": "California law will require companies to offer a real person within 15 minutes for chatbot‑handled inquiries, a move aimed at protecting consumer rights.",
-    "page": "articles/california-mandates-human-agents-for-chatbot-customers-starting-2027-2026-12-05.html",
-    "source_urls": [
-      "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
     ]
   }
 ]
