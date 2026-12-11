@@ -1,5 +1,23 @@
 [
   {
+    "id": "android-17-qpr3-beta-5-1-rolls-out-to-pixel-with-stability-fixes-2026-12-11",
+    "title": "Android 17 QPR3 Beta 5.1 Rolls Out to Pixel with Stability Fixes",
+    "description": "Google releases Android 17 QPR3 Beta 5.1 for Pixel devices, focusing on stability improvements and bug fixes.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-11",
+    "readTime": "3 min read",
+    "excerpt": "Google releases Android 17 QPR3 Beta 5.1 for Pixel devices, focusing on stability improvements and bug fixes.",
+    "page": "articles/android-17-qpr3-beta-5-1-rolls-out-to-pixel-with-stability-fixes-2026-12-11.html",
+    "source_urls": [
+      "https://www.androidauthority.com/android-17-qpr3-beta-5-1-3745467/"
+    ]
+  },
+  {
     "id": "north-korean-hackers-leave-keylogger-database-exposed-on-github-2026-12-11",
     "title": "North Korean Hackers Leave Keylogger Database Exposed on GitHub",
     "description": "Security researchers uncover a keylogger database left open by a sophisticated North Korean operation, exposing how the fake job interview scam worked.",
@@ -1774,23 +1792,6 @@
     "page": "articles/matter-enabled-smart-plugs-hit-20-for-a-3-pack-offering-local-control-and-scheduling-2026-12-05.html",
     "source_urls": [
       "https://www.xda-developers.com/this-3-pack-of-small-smart-plugs-drops-to-20/"
-    ]
-  },
-  {
-    "id": "youtube-moves-to-exclude-ai-generated-music-from-subscription-revenue-2026-12-05",
-    "title": "YouTube Moves to Exclude AI‑Generated Music from Subscription Revenue",
-    "description": "YouTube will no longer count AI‑generated music toward its subscription earnings, a shift that could reshape the platform’s monetization model for creators and advertisers.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-05",
-    "readTime": "3 min read",
-    "excerpt": "YouTube will no longer count AI‑generated music toward its subscription earnings, a shift that could reshape the platform’s monetization model for creators and advertisers.",
-    "page": "articles/youtube-moves-to-exclude-ai-generated-music-from-subscription-revenue-2026-12-05.html",
-    "source_urls": [
-      "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/"
     ]
   }
 ]
