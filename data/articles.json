@@ -1,5 +1,23 @@
 [
   {
+    "id": "linux-media-player-brings-native-dolby-vision-and-hdr10-to-4k-pcs-2026-12-11",
+    "title": "Linux Media Player Brings Native Dolby Vision and HDR10+ to 4K PCs",
+    "description": "A new open‑source media player now supports Dolby Vision Profile 7 and HDR10+ on Linux, enabling high‑quality 4K playback using PC graphics hardware.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-11",
+    "readTime": "3 min read",
+    "excerpt": "A new open‑source media player now supports Dolby Vision Profile 7 and HDR10+ on Linux, enabling high‑quality 4K playback using PC graphics hardware.",
+    "page": "articles/linux-media-player-brings-native-dolby-vision-and-hdr10-to-4k-pcs-2026-12-11.html",
+    "source_urls": [
+      "https://www.tomshardware.com/software/linux/linux-based-media-player-brings-native-dolby-vision-and-hdr10-to-pcs-for-4k-viewing-supports-nvidia-amd-and-intel-graphics-also-supports-3d-playback-and-lossless-audio-pass-through"
+    ]
+  },
+  {
     "id": "discord-s-rust-rewrite-promises-10-x-less-resource-use-for-gamers-2026-12-11",
     "title": "Discord’s Rust Rewrite Promises 10‑X Less Resource Use for Gamers",
     "description": "Discord is launching a Rust‑based core that could cut CPU and RAM usage by up to ten times, according to early access data for Nitro members.",
@@ -1775,24 +1793,6 @@
     "page": "articles/hp-hyperx-omen-15-gaming-laptop-hits-a-new-low-price-after-best-buy-slash-2026-12-05.html",
     "source_urls": [
       "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory"
-    ]
-  },
-  {
-    "id": "vivo-x500-pro-max-surpasses-sony-full-frame-camera-in-safari-shoot-2026-12-05",
-    "title": "Vivo X500 Pro Max Surpasses Sony Full‑Frame Camera in Safari Shoot",
-    "description": "The new Vivo X500 Pro Max outperformed a high‑end Sony camera during a safari test, according to a recent review.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-05",
-    "readTime": "3 min read",
-    "excerpt": "The new Vivo X500 Pro Max outperformed a high‑end Sony camera during a safari test, according to a recent review.",
-    "page": "articles/vivo-x500-pro-max-surpasses-sony-full-frame-camera-in-safari-shoot-2026-12-05.html",
-    "source_urls": [
-      "https://www.androidauthority.com/vivo-x500-pro-max-vs-sony-full-frame-camera-3741291/"
     ]
   }
 ]
