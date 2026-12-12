@@ -1,5 +1,23 @@
 [
   {
+    "id": "openmouse-launches-standalone-desktop-app-for-linux-removing-browser-dependency-2026-12-12",
+    "title": "OpenMouse Launches Standalone Desktop App for Linux, Removing Browser Dependency",
+    "description": "OpenMouse now offers a native Linux desktop application that lets Logitech and Razer users tweak mouse settings offline.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-12",
+    "readTime": "3 min read",
+    "excerpt": "OpenMouse now offers a native Linux desktop application that lets Logitech and Razer users tweak mouse settings offline.",
+    "page": "articles/openmouse-launches-standalone-desktop-app-for-linux-removing-browser-dependency-2026-12-12.html",
+    "source_urls": [
+      "https://www.xda-developers.com/openmouse-desktop-linux/"
+    ]
+  },
+  {
     "id": "open-source-emulator-brings-386-era-pc-gaming-to-modern-systems-2026-12-12",
     "title": "Open-Source Emulator Brings 386‑Era PC Gaming to Modern Systems",
     "description": "A new open‑source emulator supports classic 386, 486, and Pentium PCs, adding automatic game configuration and optional AI tools for developers.",
@@ -1776,25 +1794,6 @@
     "page": "articles/corsair-tc80-gaming-chair-delivers-comfort-without-breaking-the-bank-2026-12-06.html",
     "source_urls": [
       "https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review"
-    ]
-  },
-  {
-    "id": "ai-s-dual-edge-from-security-warnings-to-drug-discovery-breakthroughs-2026-12-06",
-    "title": "AI’s Dual Edge: From Security Warnings to Drug Discovery Breakthroughs",
-    "description": "Experts warn of AI risks while researchers harness the technology to accelerate drug development.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-06",
-    "readTime": "3 min read",
-    "excerpt": "Experts warn of AI risks while researchers harness the technology to accelerate drug development.",
-    "page": "articles/ai-s-dual-edge-from-security-warnings-to-drug-discovery-breakthroughs-2026-12-06.html",
-    "source_urls": [
-      "https://www.thehindu.com/news/international/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable/article71783299.ece",
-      "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
     ]
   }
 ]
