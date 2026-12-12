@@ -1,5 +1,23 @@
 [
   {
+    "id": "rokid-color-glasses-offer-dual-color-displays-and-gesture-control-2026-12-12",
+    "title": "Rokid Color Glasses Offer Dual‑Color Displays and Gesture Control",
+    "description": "Rokid’s new Color glasses combine dual‑color displays with a smart ring for gesture input, drawing inspiration from Meta Ray‑Ban and Even Realities G2.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-12",
+    "readTime": "3 min read",
+    "excerpt": "Rokid’s new Color glasses combine dual‑color displays with a smart ring for gesture input, drawing inspiration from Meta Ray‑Ban and Even Realities G2.",
+    "page": "articles/rokid-color-glasses-offer-dual-color-displays-and-gesture-control-2026-12-12.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/"
+    ]
+  },
+  {
     "id": "printful-s-hidden-engine-how-a-single-order-becomes-a-mass-custom-production-line-2026-12-12",
     "title": "Printful’s Hidden Engine: How a Single Order Becomes a Mass‑Custom Production Line",
     "description": "Discover the technology that lets Printful deliver a unique, made‑to‑order item in minutes, turning a single customer request into a fully automated production run.",
@@ -1776,24 +1794,6 @@
     "page": "articles/best-buy-accused-of-replacing-customer-s-4tb-ssd-with-1tb-during-warranty-repair-2026-12-06.html",
     "source_urls": [
       "https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware"
-    ]
-  },
-  {
-    "id": "apple-users-can-now-rename-bluetooth-devices-on-iphone-ipad-and-mac-2026-12-06",
-    "title": "Apple Users Can Now Rename Bluetooth Devices on iPhone, iPad, and Mac",
-    "description": "Apple has added a simple way to rename Bluetooth devices across its iOS, iPadOS, and macOS platforms, helping users keep track of multiple connections.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-06",
-    "readTime": "3 min read",
-    "excerpt": "Apple has added a simple way to rename Bluetooth devices across its iOS, iPadOS, and macOS platforms, helping users keep track of multiple connections.",
-    "page": "articles/apple-users-can-now-rename-bluetooth-devices-on-iphone-ipad-and-mac-2026-12-06.html",
-    "source_urls": [
-      "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/"
     ]
   }
 ]
