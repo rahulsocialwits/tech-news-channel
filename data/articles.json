@@ -1,5 +1,24 @@
 [
   {
+    "id": "nvidia-s-new-lease-based-model-aims-to-stop-chip-smuggling-2026-12-12",
+    "title": "Nvidia’s New Lease‑Based Model Aims to Stop Chip Smuggling",
+    "description": "Nvidia will lease its advanced AI chips to regional cloud providers, keeping ownership to curb resale to China.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-12",
+    "readTime": "3 min read",
+    "excerpt": "Nvidia will lease its advanced AI chips to regional cloud providers, keeping ownership to curb resale to China.",
+    "page": "articles/nvidia-s-new-lease-based-model-aims-to-stop-chip-smuggling-2026-12-12.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
+      "https://www.thehindu.com/sci-tech/technology/us-lawmakers-blast-nvidia-despite-new-move-to-fight-chip-smuggling/article71802602.ece"
+    ]
+  },
+  {
     "id": "threads-adds-close-friends-style-feature-to-sharpen-personal-sharing-2026-12-11",
     "title": "Threads Adds ‘Close Friends’‑Style Feature to Sharpen Personal Sharing",
     "description": "Threads rolls out a new close‑friends‑like option, letting users share posts with up to 50 chosen contacts.",
@@ -1775,24 +1794,6 @@
     "page": "articles/mac-mini-owners-get-a-boost-with-these-must-have-third-party-apps-2026-12-05.html",
     "source_urls": [
       "https://www.engadget.com/2331674/useful-mac-mini-apps/"
-    ]
-  },
-  {
-    "id": "xgimi-elfin-flip-4k-compact-projector-that-packs-a-punch-2026-12-05",
-    "title": "XGIMI Elfin Flip 4K: Compact Projector That Packs a Punch",
-    "description": "The XGIMI Elfin Flip 4K offers 4K triple‑laser performance in a pocket‑sized body, making high‑end home cinema more affordable.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-05",
-    "readTime": "3 min read",
-    "excerpt": "The XGIMI Elfin Flip 4K offers 4K triple‑laser performance in a pocket‑sized body, making high‑end home cinema more affordable.",
-    "page": "articles/xgimi-elfin-flip-4k-compact-projector-that-packs-a-punch-2026-12-05.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/"
     ]
   }
 ]
