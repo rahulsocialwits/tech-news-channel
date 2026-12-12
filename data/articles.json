@@ -1,5 +1,23 @@
 [
   {
+    "id": "nvidia-unveils-compact-dgx-spark-for-local-ai-development-2026-12-12",
+    "title": "NVIDIA Unveils Compact DGX Spark for Local AI Development",
+    "description": "NVIDIA’s new DGX Spark brings a powerful Grace Blackwell Superchip to the desktop, enabling on‑premise AI model training and inference for businesses and researchers.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-12",
+    "readTime": "3 min read",
+    "excerpt": "NVIDIA’s new DGX Spark brings a powerful Grace Blackwell Superchip to the desktop, enabling on‑premise AI model training and inference for businesses and researchers.",
+    "page": "articles/nvidia-unveils-compact-dgx-spark-for-local-ai-development-2026-12-12.html",
+    "source_urls": [
+      "https://indiatechnologynews.in/nvidia-dgx-spark-specs-ai-capabilities-business-applications-limitations-and-price-in-india/"
+    ]
+  },
+  {
     "id": "data-centers-now-power-half-of-dublin-s-electricity-grid-2026-12-12",
     "title": "Data Centers Now Power Half of Dublin’s Electricity Grid",
     "description": "Ireland’s data centers are consuming 50% of Dublin’s power, driving up household costs and sparking protests.",
@@ -1776,24 +1794,6 @@
     "page": "articles/epipad-turns-your-forearm-into-a-high-precision-touchpad-2026-12-06.html",
     "source_urls": [
       "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration"
-    ]
-  },
-  {
-    "id": "how-to-keep-outlook-data-off-microsoft-cloud-servers-2026-12-06",
-    "title": "How to Keep Outlook Data Off Microsoft Cloud Servers",
-    "description": "Step‑by‑step guide to disabling Outlook’s automatic cloud sync and protecting personal data.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Software"
-    ],
-    "feature_image": "",
-    "date": "2026-12-06",
-    "readTime": "3 min read",
-    "excerpt": "Step‑by‑step guide to disabling Outlook’s automatic cloud sync and protecting personal data.",
-    "page": "articles/how-to-keep-outlook-data-off-microsoft-cloud-servers-2026-12-06.html",
-    "source_urls": [
-      "https://www.engadget.com/2333475/stop-outlook-from-syncing-to-microsoft-cloud/"
     ]
   }
 ]
