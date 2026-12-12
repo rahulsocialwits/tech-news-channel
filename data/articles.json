@@ -1,5 +1,23 @@
 [
   {
+    "id": "quad-lock-unveils-5-000mah-power-bank-with-mag-compatibility-2026-12-12",
+    "title": "Quad Lock Unveils 5,000mAh Power Bank with MAG Compatibility",
+    "description": "Quad Lock releases a new 5,000mAh power bank featuring 18W wired charging and MAG compatibility, designed to stay securely attached to MagSafe accessories.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-12",
+    "readTime": "3 min read",
+    "excerpt": "Quad Lock releases a new 5,000mAh power bank featuring 18W wired charging and MAG compatibility, designed to stay securely attached to MagSafe accessories.",
+    "page": "articles/quad-lock-unveils-5-000mah-power-bank-with-mag-compatibility-2026-12-12.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/11/magsafe-accessories-are-too-easy-to-detach-but-this-quad-lock-power-bank-seems-to-fix-that/"
+    ]
+  },
+  {
     "id": "rokid-color-glasses-offer-dual-color-displays-and-gesture-control-2026-12-12",
     "title": "Rokid Color Glasses Offer Dual‑Color Displays and Gesture Control",
     "description": "Rokid’s new Color glasses combine dual‑color displays with a smart ring for gesture input, drawing inspiration from Meta Ray‑Ban and Even Realities G2.",
@@ -1776,24 +1794,6 @@
     "source_urls": [
       "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
-    ]
-  },
-  {
-    "id": "best-buy-accused-of-replacing-customer-s-4tb-ssd-with-1tb-during-warranty-repair-2026-12-06",
-    "title": "Best Buy Accused of Replacing Customer’s 4TB SSD with 1TB During Warranty Repair",
-    "description": "A customer alleges Best Buy swapped a 4TB Samsung SSD for a 1TB drive while repairing a laptop, sparking a police report.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-06",
-    "readTime": "3 min read",
-    "excerpt": "A customer alleges Best Buy swapped a 4TB Samsung SSD for a 1TB drive while repairing a laptop, sparking a police report.",
-    "page": "articles/best-buy-accused-of-replacing-customer-s-4tb-ssd-with-1tb-during-warranty-repair-2026-12-06.html",
-    "source_urls": [
-      "https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware"
     ]
   }
 ]
