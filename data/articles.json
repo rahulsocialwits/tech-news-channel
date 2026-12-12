@@ -1,5 +1,23 @@
 [
   {
+    "id": "data-centers-now-power-half-of-dublin-s-electricity-grid-2026-12-12",
+    "title": "Data Centers Now Power Half of Dublin’s Electricity Grid",
+    "description": "Ireland’s data centers are consuming 50% of Dublin’s power, driving up household costs and sparking protests.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-12",
+    "readTime": "3 min read",
+    "excerpt": "Ireland’s data centers are consuming 50% of Dublin’s power, driving up household costs and sparking protests.",
+    "page": "articles/data-centers-now-power-half-of-dublin-s-electricity-grid-2026-12-12.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/data-centers/data-centers-consume-50-percent-of-dublins-power-as-ireland-hits-europes-highest-household-electricity-rates-thousands-march-to-protest-being-held-to-ransom-as-rates-are-28-percent-higher-than-european-median-un-calls-grid-strain-a-cautionary-example"
+    ]
+  },
+  {
     "id": "fixing-the-windows-ran-into-a-problem-screen-what-causes-it-and-how-to-resolve-it-2026-12-12",
     "title": "Fixing the Windows ‘Ran Into a Problem’ Screen: What Causes It and How to Resolve It",
     "description": "Learn why Windows laptops show the ‘ran into a problem’ screen and step‑by‑step fixes to get your system back online.",
@@ -1776,24 +1794,6 @@
     "page": "articles/how-to-keep-outlook-data-off-microsoft-cloud-servers-2026-12-06.html",
     "source_urls": [
       "https://www.engadget.com/2333475/stop-outlook-from-syncing-to-microsoft-cloud/"
-    ]
-  },
-  {
-    "id": "tidal-to-remove-29-million-ai-generated-tracks-in-bid-to-protect-artists-2026-12-06",
-    "title": "Tidal to Remove 29 Million AI‑Generated Tracks in Bid to Protect Artists",
-    "description": "The streaming giant will scrub AI‑generated songs and ban future uploads to safeguard creators and listeners.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-06",
-    "readTime": "3 min read",
-    "excerpt": "The streaming giant will scrub AI‑generated songs and ban future uploads to safeguard creators and listeners.",
-    "page": "articles/tidal-to-remove-29-million-ai-generated-tracks-in-bid-to-protect-artists-2026-12-06.html",
-    "source_urls": [
-      "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
     ]
   }
 ]
