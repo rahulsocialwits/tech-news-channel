@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-expands-synthid-detector-to-verify-c2pa-metadata-in-digital-content-2026-12-12",
+    "title": "Google Expands SynthID Detector to Verify C2PA Metadata in Digital Content",
+    "description": "Google’s SynthID detector now scans for C2PA metadata, helping users spot AI‑generated media and ensuring authenticity in the digital age.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-12",
+    "readTime": "3 min read",
+    "excerpt": "Google’s SynthID detector now scans for C2PA metadata, helping users spot AI‑generated media and ensuring authenticity in the digital age.",
+    "page": "articles/google-expands-synthid-detector-to-verify-c2pa-metadata-in-digital-content-2026-12-12.html",
+    "source_urls": [
+      "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWno5eFdDNXdYZFlZWFI3Z21oWC1BS3cwNWpLYlVDMUNZR0pDbEFzSDh2eDVlTlVNaTRxN3AxRWlZeVhoLWxJV01VeXY1emdnRmFuOFRnaHB1elpMOHRheERpTUdYMUo5UG42T1BkNzZJWTdkamZCUy0wR2RpSUhyV0t2ZTAzeE9kb2xMR1doWEQ2Q0xfRUlwbkVLYw?oc=5"
+    ]
+  },
+  {
     "id": "openmouse-launches-standalone-desktop-app-for-linux-removing-browser-dependency-2026-12-12",
     "title": "OpenMouse Launches Standalone Desktop App for Linux, Removing Browser Dependency",
     "description": "OpenMouse now offers a native Linux desktop application that lets Logitech and Razer users tweak mouse settings offline.",
@@ -1776,24 +1794,6 @@
     "page": "articles/anthropic-s-ai-push-signals-a-shift-in-drug-development-2026-12-06.html",
     "source_urls": [
       "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
-    ]
-  },
-  {
-    "id": "corsair-tc80-gaming-chair-delivers-comfort-without-breaking-the-bank-2026-12-06",
-    "title": "Corsair TC80 Gaming Chair Delivers Comfort Without Breaking the Bank",
-    "description": "Corsair’s new TC80 gaming chair offers a budget-friendly blend of ergonomic support and style, making it a top pick for gamers on a budget.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-06",
-    "readTime": "3 min read",
-    "excerpt": "Corsair’s new TC80 gaming chair offers a budget-friendly blend of ergonomic support and style, making it a top pick for gamers on a budget.",
-    "page": "articles/corsair-tc80-gaming-chair-delivers-comfort-without-breaking-the-bank-2026-12-06.html",
-    "source_urls": [
-      "https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review"
     ]
   }
 ]
