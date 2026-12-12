@@ -1,5 +1,23 @@
 [
   {
+    "id": "printful-s-hidden-engine-how-a-single-order-becomes-a-mass-custom-production-line-2026-12-12",
+    "title": "Printful’s Hidden Engine: How a Single Order Becomes a Mass‑Custom Production Line",
+    "description": "Discover the technology that lets Printful deliver a unique, made‑to‑order item in minutes, turning a single customer request into a fully automated production run.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-12",
+    "readTime": "3 min read",
+    "excerpt": "Discover the technology that lets Printful deliver a unique, made‑to‑order item in minutes, turning a single customer request into a fully automated production run.",
+    "page": "articles/printful-s-hidden-engine-how-a-single-order-becomes-a-mass-custom-production-line-2026-12-12.html",
+    "source_urls": [
+      "https://www.technewsworld.com/story/mass-customization-at-scale-the-print-tech-behind-a-printful-order-180759.html?rss=1"
+    ]
+  },
+  {
     "id": "nvidia-s-new-lease-based-model-aims-to-stop-chip-smuggling-2026-12-12",
     "title": "Nvidia’s New Lease‑Based Model Aims to Stop Chip Smuggling",
     "description": "Nvidia will lease its advanced AI chips to regional cloud providers, keeping ownership to curb resale to China.",
@@ -1776,24 +1794,6 @@
     "page": "articles/apple-users-can-now-rename-bluetooth-devices-on-iphone-ipad-and-mac-2026-12-06.html",
     "source_urls": [
       "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/"
-    ]
-  },
-  {
-    "id": "mac-mini-owners-get-a-boost-with-these-must-have-third-party-apps-2026-12-05",
-    "title": "Mac mini Owners Get a Boost with These Must‑Have Third‑Party Apps",
-    "description": "Explore the top third‑party applications that enhance productivity, media, and gaming on the new Mac mini.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-05",
-    "readTime": "3 min read",
-    "excerpt": "Explore the top third‑party applications that enhance productivity, media, and gaming on the new Mac mini.",
-    "page": "articles/mac-mini-owners-get-a-boost-with-these-must-have-third-party-apps-2026-12-05.html",
-    "source_urls": [
-      "https://www.engadget.com/2331674/useful-mac-mini-apps/"
     ]
   }
 ]
