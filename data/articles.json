@@ -1,5 +1,23 @@
 [
   {
+    "id": "spacex-s-64-foot-wall-a-new-approach-to-data-center-noise-2026-12-12",
+    "title": "SpaceX’s 64‑Foot Wall: A New Approach to Data‑Center Noise",
+    "description": "SpaceX is building a 64‑foot wall around its Colossus AI data center to curb noise complaints, according to TechCrunch and Tom’s Hardware.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-12",
+    "readTime": "3 min read",
+    "excerpt": "SpaceX is building a 64‑foot wall around its Colossus AI data center to curb noise complaints, according to TechCrunch and Tom’s Hardware.",
+    "page": "articles/spacex-s-64-foot-wall-a-new-approach-to-data-center-noise-2026-12-12.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-plans-to-build-massive-64ft-wall-around-colossus-ai-data-center-power-plant-to-reduce-noise-pollution-barriers-will-be-taller-than-mexico-border-wall-and-great-wall-of-china"
+    ]
+  },
+  {
     "id": "hyprlabs-unveils-shape-shifting-delivery-robot-that-promises-zero-delivery-fees-2026-12-12",
     "title": "Hyprlabs Unveils Shape‑Shifting Delivery Robot That Promises Zero Delivery Fees",
     "description": "Hyprlabs, co‑founded by Tim Kentley‑Klay, introduces a modular delivery robot that can transform its shape to navigate urban streets, aiming to eliminate delivery fees for customers.",
@@ -1777,24 +1795,6 @@
     "page": "articles/fortnite-live-event-sets-new-concurrent-player-record-and-introduces-fps-mode-2026-12-06.html",
     "source_urls": [
       "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWTVfeUc4NnZ2dkFDZEE2WF9fYnBhX2JabkdBWUh6Mnd0VFphR094N2dzMXNOYzMtZjhBRjJjR1lTZ2g4Rll1WFlXeWZjNGxmcTl3UXdVUnhIRUtwUzdDTWpOSlB0RWJVLUlYTDl3cDRjRloxX2Rad1N4ZnJ3X3p3OW5NZmNqWUJhRFlESlBzb0Voc3RtcWxzWWJ3YkRCOFJmV29ySXF6M1RxWElZUkhsTEVIVlNXSWxPS1NQalFKLXBTRU5LNnZj?oc=5"
-    ]
-  },
-  {
-    "id": "google-s-antigravity-boosts-gemini-to-5-million-weekly-users-2026-12-06",
-    "title": "Google’s Antigravity Boosts Gemini to 5 Million Weekly Users",
-    "description": "Google’s Antigravity platform has reached a milestone of 5 million weekly active users, signaling rapid adoption of its Gemini AI tools.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-06",
-    "readTime": "3 min read",
-    "excerpt": "Google’s Antigravity platform has reached a milestone of 5 million weekly active users, signaling rapid adoption of its Gemini AI tools.",
-    "page": "articles/google-s-antigravity-boosts-gemini-to-5-million-weekly-users-2026-12-06.html",
-    "source_urls": [
-      "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/"
     ]
   }
 ]
