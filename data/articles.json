@@ -1,5 +1,23 @@
 [
   {
+    "id": "dim-software-factories-the-new-blueprint-for-agile-development-2026-12-12",
+    "title": "Dim Software Factories: The New Blueprint for Agile Development",
+    "description": "Explore how dim software factories are reshaping product development with modular, reusable components and continuous delivery.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-12",
+    "readTime": "3 min read",
+    "excerpt": "Explore how dim software factories are reshaping product development with modular, reusable components and continuous delivery.",
+    "page": "articles/dim-software-factories-the-new-blueprint-for-agile-development-2026-12-12.html",
+    "source_urls": [
+      "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+    ]
+  },
+  {
     "id": "nvidia-unveils-compact-dgx-spark-for-local-ai-development-2026-12-12",
     "title": "NVIDIA Unveils Compact DGX Spark for Local AI Development",
     "description": "NVIDIA’s new DGX Spark brings a powerful Grace Blackwell Superchip to the desktop, enabling on‑premise AI model training and inference for businesses and researchers.",
@@ -1776,24 +1794,6 @@
     "page": "articles/steam-s-canceled-next-fest-leaves-indie-developers-scrambling-2026-12-06.html",
     "source_urls": [
       "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
-    ]
-  },
-  {
-    "id": "epipad-turns-your-forearm-into-a-high-precision-touchpad-2026-12-06",
-    "title": "EpiPad Turns Your Forearm Into a High‑Precision Touchpad",
-    "description": "A wrist‑mounted radar device called the EpiPad lets users control devices with forearm gestures, achieving over 92% accuracy after a brief AI calibration.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-06",
-    "readTime": "3 min read",
-    "excerpt": "A wrist‑mounted radar device called the EpiPad lets users control devices with forearm gestures, achieving over 92% accuracy after a brief AI calibration.",
-    "page": "articles/epipad-turns-your-forearm-into-a-high-precision-touchpad-2026-12-06.html",
-    "source_urls": [
-      "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration"
     ]
   }
 ]
