@@ -1,5 +1,23 @@
 [
   {
+    "id": "ai-agent-breaks-hdmi-encryption-exposes-4k-netflix-streams-2026-12-12",
+    "title": "AI Agent Breaks HDMI Encryption, Exposes 4K Netflix Streams",
+    "description": "A security researcher exposed how an AI model can crack HDCP 2.x video encryption by extracting private keys from monitor firmware, allowing unauthorized recording of 4K Netflix content.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-12",
+    "readTime": "3 min read",
+    "excerpt": "A security researcher exposed how an AI model can crack HDCP 2.x video encryption by extracting private keys from monitor firmware, allowing unauthorized recording of 4K Netflix content.",
+    "page": "articles/ai-agent-breaks-hdmi-encryption-exposes-4k-netflix-streams-2026-12-12.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+    ]
+  },
+  {
     "id": "google-expands-synthid-detector-to-verify-c2pa-metadata-in-digital-content-2026-12-12",
     "title": "Google Expands SynthID Detector to Verify C2PA Metadata in Digital Content",
     "description": "Google’s SynthID detector now scans for C2PA metadata, helping users spot AI‑generated media and ensuring authenticity in the digital age.",
@@ -1776,24 +1794,6 @@
     "page": "articles/hisense-smart-tvs-track-your-viewing-every-2-7-seconds-raising-privacy-concerns-2026-12-06.html",
     "source_urls": [
       "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen"
-    ]
-  },
-  {
-    "id": "anthropic-s-ai-push-signals-a-shift-in-drug-development-2026-12-06",
-    "title": "Anthropic’s AI Push Signals a Shift in Drug Development",
-    "description": "Anthropic’s new AI tools are reshaping how pharmaceutical companies design drugs, according to a recent MIT Technology Review piece.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-06",
-    "readTime": "3 min read",
-    "excerpt": "Anthropic’s new AI tools are reshaping how pharmaceutical companies design drugs, according to a recent MIT Technology Review piece.",
-    "page": "articles/anthropic-s-ai-push-signals-a-shift-in-drug-development-2026-12-06.html",
-    "source_urls": [
-      "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
     ]
   }
 ]
