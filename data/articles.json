@@ -1,5 +1,23 @@
 [
   {
+    "id": "hyprlabs-unveils-shape-shifting-delivery-robot-that-promises-zero-delivery-fees-2026-12-12",
+    "title": "Hyprlabs Unveils Shape‑Shifting Delivery Robot That Promises Zero Delivery Fees",
+    "description": "Hyprlabs, co‑founded by Tim Kentley‑Klay, introduces a modular delivery robot that can transform its shape to navigate urban streets, aiming to eliminate delivery fees for customers.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-12",
+    "readTime": "3 min read",
+    "excerpt": "Hyprlabs, co‑founded by Tim Kentley‑Klay, introduces a modular delivery robot that can transform its shape to navigate urban streets, aiming to eliminate delivery fees for customers.",
+    "page": "articles/hyprlabs-unveils-shape-shifting-delivery-robot-that-promises-zero-delivery-fees-2026-12-12.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+    ]
+  },
+  {
     "id": "openai-unveils-gpt-6-3-astra-the-fastest-frontier-model-yet-2026-12-12",
     "title": "OpenAI Unveils GPT‑6.3 Astra, the Fastest Frontier Model Yet",
     "description": "OpenAI launches GPT‑6.3 Astra, a new model that adds advanced sound and video understanding to its AI lineup.",
@@ -1777,24 +1795,6 @@
     "page": "articles/google-s-antigravity-boosts-gemini-to-5-million-weekly-users-2026-12-06.html",
     "source_urls": [
       "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/"
-    ]
-  },
-  {
-    "id": "youtube-to-exclude-fully-ai-generated-tracks-from-subscription-payouts-2026-12-06",
-    "title": "YouTube to Exclude Fully AI‑Generated Tracks from Subscription Payouts",
-    "description": "YouTube will stop paying creators for music tracks that are entirely AI‑generated, a move that could reshape the platform’s monetization model for artists and producers.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-06",
-    "readTime": "3 min read",
-    "excerpt": "YouTube will stop paying creators for music tracks that are entirely AI‑generated, a move that could reshape the platform’s monetization model for artists and producers.",
-    "page": "articles/youtube-to-exclude-fully-ai-generated-tracks-from-subscription-payouts-2026-12-06.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
     ]
   }
 ]
