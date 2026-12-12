@@ -1,5 +1,23 @@
 [
   {
+    "id": "free-game-claimer-extension-lets-users-claim-steam-epic-and-gog-bonuses-automatically-2026-12-12",
+    "title": "Free Game Claimer Extension Lets Users Claim Steam, Epic, and GOG Bonuses Automatically",
+    "description": "A new browser extension automatically claims free game offers on major digital storefronts, sparking interest among PC gamers.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-12",
+    "readTime": "3 min read",
+    "excerpt": "A new browser extension automatically claims free game offers on major digital storefronts, sparking interest among PC gamers.",
+    "page": "articles/free-game-claimer-extension-lets-users-claim-steam-epic-and-gog-bonuses-automatically-2026-12-12.html",
+    "source_urls": [
+      "https://www.tomshardware.com/video-games/pc-gaming/free-game-claimer-browser-extension-claims-free-games-automatically-on-steam-epic-gog-and-more-runs-in-chrome-and-firefox-without-asking-for-credentials"
+    ]
+  },
+  {
     "id": "dim-software-factories-the-new-blueprint-for-agile-development-2026-12-12",
     "title": "Dim Software Factories: The New Blueprint for Agile Development",
     "description": "Explore how dim software factories are reshaping product development with modular, reusable components and continuous delivery.",
@@ -1776,24 +1794,6 @@
     "page": "articles/pangram-s-ai-detector-a-cautionary-tale-for-the-tech-community-2026-12-06.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
-    ]
-  },
-  {
-    "id": "steam-s-canceled-next-fest-leaves-indie-developers-scrambling-2026-12-06",
-    "title": "Steam’s Canceled Next Fest Leaves Indie Developers Scrambling",
-    "description": "Steam’s decision to cancel its Next Fest event has left many indie studios on the brink of insolvency, forcing them to seek alternative funding and exposure routes.",
-    "category": "Technology",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-06",
-    "readTime": "3 min read",
-    "excerpt": "Steam’s decision to cancel its Next Fest event has left many indie studios on the brink of insolvency, forcing them to seek alternative funding and exposure routes.",
-    "page": "articles/steam-s-canceled-next-fest-leaves-indie-developers-scrambling-2026-12-06.html",
-    "source_urls": [
-      "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
     ]
   }
 ]
