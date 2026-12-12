@@ -1,5 +1,23 @@
 [
   {
+    "id": "open-source-emulator-brings-386-era-pc-gaming-to-modern-systems-2026-12-12",
+    "title": "Open-Source Emulator Brings 386‑Era PC Gaming to Modern Systems",
+    "description": "A new open‑source emulator supports classic 386, 486, and Pentium PCs, adding automatic game configuration and optional AI tools for developers.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-12",
+    "readTime": "3 min read",
+    "excerpt": "A new open‑source emulator supports classic 386, 486, and Pentium PCs, adding automatic game configuration and optional AI tools for developers.",
+    "page": "articles/open-source-emulator-brings-386-era-pc-gaming-to-modern-systems-2026-12-12.html",
+    "source_urls": [
+      "https://www.tomshardware.com/video-games/retro-gaming/developer-builds-open-source-emulator-that-supports-386-486-and-pentium-era-pcs-with-automatic-game-configuration-geardox-brings-libretro-simplicity-and-real-developer-utility-to-classic-pc-gaming-emulation-on-ms-dos-windows-3-1-and-windows-95"
+    ]
+  },
+  {
     "id": "spacex-s-64-foot-wall-a-new-approach-to-data-center-noise-2026-12-12",
     "title": "SpaceX’s 64‑Foot Wall: A New Approach to Data‑Center Noise",
     "description": "SpaceX is building a 64‑foot wall around its Colossus AI data center to curb noise complaints, according to TechCrunch and Tom’s Hardware.",
@@ -1777,24 +1795,6 @@
     "source_urls": [
       "https://www.thehindu.com/news/international/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable/article71783299.ece",
       "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
-    ]
-  },
-  {
-    "id": "fortnite-live-event-sets-new-concurrent-player-record-and-introduces-fps-mode-2026-12-06",
-    "title": "Fortnite Live Event Sets New Concurrent Player Record and Introduces FPS Mode",
-    "description": "Fortnite’s latest live event broke concurrent player records and added a first‑person shooter mode to its Infinite Season, marking a significant shift in the game’s design and player engagement strategy.",
-    "category": "Technology",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-06",
-    "readTime": "3 min read",
-    "excerpt": "Fortnite’s latest live event broke concurrent player records and added a first‑person shooter mode to its Infinite Season, marking a significant shift in the game’s design and player engagement strategy.",
-    "page": "articles/fortnite-live-event-sets-new-concurrent-player-record-and-introduces-fps-mode-2026-12-06.html",
-    "source_urls": [
-      "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWTVfeUc4NnZ2dkFDZEE2WF9fYnBhX2JabkdBWUh6Mnd0VFphR094N2dzMXNOYzMtZjhBRjJjR1lTZ2g4Rll1WFlXeWZjNGxmcTl3UXdVUnhIRUtwUzdDTWpOSlB0RWJVLUlYTDl3cDRjRloxX2Rad1N4ZnJ3X3p3OW5NZmNqWUJhRFlESlBzb0Voc3RtcWxzWWJ3YkRCOFJmV29ySXF6M1RxWElZUkhsTEVIVlNXSWxPS1NQalFKLXBTRU5LNnZj?oc=5"
     ]
   }
 ]
