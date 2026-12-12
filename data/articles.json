@@ -1,5 +1,24 @@
 [
   {
+    "id": "openai-unveils-gpt-6-3-astra-the-fastest-frontier-model-yet-2026-12-12",
+    "title": "OpenAI Unveils GPT‑6.3 Astra, the Fastest Frontier Model Yet",
+    "description": "OpenAI launches GPT‑6.3 Astra, a new model that adds advanced sound and video understanding to its AI lineup.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-12",
+    "readTime": "3 min read",
+    "excerpt": "OpenAI launches GPT‑6.3 Astra, a new model that adds advanced sound and video understanding to its AI lineup.",
+    "page": "articles/openai-unveils-gpt-6-3-astra-the-fastest-frontier-model-yet-2026-12-12.html",
+    "source_urls": [
+      "https://www.androidauthority.com/gpt-6-3-astra-3745840/",
+      "https://indianexpress.com/article/technology/artificial-intelligence/openai-unveils-gpt-6-3-astra-as-it-seeks-to-keep-pace-with-anthropic-11002324/"
+    ]
+  },
+  {
     "id": "quad-lock-unveils-5-000mah-power-bank-with-mag-compatibility-2026-12-12",
     "title": "Quad Lock Unveils 5,000mAh Power Bank with MAG Compatibility",
     "description": "Quad Lock releases a new 5,000mAh power bank featuring 18W wired charging and MAG compatibility, designed to stay securely attached to MagSafe accessories.",
@@ -1776,24 +1795,6 @@
     "page": "articles/youtube-to-exclude-fully-ai-generated-tracks-from-subscription-payouts-2026-12-06.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
-    ]
-  },
-  {
-    "id": "cryptography-concerns-eased-as-openai-and-anthropic-clarify-new-vulnerabilities-2026-12-06",
-    "title": "Cryptography Concerns Eased as OpenAI and Anthropic Clarify New Vulnerabilities",
-    "description": "OpenAI and Anthropic jointly state that recent cryptographic research does not pose an immediate threat, calming industry fears.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-06",
-    "readTime": "3 min read",
-    "excerpt": "OpenAI and Anthropic jointly state that recent cryptographic research does not pose an immediate threat, calming industry fears.",
-    "page": "articles/cryptography-concerns-eased-as-openai-and-anthropic-clarify-new-vulnerabilities-2026-12-06.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
     ]
   }
 ]
