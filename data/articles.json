@@ -1,5 +1,23 @@
 [
   {
+    "id": "ai-security-risks-create-a-closing-window-of-peril-for-critical-infrastructure-2026-12-13",
+    "title": "AI Security Risks Create a ‘Closing Window of Peril’ for Critical Infrastructure",
+    "description": "Former CISA chief Jen Easterly warns that rising AI-driven cyber threats are tightening a narrow window of vulnerability for national security systems.",
+    "category": "Software",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-13",
+    "readTime": "3 min read",
+    "excerpt": "Former CISA chief Jen Easterly warns that rising AI-driven cyber threats are tightening a narrow window of vulnerability for national security systems.",
+    "page": "articles/ai-security-risks-create-a-closing-window-of-peril-for-critical-infrastructure-2026-12-13.html",
+    "source_urls": [
+      "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"
+    ]
+  },
+  {
     "id": "huawei-watch-d3-breaks-new-ground-with-blood-pressure-monitoring-2026-12-13",
     "title": "Huawei Watch D3 Breaks New Ground with Blood‑Pressure Monitoring",
     "description": "Huawei’s latest smartwatch, the Watch D3, now tracks blood pressure, a feature that rivals none of its competitors yet.",
@@ -1776,24 +1794,6 @@
     "page": "articles/google-health-5-14-adds-customizable-today-tab-sleep-tracking-enhancements-2026-12-07.html",
     "source_urls": [
       "https://www.androidauthority.com/google-health-5-14-update-customize-today-tab-sleep-upgrade-3743276/"
-    ]
-  },
-  {
-    "id": "windows-users-get-linux-based-file-encryption-in-one-click-2026-12-07",
-    "title": "Windows Users Get Linux‑Based File Encryption in One Click",
-    "description": "A new Windows port of a Linux file‑encryption tool offers robust security and easy setup for everyday users.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Security"
-    ],
-    "feature_image": "",
-    "date": "2026-12-07",
-    "readTime": "3 min read",
-    "excerpt": "A new Windows port of a Linux file‑encryption tool offers robust security and easy setup for everyday users.",
-    "page": "articles/windows-users-get-linux-based-file-encryption-in-one-click-2026-12-07.html",
-    "source_urls": [
-      "https://www.xda-developers.com/best-file-encryption-windows-linux-port/"
     ]
   }
 ]
