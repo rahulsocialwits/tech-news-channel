@@ -1,5 +1,23 @@
 [
   {
+    "id": "samsung-prepares-bigger-batteries-for-next-gen-galaxy-phones-2026-12-13",
+    "title": "Samsung Prepares Bigger Batteries for Next‑Gen Galaxy Phones",
+    "description": "Samsung is reportedly gearing up to introduce larger batteries in future Galaxy smartphones following a silicon‑carbon upgrade, according to recent leaks.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-13",
+    "readTime": "3 min read",
+    "excerpt": "Samsung is reportedly gearing up to introduce larger batteries in future Galaxy smartphones following a silicon‑carbon upgrade, according to recent leaks.",
+    "page": "articles/samsung-prepares-bigger-batteries-for-next-gen-galaxy-phones-2026-12-13.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/12/samsung-galaxy-bigger-batteries-silicon-carbon/"
+    ]
+  },
+  {
     "id": "google-unveils-gemini-live-redesign-adding-real-time-talk-and-type-features-2026-12-13",
     "title": "Google Unveils Gemini Live Redesign, Adding Real‑Time Talk and Type Features",
     "description": "Google rolls out a refreshed Gemini Live experience that lets users chat and type simultaneously in the Gemini app.",
@@ -1776,24 +1794,6 @@
     "page": "articles/google-s-gemini-4-neon-hits-the-market-amid-rising-security-concerns-2026-12-07.html",
     "source_urls": [
       "https://9to5google.com/2026/12/06/gemini-4-neon-is-a-hit-as-the-ai-era-spawns-harrowing-new-security-threats/"
-    ]
-  },
-  {
-    "id": "over-300-companies-ship-nvidia-gpus-to-russia-amid-sanctions-report-finds-2026-12-06",
-    "title": "Over 300 Companies Ship Nvidia GPUs to Russia Amid Sanctions, Report Finds",
-    "description": "A new investigation reveals that more than 300 firms have shipped $108 million worth of Nvidia GPUs to Russia, bypassing U.S. sanctions and potentially fueling military technology.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Cybersecurity"
-    ],
-    "feature_image": "",
-    "date": "2026-12-06",
-    "readTime": "3 min read",
-    "excerpt": "A new investigation reveals that more than 300 firms have shipped $108 million worth of Nvidia GPUs to Russia, bypassing U.S. sanctions and potentially fueling military technology.",
-    "page": "articles/over-300-companies-ship-nvidia-gpus-to-russia-amid-sanctions-report-finds-2026-12-06.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage"
     ]
   }
 ]
