@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-pixel-10-gets-new-vacation-mode-to-help-users-disconnect-2026-12-13",
+    "title": "Google Pixel 10 Gets New Vacation Mode to Help Users Disconnect",
+    "description": "Google Pixel 10 users can now set up a vacation mode that limits notifications and background activity, making it easier to unplug for a week.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-13",
+    "readTime": "3 min read",
+    "excerpt": "Google Pixel 10 users can now set up a vacation mode that limits notifications and background activity, making it easier to unplug for a week.",
+    "page": "articles/google-pixel-10-gets-new-vacation-mode-to-help-users-disconnect-2026-12-13.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/13/google-pixel-vacation-mode/"
+    ]
+  },
+  {
     "id": "unlocking-samsung-s-hidden-camera-power-5-settings-that-deliver-studio-quality-photos-2026-12-13",
     "title": "Unlocking Samsung’s Hidden Camera Power: 5 Settings That Deliver Studio‑Quality Photos",
     "description": "Discover how to tweak five simple Samsung camera settings to elevate your smartphone photography from good to great.",
@@ -1778,23 +1796,6 @@
     "page": "articles/oneplus-12r-gets-android-17-ahead-of-schedule-boosting-us-r-series-experience-2026-12-07.html",
     "source_urls": [
       "https://www.androidauthority.com/oneplus-12r-stable-android-17-update-3743531/"
-    ]
-  },
-  {
-    "id": "hp-s-ai-powered-pcs-gain-momentum-after-hpe-split-2026-12-07",
-    "title": "HP’s AI‑Powered PCs Gain Momentum After HPE Split",
-    "description": "HP’s focus on AI desktop computing positions it ahead of competitors following the Hewlett‑Packard split.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-07",
-    "readTime": "3 min read",
-    "excerpt": "HP’s focus on AI desktop computing positions it ahead of competitors following the Hewlett‑Packard split.",
-    "page": "articles/hp-s-ai-powered-pcs-gain-momentum-after-hpe-split-2026-12-07.html",
-    "source_urls": [
-      "https://www.technewsworld.com/story/ai-pcs-make-hp-the-better-bet-after-the-hpe-split-180753.html?rss=1"
     ]
   }
 ]
