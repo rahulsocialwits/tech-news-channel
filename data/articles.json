@@ -1,5 +1,23 @@
 [
   {
+    "id": "oled-tvs-aren-t-ideal-pc-monitors-experts-warn-2026-12-13",
+    "title": "OLED TVs Aren’t Ideal PC Monitors, Experts Warn",
+    "description": "Experts explain why OLED TVs can harm posture and degrade performance when used as computer monitors.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-13",
+    "readTime": "3 min read",
+    "excerpt": "Experts explain why OLED TVs can harm posture and degrade performance when used as computer monitors.",
+    "page": "articles/oled-tvs-aren-t-ideal-pc-monitors-experts-warn-2026-12-13.html",
+    "source_urls": [
+      "https://www.engadget.com/2338756/biggest-issues-using-oled-tvs-as-pc-monitors/"
+    ]
+  },
+  {
     "id": "ai-security-risks-create-a-closing-window-of-peril-for-critical-infrastructure-2026-12-13",
     "title": "AI Security Risks Create a ‘Closing Window of Peril’ for Critical Infrastructure",
     "description": "Former CISA chief Jen Easterly warns that rising AI-driven cyber threats are tightening a narrow window of vulnerability for national security systems.",
@@ -1776,24 +1794,6 @@
     "page": "articles/local-llms-get-real-time-internet-access-with-self-hosted-app-2026-12-07.html",
     "source_urls": [
       "https://www.xda-developers.com/i-gave-my-local-llm-live-internet-access-with-a-self-hosted-app/"
-    ]
-  },
-  {
-    "id": "google-health-5-14-adds-customizable-today-tab-sleep-tracking-enhancements-2026-12-07",
-    "title": "Google Health 5.14 Adds Customizable Today Tab, Sleep Tracking Enhancements",
-    "description": "Google Health’s latest 5.14 update introduces a customizable Today tab, new sleep features, and a Data button for metric searches.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-07",
-    "readTime": "3 min read",
-    "excerpt": "Google Health’s latest 5.14 update introduces a customizable Today tab, new sleep features, and a Data button for metric searches.",
-    "page": "articles/google-health-5-14-adds-customizable-today-tab-sleep-tracking-enhancements-2026-12-07.html",
-    "source_urls": [
-      "https://www.androidauthority.com/google-health-5-14-update-customize-today-tab-sleep-upgrade-3743276/"
     ]
   }
 ]
