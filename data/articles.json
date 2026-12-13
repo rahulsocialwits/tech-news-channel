@@ -1,5 +1,23 @@
 [
   {
+    "id": "hp-s-ai-powered-pcs-outshine-competitors-after-hpe-split-2026-12-13",
+    "title": "HP’s AI‑Powered PCs Outshine Competitors After HPE Split",
+    "description": "HP’s focus on AI workloads gives it a competitive edge in the desktop market, according to industry analysis.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-13",
+    "readTime": "3 min read",
+    "excerpt": "HP’s focus on AI workloads gives it a competitive edge in the desktop market, according to industry analysis.",
+    "page": "articles/hp-s-ai-powered-pcs-outshine-competitors-after-hpe-split-2026-12-13.html",
+    "source_urls": [
+      "https://www.technewsworld.com/story/ai-pcs-make-hp-the-better-bet-after-the-hpe-split-180753.html?rss=1"
+    ]
+  },
+  {
     "id": "google-pixel-10-gets-new-vacation-mode-to-help-users-disconnect-2026-12-13",
     "title": "Google Pixel 10 Gets New Vacation Mode to Help Users Disconnect",
     "description": "Google Pixel 10 users can now set up a vacation mode that limits notifications and background activity, making it easier to unplug for a week.",
@@ -1778,24 +1796,6 @@
     "page": "articles/echo-dot-max-returns-to-black-friday-price-offering-smart-home-hub-at-49-99-2026-12-07.html",
     "source_urls": [
       "https://www.androidauthority.com/deal-echo-dot-max-3743561/"
-    ]
-  },
-  {
-    "id": "oneplus-12r-gets-android-17-ahead-of-schedule-boosting-us-r-series-experience-2026-12-07",
-    "title": "OnePlus 12R Gets Android 17 Ahead of Schedule, Boosting US R-Series Experience",
-    "description": "OnePlus 12R in the US receives a stable Android 17 update over a week early, enhancing performance and security for the R-series flagship.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-07",
-    "readTime": "3 min read",
-    "excerpt": "OnePlus 12R in the US receives a stable Android 17 update over a week early, enhancing performance and security for the R-series flagship.",
-    "page": "articles/oneplus-12r-gets-android-17-ahead-of-schedule-boosting-us-r-series-experience-2026-12-07.html",
-    "source_urls": [
-      "https://www.androidauthority.com/oneplus-12r-stable-android-17-update-3743531/"
     ]
   }
 ]
