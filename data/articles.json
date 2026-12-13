@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-s-new-pixel-widget-creator-lets-you-build-custom-home-screen-widgets-2026-12-13",
+    "title": "Google’s New Pixel Widget Creator Lets You Build Custom Home‑Screen Widgets",
+    "description": "Google’s latest Pixel widget tool gives users a drag‑and‑drop interface to create personalized widgets, but limits readability when customizing text.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-13",
+    "readTime": "3 min read",
+    "excerpt": "Google’s latest Pixel widget tool gives users a drag‑and‑drop interface to create personalized widgets, but limits readability when customizing text.",
+    "page": "articles/google-s-new-pixel-widget-creator-lets-you-build-custom-home-screen-widgets-2026-12-13.html",
+    "source_urls": [
+      "https://www.xda-developers.com/googles-new-pixel-widget-creator-hands-on/"
+    ]
+  },
+  {
     "id": "oled-tvs-aren-t-ideal-pc-monitors-experts-warn-2026-12-13",
     "title": "OLED TVs Aren’t Ideal PC Monitors, Experts Warn",
     "description": "Experts explain why OLED TVs can harm posture and degrade performance when used as computer monitors.",
@@ -1776,24 +1794,6 @@
     "page": "articles/thermal-paste-the-overlooked-pc-maintenance-task-that-saves-money-2026-12-07.html",
     "source_urls": [
       "https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/"
-    ]
-  },
-  {
-    "id": "local-llms-get-real-time-internet-access-with-self-hosted-app-2026-12-07",
-    "title": "Local LLMs Get Real‑Time Internet Access With Self‑Hosted App",
-    "description": "A new self‑hosted application lets locally run language models pull fresh data from the web, eliminating stale responses and boosting accuracy.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "AI"
-    ],
-    "feature_image": "",
-    "date": "2026-12-07",
-    "readTime": "3 min read",
-    "excerpt": "A new self‑hosted application lets locally run language models pull fresh data from the web, eliminating stale responses and boosting accuracy.",
-    "page": "articles/local-llms-get-real-time-internet-access-with-self-hosted-app-2026-12-07.html",
-    "source_urls": [
-      "https://www.xda-developers.com/i-gave-my-local-llm-live-internet-access-with-a-self-hosted-app/"
     ]
   }
 ]
