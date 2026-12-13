@@ -1,5 +1,23 @@
 [
   {
+    "id": "esp32-c3-air-quality-monitor-turns-exhaust-fans-on-itself-2026-12-13",
+    "title": "ESP32‑C3 Air‑Quality Monitor Turns Exhaust Fans on Itself",
+    "description": "A DIY project uses an ESP32‑C3 microcontroller to detect indoor air quality and automatically activate exhaust fans.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-13",
+    "readTime": "3 min read",
+    "excerpt": "A DIY project uses an ESP32‑C3 microcontroller to detect indoor air quality and automatically activate exhaust fans.",
+    "page": "articles/esp32-c3-air-quality-monitor-turns-exhaust-fans-on-itself-2026-12-13.html",
+    "source_urls": [
+      "https://www.xda-developers.com/someone-used-an-esp32-c3-to-make-an-air-quality-monitor-that-automatically-turns-on-exhaust-fans/"
+    ]
+  },
+  {
     "id": "when-is-a-cellular-smartwatch-worth-the-extra-data-plan-cost-2026-12-13",
     "title": "When Is a Cellular Smartwatch Worth the Extra Data Plan Cost?",
     "description": "Explore the real benefits of adding a data plan to your smartwatch and when it makes sense to pay the extra monthly fee.",
@@ -1776,24 +1794,6 @@
     "page": "articles/hp-omnibook-5-a-budget-premium-laptop-that-keeps-professionals-ahead-2026-12-07.html",
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/gadgets/hp-omnibook-5-review-sensible-budget-premium-laptop-for-professionals/article71786145.ece"
-    ]
-  },
-  {
-    "id": "air-breathing-electric-propulsion-the-new-frontier-for-low-earth-orbit-satellites-2026-12-07",
-    "title": "Air‑Breathing Electric Propulsion: The New Frontier for Low‑Earth Orbit Satellites",
-    "description": "Scientists race to develop engines that use Earth’s atmosphere to power satellites in very low orbit, promising longer missions and lower launch costs.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Software"
-    ],
-    "feature_image": "",
-    "date": "2026-12-07",
-    "readTime": "3 min read",
-    "excerpt": "Scientists race to develop engines that use Earth’s atmosphere to power satellites in very low orbit, promising longer missions and lower launch costs.",
-    "page": "articles/air-breathing-electric-propulsion-the-new-frontier-for-low-earth-orbit-satellites-2026-12-07.html",
-    "source_urls": [
-      "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
     ]
   }
 ]
