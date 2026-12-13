@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-opens-android-auto-beta-to-all-users-ahead-of-redesign-2026-12-13",
+    "title": "Google Opens Android Auto Beta to All Users Ahead of Redesign",
+    "description": "Google expands access to the Android Auto beta, allowing more drivers to test the upcoming redesign and new features.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-13",
+    "readTime": "3 min read",
+    "excerpt": "Google expands access to the Android Auto beta, allowing more drivers to test the upcoming redesign and new features.",
+    "page": "articles/google-opens-android-auto-beta-to-all-users-ahead-of-redesign-2026-12-13.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/"
+    ]
+  },
+  {
     "id": "samsung-prepares-bigger-batteries-for-next-gen-galaxy-phones-2026-12-13",
     "title": "Samsung Prepares Bigger Batteries for Next‑Gen Galaxy Phones",
     "description": "Samsung is reportedly gearing up to introduce larger batteries in future Galaxy smartphones following a silicon‑carbon upgrade, according to recent leaks.",
@@ -1776,24 +1794,6 @@
     "page": "articles/vibe-coding-startup-anything-shuts-down-ai-app-builder-after-reaching-100m-valuation-2026-12-07.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
-    ]
-  },
-  {
-    "id": "google-s-gemini-4-neon-hits-the-market-amid-rising-security-concerns-2026-12-07",
-    "title": "Google’s Gemini 4 Neon Hits the Market Amid Rising Security Concerns",
-    "description": "Google’s new Gemini 4 Neon model launches, sparking excitement and fresh worries about AI‑driven security threats.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-07",
-    "readTime": "3 min read",
-    "excerpt": "Google’s new Gemini 4 Neon model launches, sparking excitement and fresh worries about AI‑driven security threats.",
-    "page": "articles/google-s-gemini-4-neon-hits-the-market-amid-rising-security-concerns-2026-12-07.html",
-    "source_urls": [
-      "https://9to5google.com/2026/12/06/gemini-4-neon-is-a-hit-as-the-ai-era-spawns-harrowing-new-security-threats/"
     ]
   }
 ]
