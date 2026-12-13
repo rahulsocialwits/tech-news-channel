@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-unveils-gemini-live-redesign-adding-real-time-talk-and-type-features-2026-12-13",
+    "title": "Google Unveils Gemini Live Redesign, Adding Real‑Time Talk and Type Features",
+    "description": "Google rolls out a refreshed Gemini Live experience that lets users chat and type simultaneously in the Gemini app.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-13",
+    "readTime": "3 min read",
+    "excerpt": "Google rolls out a refreshed Gemini Live experience that lets users chat and type simultaneously in the Gemini app.",
+    "page": "articles/google-unveils-gemini-live-redesign-adding-real-time-talk-and-type-features-2026-12-13.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/"
+    ]
+  },
+  {
     "id": "free-game-claimer-extension-lets-users-claim-steam-epic-and-gog-bonuses-automatically-2026-12-12",
     "title": "Free Game Claimer Extension Lets Users Claim Steam, Epic, and GOG Bonuses Automatically",
     "description": "A new browser extension automatically claims free game offers on major digital storefronts, sparking interest among PC gamers.",
@@ -1776,24 +1794,6 @@
     "page": "articles/over-300-companies-ship-nvidia-gpus-to-russia-amid-sanctions-report-finds-2026-12-06.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage"
-    ]
-  },
-  {
-    "id": "pangram-s-ai-detector-a-cautionary-tale-for-the-tech-community-2026-12-06",
-    "title": "Pangram’s AI Detector: A Cautionary Tale for the Tech Community",
-    "description": "Pangram CEO Max Spero urges developers to treat the startup’s AI detection tool as a helpful aid, not a silver bullet, after recent scrutiny.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-06",
-    "readTime": "3 min read",
-    "excerpt": "Pangram CEO Max Spero urges developers to treat the startup’s AI detection tool as a helpful aid, not a silver bullet, after recent scrutiny.",
-    "page": "articles/pangram-s-ai-detector-a-cautionary-tale-for-the-tech-community-2026-12-06.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
     ]
   }
 ]
