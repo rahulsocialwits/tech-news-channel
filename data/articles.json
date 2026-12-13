@@ -1,5 +1,23 @@
 [
   {
+    "id": "free-local-ai-models-outperform-cloud-services-on-everyday-tasks-2026-12-13",
+    "title": "Free Local AI Models Outperform Cloud Services on Everyday Tasks",
+    "description": "A new XDA Developers analysis shows that many tasks paid for on cloud AI platforms can be handled by free local models, raising privacy and cost concerns.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-13",
+    "readTime": "3 min read",
+    "excerpt": "A new XDA Developers analysis shows that many tasks paid for on cloud AI platforms can be handled by free local models, raising privacy and cost concerns.",
+    "page": "articles/free-local-ai-models-outperform-cloud-services-on-everyday-tasks-2026-12-13.html",
+    "source_urls": [
+      "https://www.xda-developers.com/things-youre-paying-cloud-ai-that-free-local-model-can-handle/"
+    ]
+  },
+  {
     "id": "esp32-c3-air-quality-monitor-turns-exhaust-fans-on-itself-2026-12-13",
     "title": "ESP32‑C3 Air‑Quality Monitor Turns Exhaust Fans on Itself",
     "description": "A DIY project uses an ESP32‑C3 microcontroller to detect indoor air quality and automatically activate exhaust fans.",
@@ -1776,24 +1794,6 @@
     "page": "articles/samsung-s-galaxy-a18-5g-leak-reveals-possible-shift-from-exynos-to-snapdragon-2026-12-07.html",
     "source_urls": [
       "https://www.androidauthority.com/galaxy-a18-5g-xcover-fr-leak-3743422/"
-    ]
-  },
-  {
-    "id": "hp-omnibook-5-a-budget-premium-laptop-that-keeps-professionals-ahead-2026-12-07",
-    "title": "HP OmniBook 5: A Budget‑Premium Laptop That Keeps Professionals Ahead",
-    "description": "HP’s OmniBook 5 offers a solid mix of performance, battery life and affordability for non‑technical professionals.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-07",
-    "readTime": "3 min read",
-    "excerpt": "HP’s OmniBook 5 offers a solid mix of performance, battery life and affordability for non‑technical professionals.",
-    "page": "articles/hp-omnibook-5-a-budget-premium-laptop-that-keeps-professionals-ahead-2026-12-07.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/gadgets/hp-omnibook-5-review-sensible-budget-premium-laptop-for-professionals/article71786145.ece"
     ]
   }
 ]
