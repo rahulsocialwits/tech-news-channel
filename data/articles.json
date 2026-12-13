@@ -1,5 +1,23 @@
 [
   {
+    "id": "microsoft-word-1-0-runs-entirely-inside-webgpu-shaders-2026-12-13",
+    "title": "Microsoft Word 1.0 Runs Entirely Inside WebGPU Shaders",
+    "description": "A developer has recreated the classic Windows 1.0 Word processor to run inside WebGPU shaders, showcasing the power of modern web graphics APIs.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-13",
+    "readTime": "3 min read",
+    "excerpt": "A developer has recreated the classic Windows 1.0 Word processor to run inside WebGPU shaders, showcasing the power of modern web graphics APIs.",
+    "page": "articles/microsoft-word-1-0-runs-entirely-inside-webgpu-shaders-2026-12-13.html",
+    "source_urls": [
+      "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser"
+    ]
+  },
+  {
     "id": "free-local-ai-models-outperform-cloud-services-on-everyday-tasks-2026-12-13",
     "title": "Free Local AI Models Outperform Cloud Services on Everyday Tasks",
     "description": "A new XDA Developers analysis shows that many tasks paid for on cloud AI platforms can be handled by free local models, raising privacy and cost concerns.",
@@ -1776,24 +1794,6 @@
     "page": "articles/astronomers-unveil-the-most-detailed-3d-map-of-the-milky-way-yet-2026-12-07.html",
     "source_urls": [
       "https://www.wired.com/story/most-detailed-3d-milky-way-map/"
-    ]
-  },
-  {
-    "id": "samsung-s-galaxy-a18-5g-leak-reveals-possible-shift-from-exynos-to-snapdragon-2026-12-07",
-    "title": "Samsung’s Galaxy A18 5G Leak Reveals Possible Shift from Exynos to Snapdragon",
-    "description": "A leaked report suggests Samsung may replace the Exynos processor in its upcoming Galaxy A18 5G with a Snapdragon chip, marking a rare move in the brand’s mid‑range lineup.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-07",
-    "readTime": "3 min read",
-    "excerpt": "A leaked report suggests Samsung may replace the Exynos processor in its upcoming Galaxy A18 5G with a Snapdragon chip, marking a rare move in the brand’s mid‑range lineup.",
-    "page": "articles/samsung-s-galaxy-a18-5g-leak-reveals-possible-shift-from-exynos-to-snapdragon-2026-12-07.html",
-    "source_urls": [
-      "https://www.androidauthority.com/galaxy-a18-5g-xcover-fr-leak-3743422/"
     ]
   }
 ]
