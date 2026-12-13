@@ -1,5 +1,23 @@
 [
   {
+    "id": "windows-11-s-built-in-features-cut-peripheral-costs-for-home-users-2026-12-13",
+    "title": "Windows 11’s Built‑In Features Cut Peripheral Costs for Home Users",
+    "description": "Windows 11 now includes native tools that replace many third‑party peripherals, saving users up to $300 on accessories.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-13",
+    "readTime": "3 min read",
+    "excerpt": "Windows 11 now includes native tools that replace many third‑party peripherals, saving users up to $300 on accessories.",
+    "page": "articles/windows-11-s-built-in-features-cut-peripheral-costs-for-home-users-2026-12-13.html",
+    "source_urls": [
+      "https://www.xda-developers.com/i-almost-spent-400-on-peripherals-for-my-pc-but-windows-11-already-does-their-jobs/"
+    ]
+  },
+  {
     "id": "microsoft-word-1-0-runs-entirely-inside-webgpu-shaders-2026-12-13",
     "title": "Microsoft Word 1.0 Runs Entirely Inside WebGPU Shaders",
     "description": "A developer has recreated the classic Windows 1.0 Word processor to run inside WebGPU shaders, showcasing the power of modern web graphics APIs.",
@@ -1777,23 +1795,6 @@
     "page": "articles/qiz-security-secures-19-million-to-strengthen-encryption-amid-rising-cyber-anxiety-2026-12-07.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
-    ]
-  },
-  {
-    "id": "astronomers-unveil-the-most-detailed-3d-map-of-the-milky-way-yet-2026-12-07",
-    "title": "Astronomers Unveil the Most Detailed 3D Map of the Milky Way Yet",
-    "description": "A new 3D map built from 1.5 trillion observations reveals thousands of exoplanets, dozens of black holes, and millions of stars, offering an unprecedented view of our galaxy.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-07",
-    "readTime": "3 min read",
-    "excerpt": "A new 3D map built from 1.5 trillion observations reveals thousands of exoplanets, dozens of black holes, and millions of stars, offering an unprecedented view of our galaxy.",
-    "page": "articles/astronomers-unveil-the-most-detailed-3d-map-of-the-milky-way-yet-2026-12-07.html",
-    "source_urls": [
-      "https://www.wired.com/story/most-detailed-3d-milky-way-map/"
     ]
   }
 ]
