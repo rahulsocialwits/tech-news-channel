@@ -1,5 +1,23 @@
 [
   {
+    "id": "uniformation-s10-a-resin-3d-printer-that-automates-the-messy-parts-2026-12-13",
+    "title": "Uniformation S10: A Resin 3D Printer That Automates the Messy Parts",
+    "description": "Uniformation’s S10 resin printer brings a built‑in wash station and heated drying to the home lab, reducing post‑print cleanup while adding safety features like a heated vat and air filtration.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-13",
+    "readTime": "3 min read",
+    "excerpt": "Uniformation’s S10 resin printer brings a built‑in wash station and heated drying to the home lab, reducing post‑print cleanup while adding safety features like a heated vat and air filtration.",
+    "page": "articles/uniformation-s10-a-resin-3d-printer-that-automates-the-messy-parts-2026-12-13.html",
+    "source_urls": [
+      "https://www.tomshardware.com/3d-printing/uniformation-s10-resin-3d-printer-review-less-mess-with-automated-washing-and-drying"
+    ]
+  },
+  {
     "id": "rocco-essential-fridge-review-a-smart-beverage-cooler-that-keeps-it-simple-2026-12-13",
     "title": "Rocco Essential Fridge Review: A Smart Beverage Cooler That Keeps It Simple",
     "description": "Rocco’s new Essential Fridge offers a budget-friendly, smart beverage cooling solution with a sleek design and basic features.",
@@ -1778,24 +1796,6 @@
     "page": "articles/iphone-18-pro-a-powerful-camera-but-still-not-a-full-time-dslr-replacement-2026-12-07.html",
     "source_urls": [
       "https://www.engadget.com/2335331/can-iphone-18-pro-replace-digital-camera/"
-    ]
-  },
-  {
-    "id": "samsung-s-32-inch-odyssey-g8-4k-oled-gaming-monitor-hits-400-off-2026-12-07",
-    "title": "Samsung’s 32‑inch Odyssey G8 4K OLED Gaming Monitor Hits $400 Off",
-    "description": "Samsung’s flagship 32‑inch Odyssey G8 4K OLED gaming monitor is now available at a $400 discount, bringing the price to $699.99.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-07",
-    "readTime": "3 min read",
-    "excerpt": "Samsung’s flagship 32‑inch Odyssey G8 4K OLED gaming monitor is now available at a $400 discount, bringing the price to $699.99.",
-    "page": "articles/samsung-s-32-inch-odyssey-g8-4k-oled-gaming-monitor-hits-400-off-2026-12-07.html",
-    "source_urls": [
-      "https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-4k-oled-gaming-monitor-is-now-an-incredible-usd400-36-percent-off-right-now-upgrade-your-monitor-to-premium-oled"
     ]
   }
 ]
