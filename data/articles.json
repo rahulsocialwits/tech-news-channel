@@ -1,5 +1,23 @@
 [
   {
+    "id": "outlook-s-new-one-click-mass-delete-feature-lets-users-reclaim-storage-fast-2026-12-14",
+    "title": "Outlook’s New One‑Click Mass‑Delete Feature Lets Users Reclaim Storage Fast",
+    "description": "Microsoft Outlook now offers a simple way to delete every email at once, clearing Deleted Items and freeing up mailbox space.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-14",
+    "readTime": "3 min read",
+    "excerpt": "Microsoft Outlook now offers a simple way to delete every email at once, clearing Deleted Items and freeing up mailbox space.",
+    "page": "articles/outlook-s-new-one-click-mass-delete-feature-lets-users-reclaim-storage-fast-2026-12-14.html",
+    "source_urls": [
+      "https://www.engadget.com/2339146/outlook-mass-delete-all-emails-easy-way/"
+    ]
+  },
+  {
     "id": "lego-powered-3d-scanner-turns-smartphones-into-photogrammetry-workstations-2026-12-14",
     "title": "LEGO‑Powered 3D Scanner Turns Smartphones Into Photogrammetry Workstations",
     "description": "An enthusiast builds a low‑cost, open‑source 3D scanner using LEGO bricks and an ESP32 microcontroller, enabling anyone to capture detailed 3D models with a smartphone.",
@@ -1781,24 +1799,6 @@
     "page": "articles/teamviewer-urges-urgent-update-after-remote-access-bug-lets-hackers-take-control-2026-12-08.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/"
-    ]
-  },
-  {
-    "id": "alibaba-s-qwen-4-model-makes-20-billion-parameter-ai-accessible-on-everyday-hardware-2026-12-08",
-    "title": "Alibaba’s Qwen‑4 Model Makes 20‑Billion‑Parameter AI Accessible on Everyday Hardware",
-    "description": "Alibaba’s new Qwen‑4 model can run a 20‑billion‑parameter n‑gram table from system RAM or an SSD, cutting the need for GPUs and lowering the entry barrier for local AI deployments.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "AI"
-    ],
-    "feature_image": "",
-    "date": "2026-12-08",
-    "readTime": "3 min read",
-    "excerpt": "Alibaba’s new Qwen‑4 model can run a 20‑billion‑parameter n‑gram table from system RAM or an SSD, cutting the need for GPUs and lowering the entry barrier for local AI deployments.",
-    "page": "articles/alibaba-s-qwen-4-model-makes-20-billion-parameter-ai-accessible-on-everyday-hardware-2026-12-08.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware"
     ]
   }
 ]
