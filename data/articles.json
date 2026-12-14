@@ -1,5 +1,23 @@
 [
   {
+    "id": "windows-11-update-leaves-users-with-a-gigabyte-sized-leftover-folder-2026-12-14",
+    "title": "Windows 11 Update Leaves Users with a Gigabyte‑Sized Leftover Folder",
+    "description": "A recent Windows 11 update can leave a Windows.old folder that consumes several gigabytes of disk space, according to Engadget.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-14",
+    "readTime": "3 min read",
+    "excerpt": "A recent Windows 11 update can leave a Windows.old folder that consumes several gigabytes of disk space, according to Engadget.",
+    "page": "articles/windows-11-update-leaves-users-with-a-gigabyte-sized-leftover-folder-2026-12-14.html",
+    "source_urls": [
+      "https://www.engadget.com/2339178/one-leftover-folder-hogging-gigabytes-windows-11-update/"
+    ]
+  },
+  {
     "id": "google-pixel-s-now-playing-gets-a-major-upgrade-expanding-beyond-music-discovery-2026-12-14",
     "title": "Google Pixel’s Now Playing Gets a Major Upgrade, Expanding Beyond Music Discovery",
     "description": "Google Pixel’s Now Playing feature is set to evolve into a full‑featured media hub, offering richer music discovery and integration with Google services.",
@@ -1780,24 +1798,6 @@
     "page": "articles/google-sunsets-pixel-6-and-pixel-6-pro-after-five-years-of-updates-2026-12-08.html",
     "source_urls": [
       "https://9to5google.com/2026/12/07/google-pixel-6-updates-end/"
-    ]
-  },
-  {
-    "id": "nvidia-openai-and-microsoft-announce-consortium-to-standardize-ai-agent-interoperability-2026-12-08",
-    "title": "Nvidia, OpenAI, and Microsoft Announce Consortium to Standardize AI Agent Interoperability",
-    "description": "The three tech giants have formed a consortium to create a common API that will let AI agents from different platforms work together seamlessly.",
-    "category": "Technology",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-08",
-    "readTime": "3 min read",
-    "excerpt": "The three tech giants have formed a consortium to create a common API that will let AI agents from different platforms work together seamlessly.",
-    "page": "articles/nvidia-openai-and-microsoft-announce-consortium-to-standardize-ai-agent-interoperability-2026-12-08.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable/article71789883.ece"
     ]
   }
 ]
