@@ -1,5 +1,23 @@
 [
   {
+    "id": "indigo-flights-disrupted-as-microsoft-azure-storage-outage-hits-indian-airlines-2026-12-14",
+    "title": "IndiGo Flights Disrupted as Microsoft Azure Storage Outage Hits Indian Airlines",
+    "description": "A Microsoft Azure outage caused widespread flight cancellations for IndiGo, affecting 51,000 passengers and prompting a swift response from the Civil Aviation Ministry.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-14",
+    "readTime": "3 min read",
+    "excerpt": "A Microsoft Azure outage caused widespread flight cancellations for IndiGo, affecting 51,000 passengers and prompting a swift response from the Civil Aviation Ministry.",
+    "page": "articles/indigo-flights-disrupted-as-microsoft-azure-storage-outage-hits-indian-airlines-2026-12-14.html",
+    "source_urls": [
+      "https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece"
+    ]
+  },
+  {
     "id": "google-gemini-adds-skills-to-chrome-letting-users-automate-tasks-2026-12-14",
     "title": "Google Gemini Adds ‘Skills’ to Chrome, Letting Users Automate Tasks",
     "description": "Google’s Gemini now offers a new skills feature in Chrome, enabling users to create custom automations for everyday tasks.",
@@ -1781,24 +1799,6 @@
     "page": "articles/whatsapp-launches-on-device-scam-alert-to-protect-users-from-fraudulent-messages-2026-12-08.html",
     "source_urls": [
       "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/"
-    ]
-  },
-  {
-    "id": "nasa-s-roman-space-telescope-delivers-stunning-first-images-2026-12-08",
-    "title": "NASA’s Roman Space Telescope Delivers Stunning First Images",
-    "description": "NASA’s Nancy Grace Roman Space Telescope has released its inaugural images, revealing unprecedented detail of distant galaxies and confirming the telescope’s scientific readiness.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-08",
-    "readTime": "3 min read",
-    "excerpt": "NASA’s Nancy Grace Roman Space Telescope has released its inaugural images, revealing unprecedented detail of distant galaxies and confirming the telescope’s scientific readiness.",
-    "page": "articles/nasa-s-roman-space-telescope-delivers-stunning-first-images-2026-12-08.html",
-    "source_urls": [
-      "https://www.engadget.com/2338864/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/",
-      "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/"
     ]
   }
 ]
