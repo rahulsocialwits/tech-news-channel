@@ -1,5 +1,25 @@
 [
   {
+    "id": "apple-eyes-smart-glasses-and-a-surge-of-iphones-for-2027-2026-12-14",
+    "title": "Apple Eyes Smart Glasses and a Surge of iPhones for 2027",
+    "description": "Apple plans a wave of new iPhones and may launch smart glasses in 2027 to celebrate the iPhone’s 20th anniversary.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-14",
+    "readTime": "3 min read",
+    "excerpt": "Apple plans a wave of new iPhones and may launch smart glasses in 2027 to celebrate the iPhone’s 20th anniversary.",
+    "page": "articles/apple-eyes-smart-glasses-and-a-surge-of-iphones-for-2027-2026-12-14.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "https://www.androidauthority.com/iphone-18-pro-charging-test-3745183/",
+      "https://www.engadget.com/2338830/what-computers-looked-like-1980s-vs-today/"
+    ]
+  },
+  {
     "id": "samsung-galaxy-phones-reveal-hidden-wi-fi-dead-zones-in-your-home-2026-12-14",
     "title": "Samsung Galaxy Phones Reveal Hidden Wi‑Fi Dead Zones in Your Home",
     "description": "A new Samsung Galaxy feature lets users map Wi‑Fi coverage gaps using a built‑in tool, helping homeowners improve network reach.",
@@ -1778,24 +1798,6 @@
     "page": "articles/whatsapp-auto-download-setting-slowly-swallows-phone-storage-2026-12-08.html",
     "source_urls": [
       "https://www.engadget.com/2335541/whatsapp-auto-download-media-setting-filling-up-phone/"
-    ]
-  },
-  {
-    "id": "amazon-echo-time-gets-a-100-discount-adding-a-touchscreen-to-your-nightstand-2026-12-08",
-    "title": "Amazon Echo Time Gets a $100 Discount, Adding a Touchscreen to Your Nightstand",
-    "description": "Amazon’s Echo Time, a 3.2‑inch touchscreen smart speaker, is now available for $100 less, offering room‑sensing and Alexa integration for a lower price.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-08",
-    "readTime": "3 min read",
-    "excerpt": "Amazon’s Echo Time, a 3.2‑inch touchscreen smart speaker, is now available for $100 less, offering room‑sensing and Alexa integration for a lower price.",
-    "page": "articles/amazon-echo-time-gets-a-100-discount-adding-a-touchscreen-to-your-nightstand-2026-12-08.html",
-    "source_urls": [
-      "https://www.xda-developers.com/for-anyone-who-wants-a-smarter-nightstand-amazons-echo-time-is-now-100-off/"
     ]
   }
 ]
