@@ -1,5 +1,23 @@
 [
   {
+    "id": "samsung-galaxy-phones-reveal-hidden-wi-fi-dead-zones-in-your-home-2026-12-14",
+    "title": "Samsung Galaxy Phones Reveal Hidden Wi‑Fi Dead Zones in Your Home",
+    "description": "A new Samsung Galaxy feature lets users map Wi‑Fi coverage gaps using a built‑in tool, helping homeowners improve network reach.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-14",
+    "readTime": "3 min read",
+    "excerpt": "A new Samsung Galaxy feature lets users map Wi‑Fi coverage gaps using a built‑in tool, helping homeowners improve network reach.",
+    "page": "articles/samsung-galaxy-phones-reveal-hidden-wi-fi-dead-zones-in-your-home-2026-12-14.html",
+    "source_urls": [
+      "https://www.engadget.com/2338832/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/"
+    ]
+  },
+  {
     "id": "uniformation-s10-a-resin-3d-printer-that-automates-the-messy-parts-2026-12-13",
     "title": "Uniformation S10: A Resin 3D Printer That Automates the Messy Parts",
     "description": "Uniformation’s S10 resin printer brings a built‑in wash station and heated drying to the home lab, reducing post‑print cleanup while adding safety features like a heated vat and air filtration.",
@@ -1778,24 +1796,6 @@
     "page": "articles/amazon-echo-time-gets-a-100-discount-adding-a-touchscreen-to-your-nightstand-2026-12-08.html",
     "source_urls": [
       "https://www.xda-developers.com/for-anyone-who-wants-a-smarter-nightstand-amazons-echo-time-is-now-100-off/"
-    ]
-  },
-  {
-    "id": "iphone-18-pro-a-powerful-camera-but-still-not-a-full-time-dslr-replacement-2026-12-07",
-    "title": "iPhone 18 Pro: A Powerful Camera, But Still Not a Full‑Time DSLR Replacement",
-    "description": "Apple’s latest flagship offers impressive photography, yet experts say it still falls short of a dedicated digital camera in skilled hands.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-07",
-    "readTime": "3 min read",
-    "excerpt": "Apple’s latest flagship offers impressive photography, yet experts say it still falls short of a dedicated digital camera in skilled hands.",
-    "page": "articles/iphone-18-pro-a-powerful-camera-but-still-not-a-full-time-dslr-replacement-2026-12-07.html",
-    "source_urls": [
-      "https://www.engadget.com/2335331/can-iphone-18-pro-replace-digital-camera/"
     ]
   }
 ]
