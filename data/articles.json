@@ -1,5 +1,24 @@
 [
   {
+    "id": "microsoft-azure-outage-grounds-over-250-indigo-flights-prompting-rapid-service-restoration-2026-12-14",
+    "title": "Microsoft Azure Outage Grounds Over 250 IndiGo Flights, Prompting Rapid Service Restoration",
+    "description": "A widespread Azure outage disrupted IndiGo’s operations, leaving hundreds of passengers stranded as Microsoft swiftly restored services.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-14",
+    "readTime": "3 min read",
+    "excerpt": "A widespread Azure outage disrupted IndiGo’s operations, leaving hundreds of passengers stranded as Microsoft swiftly restored services.",
+    "page": "articles/microsoft-azure-outage-grounds-over-250-indigo-flights-prompting-rapid-service-restoration-2026-12-14.html",
+    "source_urls": [
+      "https://www.thehindu.com/sci-tech/technology/microsoft-restores-services-after-azure-outage-that-grounded-over-250-indigo-flights/article71813079.ece",
+      "https://indianexpress.com/article/technology/tech-news-technology/microsoft-azure-outage-5-things-to-know-11004831/"
+    ]
+  },
+  {
     "id": "turn-your-smartphone-into-a-pocket-sized-thermal-camera-with-a-simple-plug-in-2026-12-14",
     "title": "Turn Your Smartphone Into a Pocket‑Sized Thermal Camera with a Simple Plug‑In",
     "description": "A new infrared sensor attachment lets Android and iOS phones capture heat signatures, offering a low‑cost alternative to dedicated thermal cameras.",
@@ -1780,24 +1799,6 @@
     "page": "articles/new-study-shows-wi-fi-routers-can-handle-more-heat-than-you-think-2026-12-08.html",
     "source_urls": [
       "https://www.engadget.com/2335539/wifi-router-temperature-limits-explained/"
-    ]
-  },
-  {
-    "id": "light-phone-gets-its-own-app-store-making-minimalist-life-easier-2026-12-08",
-    "title": "Light Phone Gets Its Own App Store, Making Minimalist Life Easier",
-    "description": "The Light Phone, a minimalist phone that only turns on for calls and texts, now offers a dedicated app store, expanding its functionality while keeping its focus on simplicity.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-08",
-    "readTime": "3 min read",
-    "excerpt": "The Light Phone, a minimalist phone that only turns on for calls and texts, now offers a dedicated app store, expanding its functionality while keeping its focus on simplicity.",
-    "page": "articles/light-phone-gets-its-own-app-store-making-minimalist-life-easier-2026-12-08.html",
-    "source_urls": [
-      "https://www.androidauthority.com/light-phone-app-store-tool-library-3743798/"
     ]
   }
 ]
