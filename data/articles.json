@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-pixel-s-now-playing-gets-a-major-upgrade-expanding-beyond-music-discovery-2026-12-14",
+    "title": "Google Pixel’s Now Playing Gets a Major Upgrade, Expanding Beyond Music Discovery",
+    "description": "Google Pixel’s Now Playing feature is set to evolve into a full‑featured media hub, offering richer music discovery and integration with Google services.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-14",
+    "readTime": "3 min read",
+    "excerpt": "Google Pixel’s Now Playing feature is set to evolve into a full‑featured media hub, offering richer music discovery and integration with Google services.",
+    "page": "articles/google-pixel-s-now-playing-gets-a-major-upgrade-expanding-beyond-music-discovery-2026-12-14.html",
+    "source_urls": [
+      "https://www.androidauthority.com/google-pixel-now-playing-upgrade-3745876/"
+    ]
+  },
+  {
     "id": "apple-eyes-smart-glasses-and-a-surge-of-iphones-for-2027-2026-12-14",
     "title": "Apple Eyes Smart Glasses and a Surge of iPhones for 2027",
     "description": "Apple plans a wave of new iPhones and may launch smart glasses in 2027 to celebrate the iPhone’s 20th anniversary.",
@@ -1780,24 +1798,6 @@
     "page": "articles/nvidia-openai-and-microsoft-announce-consortium-to-standardize-ai-agent-interoperability-2026-12-08.html",
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable/article71789883.ece"
-    ]
-  },
-  {
-    "id": "whatsapp-auto-download-setting-slowly-swallows-phone-storage-2026-12-08",
-    "title": "WhatsApp Auto‑Download Setting Slowly Swallows Phone Storage",
-    "description": "WhatsApp’s auto‑download media setting can quietly fill up a phone’s storage, prompting users to manage downloads more carefully.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-08",
-    "readTime": "3 min read",
-    "excerpt": "WhatsApp’s auto‑download media setting can quietly fill up a phone’s storage, prompting users to manage downloads more carefully.",
-    "page": "articles/whatsapp-auto-download-setting-slowly-swallows-phone-storage-2026-12-08.html",
-    "source_urls": [
-      "https://www.engadget.com/2335541/whatsapp-auto-download-media-setting-filling-up-phone/"
     ]
   }
 ]
