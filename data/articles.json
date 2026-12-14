@@ -1,5 +1,23 @@
 [
   {
+    "id": "azure-outages-in-2026-a-timeline-of-disruptions-2026-12-14",
+    "title": "Azure Outages in 2026: A Timeline of Disruptions",
+    "description": "Microsoft’s Azure cloud faced multiple outages in 2026, causing flight cancellations and widespread service interruptions.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-14",
+    "readTime": "3 min read",
+    "excerpt": "Microsoft’s Azure cloud faced multiple outages in 2026, causing flight cancellations and widespread service interruptions.",
+    "page": "articles/azure-outages-in-2026-a-timeline-of-disruptions-2026-12-14.html",
+    "source_urls": [
+      "https://www.thehindu.com/sci-tech/technology/microsoft-outages-in-2026-a-timeline/article71813748.ece"
+    ]
+  },
+  {
     "id": "lineageos-expands-to-odin3-portal-and-retroid-pocket-duo-boosting-android-gaming-handhelds-2026-12-14",
     "title": "LineageOS Expands to Odin3 Portal and Retroid Pocket Duo, Boosting Android Gaming Handhelds",
     "description": "LineageOS now officially supports the Odin3 Portal and Retroid Pocket Duo, giving Android gaming enthusiasts more options for custom ROMs.",
@@ -1781,24 +1799,6 @@
     "page": "articles/commodore-returns-with-the-callback-8020-flip-phone-reclaiming-the-retro-mobile-market-2026-12-08.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/"
-    ]
-  },
-  {
-    "id": "inco-ai-raises-45-million-to-accelerate-ai-inference-with-agent-based-optimization-2026-12-08",
-    "title": "Inco AI Raises $45 Million to Accelerate AI Inference with Agent‑Based Optimization",
-    "description": "Six‑month‑old startup Inco AI secured $45 million to use AI agents for faster, cheaper inference, betting on engineering expertise over hardware cost.",
-    "category": "Startups",
-    "labels": [
-      "Startups",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-08",
-    "readTime": "3 min read",
-    "excerpt": "Six‑month‑old startup Inco AI secured $45 million to use AI agents for faster, cheaper inference, betting on engineering expertise over hardware cost.",
-    "page": "articles/inco-ai-raises-45-million-to-accelerate-ai-inference-with-agent-based-optimization-2026-12-08.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
     ]
   }
 ]
