@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-gemini-adds-skills-to-chrome-letting-users-automate-tasks-2026-12-14",
+    "title": "Google Gemini Adds ‘Skills’ to Chrome, Letting Users Automate Tasks",
+    "description": "Google’s Gemini now offers a new skills feature in Chrome, enabling users to create custom automations for everyday tasks.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-14",
+    "readTime": "3 min read",
+    "excerpt": "Google’s Gemini now offers a new skills feature in Chrome, enabling users to create custom automations for everyday tasks.",
+    "page": "articles/google-gemini-adds-skills-to-chrome-letting-users-automate-tasks-2026-12-14.html",
+    "source_urls": [
+      "https://indianexpress.com/article/technology/tech-news-technology/google-gemini-in-chrome-skills-feature-how-to-use-11005057/"
+    ]
+  },
+  {
     "id": "google-s-vizag-data-centre-a-new-benchmark-for-global-cloud-infrastructure-2026-12-14",
     "title": "Google’s Vizag Data Centre: A New Benchmark for Global Cloud Infrastructure",
     "description": "Google’s latest Vizag data centre in India sets a new standard for scale, sustainability, and security in cloud operations.",
@@ -1781,24 +1799,6 @@
     "source_urls": [
       "https://www.engadget.com/2338864/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/",
       "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/"
-    ]
-  },
-  {
-    "id": "eu-orders-amazon-and-microsoft-to-comply-with-big-tech-gatekeeper-rules-2026-12-08",
-    "title": "EU Orders Amazon and Microsoft to Comply with Big Tech Gatekeeper Rules",
-    "description": "The European Commission has mandated Amazon and Microsoft to adhere to new gatekeeper regulations, emphasizing the growing importance of cloud services for startups and public services.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-08",
-    "readTime": "3 min read",
-    "excerpt": "The European Commission has mandated Amazon and Microsoft to adhere to new gatekeeper regulations, emphasizing the growing importance of cloud services for startups and public services.",
-    "page": "articles/eu-orders-amazon-and-microsoft-to-comply-with-big-tech-gatekeeper-rules-2026-12-08.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/amazon-microsoft-ordered-to-comply-witheus-big-tech-gatekeeper-rules/article71790597.ece"
     ]
   }
 ]
