@@ -1,5 +1,23 @@
 [
   {
+    "id": "samsung-eyes-gold-edition-galaxy-watch-9-and-watch-ultra-2-to-capture-golfers-2026-12-14",
+    "title": "Samsung Eyes Gold‑Edition Galaxy Watch 9 and Watch Ultra 2 to Capture Golfers",
+    "description": "Samsung plans limited‑edition gold watches aimed at golf enthusiasts, featuring premium finishes and sport‑specific features.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-14",
+    "readTime": "3 min read",
+    "excerpt": "Samsung plans limited‑edition gold watches aimed at golf enthusiasts, featuring premium finishes and sport‑specific features.",
+    "page": "articles/samsung-eyes-gold-edition-galaxy-watch-9-and-watch-ultra-2-to-capture-golfers-2026-12-14.html",
+    "source_urls": [
+      "https://www.androidauthority.com/samsung-galaxy-watch-ultra-2-golf-edition-3745932/"
+    ]
+  },
+  {
     "id": "microsoft-azure-outage-grounds-over-250-indigo-flights-prompting-rapid-service-restoration-2026-12-14",
     "title": "Microsoft Azure Outage Grounds Over 250 IndiGo Flights, Prompting Rapid Service Restoration",
     "description": "A widespread Azure outage disrupted IndiGo’s operations, leaving hundreds of passengers stranded as Microsoft swiftly restored services.",
@@ -1781,24 +1799,6 @@
     "page": "articles/synology-nas-exploit-highlights-rapid-patch-cycle-risks-2026-12-08.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/cyber-security/synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-only-one-day-old-owner-forced-to-yank-out-network-cables-a-few-minutes-after-intrusion"
-    ]
-  },
-  {
-    "id": "new-study-shows-wi-fi-routers-can-handle-more-heat-than-you-think-2026-12-08",
-    "title": "New Study Shows Wi‑Fi Routers Can Handle More Heat Than You Think",
-    "description": "Research finds home routers survive higher temperatures, but overheating still poses risks.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-08",
-    "readTime": "3 min read",
-    "excerpt": "Research finds home routers survive higher temperatures, but overheating still poses risks.",
-    "page": "articles/new-study-shows-wi-fi-routers-can-handle-more-heat-than-you-think-2026-12-08.html",
-    "source_urls": [
-      "https://www.engadget.com/2335539/wifi-router-temperature-limits-explained/"
     ]
   }
 ]
