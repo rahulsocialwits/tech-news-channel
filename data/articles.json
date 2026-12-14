@@ -1,5 +1,23 @@
 [
   {
+    "id": "tsmc-targets-830-fold-ai-memory-bandwidth-leap-by-2029-2026-12-14",
+    "title": "TSMC Targets 830‑Fold AI Memory Bandwidth Leap by 2029",
+    "description": "TSMC plans 3D‑stacked SRAM to boost AI accelerator bandwidth to unprecedented levels.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Hardware"
+    ],
+    "feature_image": "",
+    "date": "2026-12-14",
+    "readTime": "3 min read",
+    "excerpt": "TSMC plans 3D‑stacked SRAM to boost AI accelerator bandwidth to unprecedented levels.",
+    "page": "articles/tsmc-targets-830-fold-ai-memory-bandwidth-leap-by-2029-2026-12-14.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2"
+    ]
+  },
+  {
     "id": "outlook-s-new-one-click-mass-delete-feature-lets-users-reclaim-storage-fast-2026-12-14",
     "title": "Outlook’s New One‑Click Mass‑Delete Feature Lets Users Reclaim Storage Fast",
     "description": "Microsoft Outlook now offers a simple way to delete every email at once, clearing Deleted Items and freeing up mailbox space.",
@@ -1781,24 +1799,6 @@
     "page": "articles/u-s-data-center-capacity-set-to-nearly-double-by-2028-despite-regulatory-hurdles-2026-12-08.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included"
-    ]
-  },
-  {
-    "id": "teamviewer-urges-urgent-update-after-remote-access-bug-lets-hackers-take-control-2026-12-08",
-    "title": "TeamViewer Urges Urgent Update After Remote‑Access Bug Lets Hackers Take Control",
-    "description": "Remote‑access software TeamViewer has issued a critical update warning after a new vulnerability could allow attackers to hijack users’ devices.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-08",
-    "readTime": "3 min read",
-    "excerpt": "Remote‑access software TeamViewer has issued a critical update warning after a new vulnerability could allow attackers to hijack users’ devices.",
-    "page": "articles/teamviewer-urges-urgent-update-after-remote-access-bug-lets-hackers-take-control-2026-12-08.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/"
     ]
   }
 ]
