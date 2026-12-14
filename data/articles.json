@@ -1,5 +1,24 @@
 [
   {
+    "id": "microsoft-365-outage-hits-europe-as-teams-sharepoint-and-onedrive-go-dark-2026-12-14",
+    "title": "Microsoft 365 Outage Hits Europe as Teams, SharePoint and OneDrive Go Dark",
+    "description": "A network‑level issue in West Europe has disrupted Microsoft 365 services, prompting Microsoft to investigate the outage affecting Teams, SharePoint, OneDrive and other cloud apps.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-14",
+    "readTime": "3 min read",
+    "excerpt": "A network‑level issue in West Europe has disrupted Microsoft 365 services, prompting Microsoft to investigate the outage affecting Teams, SharePoint, OneDrive and other cloud apps.",
+    "page": "articles/microsoft-365-outage-hits-europe-as-teams-sharepoint-and-onedrive-go-dark-2026-12-14.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+      "https://www.thehindu.com/sci-tech/technology/microsoft-says-network-level-issue-identified-in-west-europe-impacting-microsoft-365-services/article71815209.ece"
+    ]
+  },
+  {
     "id": "lab-grown-diamonds-cool-ai-chips-y-combinator-startup-kara-raises-8-2-m-2026-12-14",
     "title": "Lab‑Grown Diamonds Cool AI Chips, Y Combinator Startup Kara Raises $8.2 M",
     "description": "Y Combinator‑backed Kara has secured $8.2 M to use lab‑grown diamonds as a cost‑effective heat spreader for AI processors.",
@@ -1781,24 +1800,6 @@
     "page": "articles/philips-unveils-quiet-2-in-1-air-purifier-humidifier-to-combat-delhi-s-pollution-spike-2026-12-08.html",
     "source_urls": [
       "https://indianexpress.com/article/technology/tech-reviews/philips-2-in-1-air-purifier-humidifier-review-10996614/"
-    ]
-  },
-  {
-    "id": "anthropic-and-openai-bolster-security-after-discovering-cryptographic-weaknesses-2026-12-08",
-    "title": "Anthropic and OpenAI Bolster Security After Discovering Cryptographic Weaknesses",
-    "description": "Both AI labs are accelerating post‑quantum migrations to address newly found cryptographic flaws.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-08",
-    "readTime": "3 min read",
-    "excerpt": "Both AI labs are accelerating post‑quantum migrations to address newly found cryptographic flaws.",
-    "page": "articles/anthropic-and-openai-bolster-security-after-discovering-cryptographic-weaknesses-2026-12-08.html",
-    "source_urls": [
-      "https://www.technewsworld.com/story/anthropic-openai-tighten-security-after-uncovering-cryptographic-weaknesses-180756.html?rss=1"
     ]
   }
 ]
