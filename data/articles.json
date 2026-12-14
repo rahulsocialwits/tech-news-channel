@@ -1,5 +1,23 @@
 [
   {
+    "id": "lineageos-expands-to-odin3-portal-and-retroid-pocket-duo-boosting-android-gaming-handhelds-2026-12-14",
+    "title": "LineageOS Expands to Odin3 Portal and Retroid Pocket Duo, Boosting Android Gaming Handhelds",
+    "description": "LineageOS now officially supports the Odin3 Portal and Retroid Pocket Duo, giving Android gaming enthusiasts more options for custom ROMs.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-14",
+    "readTime": "3 min read",
+    "excerpt": "LineageOS now officially supports the Odin3 Portal and Retroid Pocket Duo, giving Android gaming enthusiasts more options for custom ROMs.",
+    "page": "articles/lineageos-expands-to-odin3-portal-and-retroid-pocket-duo-boosting-android-gaming-handhelds-2026-12-14.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/14/lineageos-now-officially-supports-the-odin3-portal-and-retroid-pocket/"
+    ]
+  },
+  {
     "id": "indigo-flights-disrupted-as-microsoft-azure-storage-outage-hits-indian-airlines-2026-12-14",
     "title": "IndiGo Flights Disrupted as Microsoft Azure Storage Outage Hits Indian Airlines",
     "description": "A Microsoft Azure outage caused widespread flight cancellations for IndiGo, affecting 51,000 passengers and prompting a swift response from the Civil Aviation Ministry.",
@@ -1781,24 +1799,6 @@
     "page": "articles/inco-ai-raises-45-million-to-accelerate-ai-inference-with-agent-based-optimization-2026-12-08.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
-    ]
-  },
-  {
-    "id": "whatsapp-launches-on-device-scam-alert-to-protect-users-from-fraudulent-messages-2026-12-08",
-    "title": "WhatsApp Launches On‑Device Scam Alert to Protect Users From Fraudulent Messages",
-    "description": "WhatsApp introduces a new on‑device model that flags potential scam messages, enhancing user safety without sending data to the cloud.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-08",
-    "readTime": "3 min read",
-    "excerpt": "WhatsApp introduces a new on‑device model that flags potential scam messages, enhancing user safety without sending data to the cloud.",
-    "page": "articles/whatsapp-launches-on-device-scam-alert-to-protect-users-from-fraudulent-messages-2026-12-08.html",
-    "source_urls": [
-      "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/"
     ]
   }
 ]
