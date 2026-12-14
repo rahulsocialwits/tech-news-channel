@@ -1,5 +1,23 @@
 [
   {
+    "id": "lab-grown-diamonds-cool-ai-chips-y-combinator-startup-kara-raises-8-2-m-2026-12-14",
+    "title": "Lab‑Grown Diamonds Cool AI Chips, Y Combinator Startup Kara Raises $8.2 M",
+    "description": "Y Combinator‑backed Kara has secured $8.2 M to use lab‑grown diamonds as a cost‑effective heat spreader for AI processors.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-14",
+    "readTime": "3 min read",
+    "excerpt": "Y Combinator‑backed Kara has secured $8.2 M to use lab‑grown diamonds as a cost‑effective heat spreader for AI processors.",
+    "page": "articles/lab-grown-diamonds-cool-ai-chips-y-combinator-startup-kara-raises-8-2-m-2026-12-14.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+    ]
+  },
+  {
     "id": "tsmc-targets-830-fold-ai-memory-bandwidth-leap-by-2029-2026-12-14",
     "title": "TSMC Targets 830‑Fold AI Memory Bandwidth Leap by 2029",
     "description": "TSMC plans 3D‑stacked SRAM to boost AI accelerator bandwidth to unprecedented levels.",
@@ -1781,24 +1799,6 @@
     "page": "articles/anthropic-and-openai-bolster-security-after-discovering-cryptographic-weaknesses-2026-12-08.html",
     "source_urls": [
       "https://www.technewsworld.com/story/anthropic-openai-tighten-security-after-uncovering-cryptographic-weaknesses-180756.html?rss=1"
-    ]
-  },
-  {
-    "id": "u-s-data-center-capacity-set-to-nearly-double-by-2028-despite-regulatory-hurdles-2026-12-08",
-    "title": "U.S. Data Center Capacity Set to Nearly Double by 2028, Despite Regulatory Hurdles",
-    "description": "New projections show U.S. data center construction will almost double by 2028, driven by rising demand for cloud services and resilient infrastructure.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-08",
-    "readTime": "3 min read",
-    "excerpt": "New projections show U.S. data center construction will almost double by 2028, driven by rising demand for cloud services and resilient infrastructure.",
-    "page": "articles/u-s-data-center-capacity-set-to-nearly-double-by-2028-despite-regulatory-hurdles-2026-12-08.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included"
     ]
   }
 ]
