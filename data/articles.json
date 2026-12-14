@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-s-vizag-data-centre-a-new-benchmark-for-global-cloud-infrastructure-2026-12-14",
+    "title": "Google’s Vizag Data Centre: A New Benchmark for Global Cloud Infrastructure",
+    "description": "Google’s latest Vizag data centre in India sets a new standard for scale, sustainability, and security in cloud operations.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-14",
+    "readTime": "3 min read",
+    "excerpt": "Google’s latest Vizag data centre in India sets a new standard for scale, sustainability, and security in cloud operations.",
+    "page": "articles/google-s-vizag-data-centre-a-new-benchmark-for-global-cloud-infrastructure-2026-12-14.html",
+    "source_urls": [
+      "https://www.thehindu.com/news/national/andhra-pradesh/modi-checks-on-google-data-centre-in-vizag-during-miami-meeting-with-sundar-pichai/article71813055.ece"
+    ]
+  },
+  {
     "id": "samsung-eyes-gold-edition-galaxy-watch-9-and-watch-ultra-2-to-capture-golfers-2026-12-14",
     "title": "Samsung Eyes Gold‑Edition Galaxy Watch 9 and Watch Ultra 2 to Capture Golfers",
     "description": "Samsung plans limited‑edition gold watches aimed at golf enthusiasts, featuring premium finishes and sport‑specific features.",
@@ -1781,24 +1799,6 @@
     "page": "articles/eu-orders-amazon-and-microsoft-to-comply-with-big-tech-gatekeeper-rules-2026-12-08.html",
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/amazon-microsoft-ordered-to-comply-witheus-big-tech-gatekeeper-rules/article71790597.ece"
-    ]
-  },
-  {
-    "id": "synology-nas-exploit-highlights-rapid-patch-cycle-risks-2026-12-08",
-    "title": "Synology NAS Exploit Highlights Rapid Patch Cycle Risks",
-    "description": "A newly discovered Synology NAS vulnerability was patched just a day before a user’s device was compromised, underscoring the challenges of keeping home networks secure.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Security"
-    ],
-    "feature_image": "",
-    "date": "2026-12-08",
-    "readTime": "3 min read",
-    "excerpt": "A newly discovered Synology NAS vulnerability was patched just a day before a user’s device was compromised, underscoring the challenges of keeping home networks secure.",
-    "page": "articles/synology-nas-exploit-highlights-rapid-patch-cycle-risks-2026-12-08.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/cyber-security/synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-only-one-day-old-owner-forced-to-yank-out-network-cables-a-few-minutes-after-intrusion"
     ]
   }
 ]
