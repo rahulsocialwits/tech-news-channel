@@ -1,5 +1,23 @@
 [
   {
+    "id": "turn-your-smartphone-into-a-pocket-sized-thermal-camera-with-a-simple-plug-in-2026-12-14",
+    "title": "Turn Your Smartphone Into a Pocket‑Sized Thermal Camera with a Simple Plug‑In",
+    "description": "A new infrared sensor attachment lets Android and iOS phones capture heat signatures, offering a low‑cost alternative to dedicated thermal cameras.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-14",
+    "readTime": "3 min read",
+    "excerpt": "A new infrared sensor attachment lets Android and iOS phones capture heat signatures, offering a low‑cost alternative to dedicated thermal cameras.",
+    "page": "articles/turn-your-smartphone-into-a-pocket-sized-thermal-camera-with-a-simple-plug-in-2026-12-14.html",
+    "source_urls": [
+      "https://www.engadget.com/2339400/how-to-turn-smartphone-into-thermal-camera/"
+    ]
+  },
+  {
     "id": "windows-11-update-leaves-users-with-a-gigabyte-sized-leftover-folder-2026-12-14",
     "title": "Windows 11 Update Leaves Users with a Gigabyte‑Sized Leftover Folder",
     "description": "A recent Windows 11 update can leave a Windows.old folder that consumes several gigabytes of disk space, according to Engadget.",
@@ -1780,24 +1798,6 @@
     "page": "articles/light-phone-gets-its-own-app-store-making-minimalist-life-easier-2026-12-08.html",
     "source_urls": [
       "https://www.androidauthority.com/light-phone-app-store-tool-library-3743798/"
-    ]
-  },
-  {
-    "id": "google-sunsets-pixel-6-and-pixel-6-pro-after-five-years-of-updates-2026-12-08",
-    "title": "Google Sunsets Pixel 6 and Pixel 6 Pro After Five Years of Updates",
-    "description": "Google ends software support for its Pixel 6 line, marking the end of an era for the flagship phones.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-08",
-    "readTime": "3 min read",
-    "excerpt": "Google ends software support for its Pixel 6 line, marking the end of an era for the flagship phones.",
-    "page": "articles/google-sunsets-pixel-6-and-pixel-6-pro-after-five-years-of-updates-2026-12-08.html",
-    "source_urls": [
-      "https://9to5google.com/2026/12/07/google-pixel-6-updates-end/"
     ]
   }
 ]
