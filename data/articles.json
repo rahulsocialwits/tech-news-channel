@@ -1,5 +1,23 @@
 [
   {
+    "id": "metlife-confirms-data-breach-after-november-cyberattack-2026-12-15",
+    "title": "MetLife Confirms Data Breach After November Cyberattack",
+    "description": "MetLife disclosed a data breach that exposed customer information following a cyberattack in November.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Security"
+    ],
+    "feature_image": "",
+    "date": "2026-12-15",
+    "readTime": "3 min read",
+    "excerpt": "MetLife disclosed a data breach that exposed customer information following a cyberattack in November.",
+    "page": "articles/metlife-confirms-data-breach-after-november-cyberattack-2026-12-15.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"
+    ]
+  },
+  {
     "id": "kodak-revives-microfilm-to-shield-corporate-archives-from-cyber-threats-2026-12-15",
     "title": "Kodak Revives Microfilm to Shield Corporate Archives from Cyber Threats",
     "description": "Kodak launches a new microfilm service that pairs digital storage with analog backups to protect enterprise records from hacking and data loss.",
@@ -1781,24 +1799,6 @@
     "page": "articles/amazon-s-bee-eclipse-raises-privacy-concerns-after-four-day-listening-test-2026-12-09.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
-    ]
-  },
-  {
-    "id": "microsoft-s-hidden-classroom-how-classic-windows-games-trained-users-for-decades-2026-12-09",
-    "title": "Microsoft’s Hidden Classroom: How Classic Windows Games Trained Users for Decades",
-    "description": "Discover how Microsoft secretly used Solitaire, Minesweeper, and other games to teach new Windows features and test performance, a strategy revealed by former developer Dave Plummer.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-09",
-    "readTime": "3 min read",
-    "excerpt": "Discover how Microsoft secretly used Solitaire, Minesweeper, and other games to teach new Windows features and test performance, a strategy revealed by former developer Dave Plummer.",
-    "page": "articles/microsoft-s-hidden-classroom-how-classic-windows-games-trained-users-for-decades-2026-12-09.html",
-    "source_urls": [
-      "https://www.tomshardware.com/software/windows/classic-windows-games-like-minesweeper-were-secretly-used-to-train-users-on-its-operating-system-legendary-developer-reveals-task-manager-creator-dave-plummer-explains-how-microsoft-bundled-games-to-showcase-functions-and-stress-test-new-features"
     ]
   }
 ]
