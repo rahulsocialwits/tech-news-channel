@@ -1,5 +1,23 @@
 [
   {
+    "id": "oracle-announces-full-funding-through-2030-for-ai-infrastructure-expansion-2026-12-15",
+    "title": "Oracle Announces Full Funding Through 2030 for AI Infrastructure Expansion",
+    "description": "Oracle confirms it has secured sufficient capital to support its AI build‑out through 2030, underscoring the company’s commitment to cloud‑based AI services.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-15",
+    "readTime": "3 min read",
+    "excerpt": "Oracle confirms it has secured sufficient capital to support its AI build‑out through 2030, underscoring the company’s commitment to cloud‑based AI services.",
+    "page": "articles/oracle-announces-full-funding-through-2030-for-ai-infrastructure-expansion-2026-12-15.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+    ]
+  },
+  {
     "id": "google-messages-adds-smart-inbox-categories-to-help-users-prioritize-conversations-2026-12-15",
     "title": "Google Messages Adds Smart Inbox Categories to Help Users Prioritize Conversations",
     "description": "Google Messages introduces new inbox categories that automatically sort messages into tabs like Primary, Social, and Promotions, aiming to reduce clutter on Android phones.",
@@ -1782,24 +1800,6 @@
     "page": "articles/google-s-pixel-11-pro-xl-hits-record-low-prices-including-1tb-variant-2026-12-09.html",
     "source_urls": [
       "https://9to5google.com/2026/12/08/pixel-11-pro-xl-lowest-price/"
-    ]
-  },
-  {
-    "id": "apple-eyes-robotic-smart-display-to-challenge-google-home-2026-12-09",
-    "title": "Apple Eyes Robotic Smart Display to Challenge Google Home",
-    "description": "Apple plans a silent‑motorized smart display that could rival Google Home by the end of 2027.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-09",
-    "readTime": "3 min read",
-    "excerpt": "Apple plans a silent‑motorized smart display that could rival Google Home by the end of 2027.",
-    "page": "articles/apple-eyes-robotic-smart-display-to-challenge-google-home-2026-12-09.html",
-    "source_urls": [
-      "https://www.androidauthority.com/apple-robot-arm-smart-display-3744157/"
     ]
   }
 ]
