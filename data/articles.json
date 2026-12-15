@@ -1,5 +1,23 @@
 [
   {
+    "id": "kodiak-ai-launches-driverless-big-rigs-on-texas-highways-2026-12-15",
+    "title": "Kodiak AI Launches Driverless Big Rigs on Texas Highways",
+    "description": "Kodiak AI’s autonomous trucks begin commercial operations on U.S. highways, hauling Ikea goods without human operators.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Cloud"
+    ],
+    "feature_image": "",
+    "date": "2026-12-15",
+    "readTime": "3 min read",
+    "excerpt": "Kodiak AI’s autonomous trucks begin commercial operations on U.S. highways, hauling Ikea goods without human operators.",
+    "page": "articles/kodiak-ai-launches-driverless-big-rigs-on-texas-highways-2026-12-15.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+    ]
+  },
+  {
     "id": "nvidia-s-shift-to-ai-landlord-model-raises-questions-for-cloud-providers-2026-12-15",
     "title": "Nvidia’s Shift to AI Landlord Model Raises Questions for Cloud Providers",
     "description": "Nvidia is moving beyond chip sales to supply complete AI systems to regional cloud providers, keeping ownership and tightening controls amid export‑control concerns.",
@@ -1782,24 +1800,6 @@
     "page": "articles/motorola-unveils-signature-27-a-flagship-phone-powered-by-snapdragon-8-elite-extreme-gen-6-2026-12-09.html",
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/gadgets/motorola-launches-signature-27-with-snapdragon-8-elite-extreme-gen-6-in-india/article71794458.ece"
-    ]
-  },
-  {
-    "id": "motorola-s-moto-g-power-2027-battery-powered-beast-for-2027-2026-12-09",
-    "title": "Motorola’s Moto G Power 2027: Battery‑Powered Beast for 2027",
-    "description": "Motorola’s latest Moto G Power 2027 promises a 5000‑mAh battery, a new camera island and 5G support, positioning it as a top budget phone for 2027.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-09",
-    "readTime": "3 min read",
-    "excerpt": "Motorola’s latest Moto G Power 2027 promises a 5000‑mAh battery, a new camera island and 5G support, positioning it as a top budget phone for 2027.",
-    "page": "articles/motorola-s-moto-g-power-2027-battery-powered-beast-for-2027-2026-12-09.html",
-    "source_urls": [
-      "https://www.androidauthority.com/motorola-moto-g-power-2027-certification-3744277/"
     ]
   }
 ]
