@@ -1,5 +1,22 @@
 [
   {
+    "id": "nvidia-halts-ai-chip-shipments-to-china-amid-export-control-debate-2026-12-15",
+    "title": "Nvidia Halts AI Chip Shipments to China Amid Export Control Debate",
+    "description": "Nvidia has paused shipments of several AI chips to China, a move that raises questions about U.S. export controls and the company’s compliance strategy.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-15",
+    "readTime": "3 min read",
+    "excerpt": "Nvidia has paused shipments of several AI chips to China, a move that raises questions about U.S. export controls and the company’s compliance strategy.",
+    "page": "articles/nvidia-halts-ai-chip-shipments-to-china-amid-export-control-debate-2026-12-15.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+    ]
+  },
+  {
     "id": "metlife-confirms-data-breach-after-november-cyberattack-2026-12-15",
     "title": "MetLife Confirms Data Breach After November Cyberattack",
     "description": "MetLife disclosed a data breach that exposed customer information following a cyberattack in November.",
@@ -1781,24 +1798,6 @@
     "source_urls": [
       "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
       "https://indianexpress.com/article/technology/artificial-intelligence/google-expands-gemini-agent-workspace-globally-10998669/"
-    ]
-  },
-  {
-    "id": "amazon-s-bee-eclipse-raises-privacy-concerns-after-four-day-listening-test-2026-12-09",
-    "title": "Amazon’s Bee Eclipse Raises Privacy Concerns After Four-Day Listening Test",
-    "description": "Amazon’s new always‑on device, the Bee Eclipse, was found to record conversations for four days, sparking a debate over privacy and surveillance.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-09",
-    "readTime": "3 min read",
-    "excerpt": "Amazon’s new always‑on device, the Bee Eclipse, was found to record conversations for four days, sparking a debate over privacy and surveillance.",
-    "page": "articles/amazon-s-bee-eclipse-raises-privacy-concerns-after-four-day-listening-test-2026-12-09.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
     ]
   }
 ]
