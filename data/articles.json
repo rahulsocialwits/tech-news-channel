@@ -1,5 +1,23 @@
 [
   {
+    "id": "microsoft-drops-legacy-bios-support-in-windows-11-27h2-shifting-to-uefi-only-boot-2026-12-15",
+    "title": "Microsoft Drops Legacy BIOS Support in Windows 11 27H2, Shifting to UEFI-Only Boot",
+    "description": "Microsoft has announced that Windows 11 27H2 will no longer support legacy BIOS boot, requiring UEFI for modern boot protections.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Software"
+    ],
+    "feature_image": "",
+    "date": "2026-12-15",
+    "readTime": "3 min read",
+    "excerpt": "Microsoft has announced that Windows 11 27H2 will no longer support legacy BIOS boot, requiring UEFI for modern boot protections.",
+    "page": "articles/microsoft-drops-legacy-bios-support-in-windows-11-27h2-shifting-to-uefi-only-boot-2026-12-15.html",
+    "source_urls": [
+      "https://www.tomshardware.com/software/windows/microsoft-removes-1980s-era-legacy-bios-support-in-windows-11-27h2-moving-to-uefi-only-to-support-modern-boot-protections"
+    ]
+  },
+  {
     "id": "shine-fusion-secures-over-300-million-to-accelerate-unconventional-fusion-power-path-2026-12-15",
     "title": "Shine Fusion Secures Over $300 Million to Accelerate Unconventional Fusion Power Path",
     "description": "Shine Fusion raises more than $300 million in a funding round that backs its novel approach to fusion energy, bypassing traditional demonstration plants.",
@@ -1782,24 +1800,6 @@
     "page": "articles/airpods-pro-3-hold-their-ground-at-150-after-black-friday-2026-12-09.html",
     "source_urls": [
       "https://www.wired.com/story/apple-airpods-pro-3-deal-december-2026/"
-    ]
-  },
-  {
-    "id": "how-simple-ipad-settings-can-transform-your-daily-workflow-2026-12-09",
-    "title": "How Simple iPad Settings Can Transform Your Daily Workflow",
-    "description": "Discover quick iPad tweaks that boost productivity, streamline note-taking, and improve overall usability.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-09",
-    "readTime": "3 min read",
-    "excerpt": "Discover quick iPad tweaks that boost productivity, streamline note-taking, and improve overall usability.",
-    "page": "articles/how-simple-ipad-settings-can-transform-your-daily-workflow-2026-12-09.html",
-    "source_urls": [
-      "https://www.engadget.com/2335613/improve-ipad-experience-doing-simple-things/"
     ]
   }
 ]
