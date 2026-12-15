@@ -1,5 +1,23 @@
 [
   {
+    "id": "oracle-quickly-sells-microsoft-s-abandoned-gpus-after-contract-termination-2026-12-15",
+    "title": "Oracle Quickly Sells Microsoft’s Abandoned GPUs After Contract Termination",
+    "description": "Oracle divests surplus GPUs from a terminated Microsoft contract, turning a potential loss into a quick sale.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-15",
+    "readTime": "3 min read",
+    "excerpt": "Oracle divests surplus GPUs from a terminated Microsoft contract, turning a potential loss into a quick sale.",
+    "page": "articles/oracle-quickly-sells-microsoft-s-abandoned-gpus-after-contract-termination-2026-12-15.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"
+    ]
+  },
+  {
     "id": "microsoft-365-outage-hits-europe-as-teams-sharepoint-and-onedrive-go-dark-2026-12-14",
     "title": "Microsoft 365 Outage Hits Europe as Teams, SharePoint and OneDrive Go Dark",
     "description": "A network‑level issue in West Europe has disrupted Microsoft 365 services, prompting Microsoft to investigate the outage affecting Teams, SharePoint, OneDrive and other cloud apps.",
@@ -1782,24 +1800,6 @@
     "page": "articles/niantic-s-new-ai-model-vega-accelerates-real-world-mapping-2026-12-09.html",
     "source_urls": [
       "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
-    ]
-  },
-  {
-    "id": "philips-unveils-quiet-2-in-1-air-purifier-humidifier-to-combat-delhi-s-pollution-spike-2026-12-08",
-    "title": "Philips Unveils Quiet 2‑in‑1 Air Purifier‑Humidifier to Combat Delhi’s Pollution Spike",
-    "description": "Philips launches a compact air purifier that doubles as a humidifier, targeting Delhi’s worsening air quality with low noise and high efficiency.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-08",
-    "readTime": "3 min read",
-    "excerpt": "Philips launches a compact air purifier that doubles as a humidifier, targeting Delhi’s worsening air quality with low noise and high efficiency.",
-    "page": "articles/philips-unveils-quiet-2-in-1-air-purifier-humidifier-to-combat-delhi-s-pollution-spike-2026-12-08.html",
-    "source_urls": [
-      "https://indianexpress.com/article/technology/tech-reviews/philips-2-in-1-air-purifier-humidifier-review-10996614/"
     ]
   }
 ]
