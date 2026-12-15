@@ -1,5 +1,23 @@
 [
   {
+    "id": "android-17-introduces-ai-seal-to-safeguard-personal-ai-data-2026-12-15",
+    "title": "Android 17 Introduces AI Seal to Safeguard Personal AI Data",
+    "description": "Google’s latest Android 17 update adds a hardware‑based AI seal that locks personal AI activity in a secure vault for select users.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-15",
+    "readTime": "3 min read",
+    "excerpt": "Google’s latest Android 17 update adds a hardware‑based AI seal that locks personal AI activity in a secure vault for select users.",
+    "page": "articles/android-17-introduces-ai-seal-to-safeguard-personal-ai-data-2026-12-15.html",
+    "source_urls": [
+      "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/"
+    ]
+  },
+  {
     "id": "nvidia-halts-ai-chip-shipments-to-china-amid-export-control-debate-2026-12-15",
     "title": "Nvidia Halts AI Chip Shipments to China Amid Export Control Debate",
     "description": "Nvidia has paused shipments of several AI chips to China, a move that raises questions about U.S. export controls and the company’s compliance strategy.",
@@ -1779,25 +1797,6 @@
     "page": "articles/agentphone-secures-4-5m-to-give-ai-agents-their-own-phone-numbers-2026-12-09.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
-    ]
-  },
-  {
-    "id": "google-unveils-gemini-minis-tiny-ai-assistants-for-everyday-work-2026-12-09",
-    "title": "Google Unveils Gemini Minis, Tiny AI Assistants for Everyday Work",
-    "description": "Google rolls out Gemini Minis, compact AI helpers designed to streamline tasks across Workspace and other apps.",
-    "category": "Software",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-09",
-    "readTime": "3 min read",
-    "excerpt": "Google rolls out Gemini Minis, compact AI helpers designed to streamline tasks across Workspace and other apps.",
-    "page": "articles/google-unveils-gemini-minis-tiny-ai-assistants-for-everyday-work-2026-12-09.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-      "https://indianexpress.com/article/technology/artificial-intelligence/google-expands-gemini-agent-workspace-globally-10998669/"
     ]
   }
 ]
