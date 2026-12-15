@@ -1,5 +1,23 @@
 [
   {
+    "id": "shine-fusion-secures-over-300-million-to-accelerate-unconventional-fusion-power-path-2026-12-15",
+    "title": "Shine Fusion Secures Over $300 Million to Accelerate Unconventional Fusion Power Path",
+    "description": "Shine Fusion raises more than $300 million in a funding round that backs its novel approach to fusion energy, bypassing traditional demonstration plants.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Cloud"
+    ],
+    "feature_image": "",
+    "date": "2026-12-15",
+    "readTime": "3 min read",
+    "excerpt": "Shine Fusion raises more than $300 million in a funding round that backs its novel approach to fusion energy, bypassing traditional demonstration plants.",
+    "page": "articles/shine-fusion-secures-over-300-million-to-accelerate-unconventional-fusion-power-path-2026-12-15.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/"
+    ]
+  },
+  {
     "id": "robots-learn-to-move-the-next-frontier-in-ai-robotics-2026-12-15",
     "title": "Robots Learn to Move: The Next Frontier in AI Robotics",
     "description": "MIT researchers reveal that robots must practice movement on their own bodies to execute plans reliably, marking a shift from planning to physical execution.",
@@ -1782,23 +1800,6 @@
     "page": "articles/how-simple-ipad-settings-can-transform-your-daily-workflow-2026-12-09.html",
     "source_urls": [
       "https://www.engadget.com/2335613/improve-ipad-experience-doing-simple-things/"
-    ]
-  },
-  {
-    "id": "fusion-startup-realta-hits-heat-milestone-paving-way-for-next-gen-power-plants-2026-12-09",
-    "title": "Fusion Startup Realta Hits Heat Milestone Paving Way for Next‑Gen Power Plants",
-    "description": "Realta Fusion reaches a critical temperature threshold, boosting prospects for commercial fusion energy.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-09",
-    "readTime": "3 min read",
-    "excerpt": "Realta Fusion reaches a critical temperature threshold, boosting prospects for commercial fusion energy.",
-    "page": "articles/fusion-startup-realta-hits-heat-milestone-paving-way-for-next-gen-power-plants-2026-12-09.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/"
     ]
   }
 ]
