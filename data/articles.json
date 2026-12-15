@@ -1,5 +1,23 @@
 [
   {
+    "id": "robots-learn-to-move-the-next-frontier-in-ai-robotics-2026-12-15",
+    "title": "Robots Learn to Move: The Next Frontier in AI Robotics",
+    "description": "MIT researchers reveal that robots must practice movement on their own bodies to execute plans reliably, marking a shift from planning to physical execution.",
+    "category": "Technology",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-15",
+    "readTime": "3 min read",
+    "excerpt": "MIT researchers reveal that robots must practice movement on their own bodies to execute plans reliably, marking a shift from planning to physical execution.",
+    "page": "articles/robots-learn-to-move-the-next-frontier-in-ai-robotics-2026-12-15.html",
+    "source_urls": [
+      "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+    ]
+  },
+  {
     "id": "google-workspace-offers-14-off-dec-2026-promo-codes-2026-12-15",
     "title": "Google Workspace Offers 14% Off Dec 2026 Promo Codes",
     "description": "Google Workspace users can save up to 14% on Starter, Standard and Plus plans with exclusive December 2026 coupons from WIRED.",
@@ -1781,24 +1799,6 @@
     "page": "articles/fusion-startup-realta-hits-heat-milestone-paving-way-for-next-gen-power-plants-2026-12-09.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/"
-    ]
-  },
-  {
-    "id": "oneplus-unveils-pad-go-2r-a-student-focused-tablet-with-built-in-stylus-2026-12-09",
-    "title": "OnePlus Unveils Pad Go 2r: A Student‑Focused Tablet with Built‑In Stylus",
-    "description": "OnePlus launches the Pad Go 2r in India, featuring a 3:2 screen, MediaTek Helio G200 Ultra, 11,000 mAh battery and an in‑box stylus for students.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-09",
-    "readTime": "3 min read",
-    "excerpt": "OnePlus launches the Pad Go 2r in India, featuring a 3:2 screen, MediaTek Helio G200 Ultra, 11,000 mAh battery and an in‑box stylus for students.",
-    "page": "articles/oneplus-unveils-pad-go-2r-a-student-focused-tablet-with-built-in-stylus-2026-12-09.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/gadgets/oneplus-pad-go-2r-launched-in-india-with-in-box-stylus/article71794510.ece"
     ]
   }
 ]
