@@ -1,5 +1,23 @@
 [
   {
+    "id": "intel-s-nova-lake-cpus-unlock-native-ddr5-8000-raising-memory-cost-concerns-2026-12-15",
+    "title": "Intel’s Nova Lake CPUs Unlock Native DDR5‑8000, Raising Memory Cost Concerns",
+    "description": "Intel’s upcoming Nova Lake desktop processors will natively support DDR5‑8000 memory, potentially making RAM more expensive than the flagship CPU.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-15",
+    "readTime": "3 min read",
+    "excerpt": "Intel’s upcoming Nova Lake desktop processors will natively support DDR5‑8000 memory, potentially making RAM more expensive than the flagship CPU.",
+    "page": "articles/intel-s-nova-lake-cpus-unlock-native-ddr5-8000-raising-memory-cost-concerns-2026-12-15.html",
+    "source_urls": [
+      "https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu"
+    ]
+  },
+  {
     "id": "oracle-quickly-sells-microsoft-s-abandoned-gpus-after-contract-termination-2026-12-15",
     "title": "Oracle Quickly Sells Microsoft’s Abandoned GPUs After Contract Termination",
     "description": "Oracle divests surplus GPUs from a terminated Microsoft contract, turning a potential loss into a quick sale.",
@@ -1782,24 +1800,6 @@
     "page": "articles/google-unveils-next-gen-ai-art-interface-to-push-beyond-text-prompts-2026-12-09.html",
     "source_urls": [
       "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/"
-    ]
-  },
-  {
-    "id": "niantic-s-new-ai-model-vega-accelerates-real-world-mapping-2026-12-09",
-    "title": "Niantic’s New AI Model Vega Accelerates Real‑World Mapping",
-    "description": "Niantic Spatial has unveiled Vega, an AI model that converts photos and sensor data into detailed 3D maps faster than previous methods, promising faster navigation for autonomous systems.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-09",
-    "readTime": "3 min read",
-    "excerpt": "Niantic Spatial has unveiled Vega, an AI model that converts photos and sensor data into detailed 3D maps faster than previous methods, promising faster navigation for autonomous systems.",
-    "page": "articles/niantic-s-new-ai-model-vega-accelerates-real-world-mapping-2026-12-09.html",
-    "source_urls": [
-      "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
     ]
   }
 ]
