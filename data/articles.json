@@ -1,5 +1,22 @@
 [
   {
+    "id": "kodak-revives-microfilm-to-shield-corporate-archives-from-cyber-threats-2026-12-15",
+    "title": "Kodak Revives Microfilm to Shield Corporate Archives from Cyber Threats",
+    "description": "Kodak launches a new microfilm service that pairs digital storage with analog backups to protect enterprise records from hacking and data loss.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-15",
+    "readTime": "3 min read",
+    "excerpt": "Kodak launches a new microfilm service that pairs digital storage with analog backups to protect enterprise records from hacking and data loss.",
+    "page": "articles/kodak-revives-microfilm-to-shield-corporate-archives-from-cyber-threats-2026-12-15.html",
+    "source_urls": [
+      "https://www.technewsworld.com/story/kodak-revives-microfilm-to-keep-records-out-of-hackers-reach-180773.html?rss=1"
+    ]
+  },
+  {
     "id": "microsoft-drops-legacy-bios-support-in-windows-11-27h2-shifting-to-uefi-only-boot-2026-12-15",
     "title": "Microsoft Drops Legacy BIOS Support in Windows 11 27H2, Shifting to UEFI-Only Boot",
     "description": "Microsoft has announced that Windows 11 27H2 will no longer support legacy BIOS boot, requiring UEFI for modern boot protections.",
@@ -1782,24 +1799,6 @@
     "page": "articles/microsoft-s-hidden-classroom-how-classic-windows-games-trained-users-for-decades-2026-12-09.html",
     "source_urls": [
       "https://www.tomshardware.com/software/windows/classic-windows-games-like-minesweeper-were-secretly-used-to-train-users-on-its-operating-system-legendary-developer-reveals-task-manager-creator-dave-plummer-explains-how-microsoft-bundled-games-to-showcase-functions-and-stress-test-new-features"
-    ]
-  },
-  {
-    "id": "airpods-pro-3-hold-their-ground-at-150-after-black-friday-2026-12-09",
-    "title": "AirPods Pro 3 Hold Their Ground at $150 After Black Friday",
-    "description": "Apple’s AirPods Pro 3 remain at their lowest price ever, staying at $150 even after Cyber Monday sales have ended.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-09",
-    "readTime": "3 min read",
-    "excerpt": "Apple’s AirPods Pro 3 remain at their lowest price ever, staying at $150 even after Cyber Monday sales have ended.",
-    "page": "articles/airpods-pro-3-hold-their-ground-at-150-after-black-friday-2026-12-09.html",
-    "source_urls": [
-      "https://www.wired.com/story/apple-airpods-pro-3-deal-december-2026/"
     ]
   }
 ]
