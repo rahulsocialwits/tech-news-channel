@@ -1,5 +1,23 @@
 [
   {
+    "id": "perplexity-secures-35b-valuation-in-latest-funding-round-led-by-nvidia-2026-12-15",
+    "title": "Perplexity Secures $35B Valuation in Latest Funding Round Led by Nvidia",
+    "description": "Perplexity AI raises $35 billion valuation with Nvidia’s participation, marking a significant milestone for enterprise AI startups.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "AI"
+    ],
+    "feature_image": "",
+    "date": "2026-12-15",
+    "readTime": "3 min read",
+    "excerpt": "Perplexity AI raises $35 billion valuation with Nvidia’s participation, marking a significant milestone for enterprise AI startups.",
+    "page": "articles/perplexity-secures-35b-valuation-in-latest-funding-round-led-by-nvidia-2026-12-15.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+    ]
+  },
+  {
     "id": "kodiak-ai-launches-driverless-big-rigs-on-texas-highways-2026-12-15",
     "title": "Kodiak AI Launches Driverless Big Rigs on Texas Highways",
     "description": "Kodiak AI’s autonomous trucks begin commercial operations on U.S. highways, hauling Ikea goods without human operators.",
@@ -1782,24 +1800,6 @@
     "page": "articles/lava-unveils-budget-5g-phone-with-multi-agent-ai-in-india-2026-12-09.html",
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/gadgets/lava-launches-bold-n4-5g-with-vayu-ai-and-bold-n4-pro-in-india/article71794617.ece"
-    ]
-  },
-  {
-    "id": "motorola-unveils-signature-27-a-flagship-phone-powered-by-snapdragon-8-elite-extreme-gen-6-2026-12-09",
-    "title": "Motorola Unveils Signature 27, a Flagship Phone Powered by Snapdragon 8 Elite Extreme Gen 6",
-    "description": "Motorola’s new Signature 27 smartphone features a 12,000‑nit display, Agentic AI engine and advanced camera system, launching in India today.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-09",
-    "readTime": "3 min read",
-    "excerpt": "Motorola’s new Signature 27 smartphone features a 12,000‑nit display, Agentic AI engine and advanced camera system, launching in India today.",
-    "page": "articles/motorola-unveils-signature-27-a-flagship-phone-powered-by-snapdragon-8-elite-extreme-gen-6-2026-12-09.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/gadgets/motorola-launches-signature-27-with-snapdragon-8-elite-extreme-gen-6-in-india/article71794458.ece"
     ]
   }
 ]
