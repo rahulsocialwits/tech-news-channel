@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-messages-adds-smart-inbox-categories-to-help-users-prioritize-conversations-2026-12-15",
+    "title": "Google Messages Adds Smart Inbox Categories to Help Users Prioritize Conversations",
+    "description": "Google Messages introduces new inbox categories that automatically sort messages into tabs like Primary, Social, and Promotions, aiming to reduce clutter on Android phones.",
+    "category": "Mobile",
+    "labels": [
+      "Mobile",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-15",
+    "readTime": "3 min read",
+    "excerpt": "Google Messages introduces new inbox categories that automatically sort messages into tabs like Primary, Social, and Promotions, aiming to reduce clutter on Android phones.",
+    "page": "articles/google-messages-adds-smart-inbox-categories-to-help-users-prioritize-conversations-2026-12-15.html",
+    "source_urls": [
+      "https://www.androidauthority.com/google-messages-inbox-categories-apk-teardown-3746405/"
+    ]
+  },
+  {
     "id": "intel-s-nova-lake-cpus-unlock-native-ddr5-8000-raising-memory-cost-concerns-2026-12-15",
     "title": "Intel’s Nova Lake CPUs Unlock Native DDR5‑8000, Raising Memory Cost Concerns",
     "description": "Intel’s upcoming Nova Lake desktop processors will natively support DDR5‑8000 memory, potentially making RAM more expensive than the flagship CPU.",
@@ -1782,24 +1800,6 @@
     "page": "articles/apple-eyes-robotic-smart-display-to-challenge-google-home-2026-12-09.html",
     "source_urls": [
       "https://www.androidauthority.com/apple-robot-arm-smart-display-3744157/"
-    ]
-  },
-  {
-    "id": "google-unveils-next-gen-ai-art-interface-to-push-beyond-text-prompts-2026-12-09",
-    "title": "Google Unveils Next‑Gen AI Art Interface to Push Beyond Text Prompts",
-    "description": "Google launches a new AI art tool that lets users refine images with advanced controls, moving past simple text prompts.",
-    "category": "Software",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-09",
-    "readTime": "3 min read",
-    "excerpt": "Google launches a new AI art tool that lets users refine images with advanced controls, moving past simple text prompts.",
-    "page": "articles/google-unveils-next-gen-ai-art-interface-to-push-beyond-text-prompts-2026-12-09.html",
-    "source_urls": [
-      "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/"
     ]
   }
 ]
