@@ -1,5 +1,23 @@
 [
   {
+    "id": "tesla-secures-eu-approval-to-sell-assisted-driving-software-2026-12-15",
+    "title": "Tesla Secures EU Approval to Sell Assisted Driving Software",
+    "description": "Tesla’s advanced driving system receives European Union approval, paving the way for broader sales across the bloc.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "AI"
+    ],
+    "feature_image": "",
+    "date": "2026-12-15",
+    "readTime": "3 min read",
+    "excerpt": "Tesla’s advanced driving system receives European Union approval, paving the way for broader sales across the bloc.",
+    "page": "articles/tesla-secures-eu-approval-to-sell-assisted-driving-software-2026-12-15.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
+    ]
+  },
+  {
     "id": "android-17-introduces-ai-seal-to-safeguard-personal-ai-data-2026-12-15",
     "title": "Android 17 Introduces AI Seal to Safeguard Personal AI Data",
     "description": "Google’s latest Android 17 update adds a hardware‑based AI seal that locks personal AI activity in a secure vault for select users.",
@@ -1779,24 +1797,6 @@
     "page": "articles/hercules-secures-41m-to-democratize-ai-generated-apps-for-businesses-2026-12-09.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
-    ]
-  },
-  {
-    "id": "agentphone-secures-4-5m-to-give-ai-agents-their-own-phone-numbers-2026-12-09",
-    "title": "AgentPhone Secures $4.5M to Give AI Agents Their Own Phone Numbers",
-    "description": "YC-backed AgentPhone raises $4.5 million to enable AI agents to sign up for phone numbers and communicate across messaging platforms.",
-    "category": "Startups",
-    "labels": [
-      "Startups",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-09",
-    "readTime": "3 min read",
-    "excerpt": "YC-backed AgentPhone raises $4.5 million to enable AI agents to sign up for phone numbers and communicate across messaging platforms.",
-    "page": "articles/agentphone-secures-4-5m-to-give-ai-agents-their-own-phone-numbers-2026-12-09.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
     ]
   }
 ]
