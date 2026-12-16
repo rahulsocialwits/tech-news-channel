@@ -1,5 +1,23 @@
 [
   {
+    "id": "ramp-secures-3-b-to-double-valuation-and-expand-ai-powered-finance-platform-2026-12-16",
+    "title": "Ramp Secures $3 B to Double Valuation and Expand AI‑Powered Finance Platform",
+    "description": "Fintech startup Ramp raises $3 B in a Series E, pushing its valuation to $78 B and fueling expansion of its AI tools and financial operations suite.",
+    "category": "Startups",
+    "labels": [
+      "Startups",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-16",
+    "readTime": "4 min read",
+    "excerpt": "Fintech startup Ramp raises $3 B in a Series E, pushing its valuation to $78 B and fueling expansion of its AI tools and financial operations suite.",
+    "page": "articles/ramp-secures-3-b-to-double-valuation-and-expand-ai-powered-finance-platform-2026-12-16.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+    ]
+  },
+  {
     "id": "adobe-adds-switch-to-disable-generative-ai-features-in-photoshop-and-lightroom-2026-12-16",
     "title": "Adobe Adds Switch to Disable Generative AI Features in Photoshop and Lightroom",
     "description": "Adobe introduces a new setting that lets users turn off generative AI tools like Generative Fill in Photoshop and Lightroom, responding to photographer concerns about authenticity.",
@@ -1781,24 +1799,6 @@
     "page": "articles/spacex-secures-arizona-zoning-for-6-gigawatt-ai-data-center-2026-12-10.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife"
-    ]
-  },
-  {
-    "id": "nvidia-unveils-reflex-2-bringing-low-latency-gaming-to-all-geforce-rtx-gpus-2026-12-10",
-    "title": "Nvidia Unveils Reflex 2, Bringing Low‑Latency Gaming to All GeForce RTX GPUs",
-    "description": "Nvidia’s new Reflex 2 driver reduces input lag across the entire GeForce RTX lineup, enhancing competitive play on both new and older cards.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-10",
-    "readTime": "3 min read",
-    "excerpt": "Nvidia’s new Reflex 2 driver reduces input lag across the entire GeForce RTX lineup, enhancing competitive play on both new and older cards.",
-    "page": "articles/nvidia-unveils-reflex-2-bringing-low-latency-gaming-to-all-geforce-rtx-gpus-2026-12-10.html",
-    "source_urls": [
-      "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWVd3Q0FFTFlhUHZWcmNyb3o1ZlhnWWtCaTYyNktwTGhuOGhqdXdqcV96dHZnRU1ENDhsLXJ3bFJhdTJHM3RVcnVlRmxPbUdCYVhFZzlRZzJHNjNVcXNTZ3ZnMEZ4V2MyNnhtRjNDWjJYOVNpampSVWJwd25zanZRNGxYdw?oc=5"
     ]
   }
 ]
