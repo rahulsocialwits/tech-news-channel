@@ -1,5 +1,23 @@
 [
   {
+    "id": "sk-hynix-plans-3-1-b-japanese-chip-packaging-plant-to-advance-memory-technology-2026-12-16",
+    "title": "SK Hynix Plans $3.1 B Japanese Chip Packaging Plant to Advance Memory Technology",
+    "description": "South Korean memory giant SK Hynix announced a $3.1 billion investment in a new chip‑packaging facility and R&D hub in Japan, aiming to pioneer next‑generation memory packaging.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Semiconductors"
+    ],
+    "feature_image": "",
+    "date": "2026-12-16",
+    "readTime": "3 min read",
+    "excerpt": "South Korean memory giant SK Hynix announced a $3.1 billion investment in a new chip‑packaging facility and R&D hub in Japan, aiming to pioneer next‑generation memory packaging.",
+    "page": "articles/sk-hynix-plans-3-1-b-japanese-chip-packaging-plant-to-advance-memory-technology-2026-12-16.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns"
+    ]
+  },
+  {
     "id": "three-former-sequoia-investors-launch-new-venture-fund-targeting-indian-startups-2026-12-16",
     "title": "Three Former Sequoia Investors Launch New Venture Fund Targeting Indian Startups",
     "description": "A trio of ex-Sequoia partners has raised $335 million to back 20 Indian founders with initial checks between $5M and $30M.",
@@ -1781,24 +1799,6 @@
     "page": "articles/best-buy-unveils-dedicated-gemini-labs-for-google-s-new-ai-powered-hardware-2026-12-10.html",
     "source_urls": [
       "https://9to5google.com/2026/12/09/gemini-lab-best-buy/"
-    ]
-  },
-  {
-    "id": "ppsspp-2-0-revives-classic-psp-experience-with-modern-enhancements-2026-12-10",
-    "title": "PPSSPP 2.0 Revives Classic PSP Experience with Modern Enhancements",
-    "description": "The latest PPSSPP 2.0 update brings a nostalgic PSP interface, improved non‑Snapdragon performance, and new features to the popular emulator.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-10",
-    "readTime": "3 min read",
-    "excerpt": "The latest PPSSPP 2.0 update brings a nostalgic PSP interface, improved non‑Snapdragon performance, and new features to the popular emulator.",
-    "page": "articles/ppsspp-2-0-revives-classic-psp-experience-with-modern-enhancements-2026-12-10.html",
-    "source_urls": [
-      "https://www.androidauthority.com/ppsspp-v2-0-psp-emulator-update-3744987/"
     ]
   }
 ]
