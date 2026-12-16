@@ -1,5 +1,23 @@
 [
   {
+    "id": "superheat-s-ai-server-turns-gpu-heat-into-home-hot-water-2026-12-16",
+    "title": "Superheat’s AI Server Turns GPU Heat Into Home Hot Water",
+    "description": "Superheat’s prototype AI server uses the waste heat from two RTX 4090 GPUs to generate hot water for homes, offering a novel way to recycle computing energy.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-16",
+    "readTime": "3 min read",
+    "excerpt": "Superheat’s prototype AI server uses the waste heat from two RTX 4090 GPUs to generate hot water for homes, offering a novel way to recycle computing energy.",
+    "page": "articles/superheat-s-ai-server-turns-gpu-heat-into-home-hot-water-2026-12-16.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform"
+    ]
+  },
+  {
     "id": "cxl-memory-expansion-moves-from-preview-to-production-at-meta-and-microsoft-2026-12-16",
     "title": "CXL Memory Expansion Moves From Preview to Production at Meta and Microsoft",
     "description": "CXL, the next‑generation memory‑expansion protocol, is now in production at Meta and previewed by Microsoft, while Alibaba Cloud offers limited pooled memory deployments.",
@@ -1779,24 +1797,6 @@
     "page": "articles/missouri-senator-proposes-one-year-moratorium-on-new-ai-data-center-construction-2026-12-10.html",
     "source_urls": [
       "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/"
-    ]
-  },
-  {
-    "id": "microsoft-outlook-outage-disrupts-email-flow-for-users-2026-12-09",
-    "title": "Microsoft Outlook Outage Disrupts Email Flow for Users",
-    "description": "Microsoft Outlook is experiencing a widespread outage that prevents users from sending emails, affecting businesses and personal accounts worldwide.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-09",
-    "readTime": "3 min read",
-    "excerpt": "Microsoft Outlook is experiencing a widespread outage that prevents users from sending emails, affecting businesses and personal accounts worldwide.",
-    "page": "articles/microsoft-outlook-outage-disrupts-email-flow-for-users-2026-12-09.html",
-    "source_urls": [
-      "https://www.androidauthority.com/microsoft-outlook-outage-dec-2026-3744739/"
     ]
   }
 ]
