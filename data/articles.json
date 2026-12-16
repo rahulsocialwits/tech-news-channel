@@ -1,5 +1,22 @@
 [
   {
+    "id": "nasa-s-imap-probe-uncovers-unseen-heliosphere-filament-2026-12-16",
+    "title": "NASA’s IMAP Probe Uncovers Unseen Heliosphere Filament",
+    "description": "NASA’s Interstellar Mapping and Acceleration Probe (IMAP) has detected a previously unseen filamentary structure in the heliosphere, offering new insights into the Sun’s protective bubble.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-16",
+    "readTime": "3 min read",
+    "excerpt": "NASA’s Interstellar Mapping and Acceleration Probe (IMAP) has detected a previously unseen filamentary structure in the heliosphere, offering new insights into the Sun’s protective bubble.",
+    "page": "articles/nasa-s-imap-probe-uncovers-unseen-heliosphere-filament-2026-12-16.html",
+    "source_urls": [
+      "https://www.engadget.com/2347525/nasa-imap-reveals-heliosphere-filament/"
+    ]
+  },
+  {
     "id": "retro-revival-new-handheld-boots-directly-into-snes-cartridges-2026-12-16",
     "title": "Retro Revival: New Handheld Boots Directly Into SNES Cartridges",
     "description": "A handheld console that runs SNES games straight from cartridges, bypassing emulation, has hit the market, offering a fresh take on classic gaming.",
@@ -1780,24 +1797,6 @@
     "page": "articles/nvidia-issues-flood-of-new-warnings-amid-business-challenges-2026-12-10.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
-    ]
-  },
-  {
-    "id": "whatsapp-adds-27-day-status-scheduling-feature-2026-12-10",
-    "title": "WhatsApp Adds 27‑Day Status Scheduling Feature",
-    "description": "WhatsApp will soon let users schedule status updates up to 27 days ahead, expanding its social messaging capabilities.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-10",
-    "readTime": "3 min read",
-    "excerpt": "WhatsApp will soon let users schedule status updates up to 27 days ahead, expanding its social messaging capabilities.",
-    "page": "articles/whatsapp-adds-27-day-status-scheduling-feature-2026-12-10.html",
-    "source_urls": [
-      "https://www.androidauthority.com/whatsapp-status-scheduling-3744816/"
     ]
   }
 ]
