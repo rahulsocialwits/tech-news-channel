@@ -1,5 +1,24 @@
 [
   {
+    "id": "meta-launches-muse-ai-app-in-india-expanding-its-superintelligence-reach-2026-12-16",
+    "title": "Meta Launches Muse AI App in India, Expanding Its Superintelligence Reach",
+    "description": "Meta introduces its Muse AI app to Indian users on iOS, following the removal of the Instinct feature from WhatsApp.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-16",
+    "readTime": "3 min read",
+    "excerpt": "Meta introduces its Muse AI app to Indian users on iOS, following the removal of the Instinct feature from WhatsApp.",
+    "page": "articles/meta-launches-muse-ai-app-in-india-expanding-its-superintelligence-reach-2026-12-16.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "https://www.thehindu.com/sci-tech/technology/metas-muse-ai-comes-to-india-via-app-and-whatsapp/article71821121.ece"
+    ]
+  },
+  {
     "id": "google-opens-gemini-s-computer-use-feature-to-all-mac-users-2026-12-16",
     "title": "Google Opens Gemini’s Computer Use Feature to All Mac Users",
     "description": "Google has made its Gemini AI computer‑use capability available to free Mac users, removing the subscription barrier that previously limited access.",
@@ -1779,24 +1798,6 @@
     "page": "articles/nothing-eyes-ai-powered-wearables-but-stays-a-challenger-2026-12-10.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
-    ]
-  },
-  {
-    "id": "grapheneos-expands-experimental-builds-to-all-pixel-11-models-2026-12-10",
-    "title": "GrapheneOS Expands Experimental Builds to All Pixel 11 Models",
-    "description": "GrapheneOS now offers experimental builds for every Pixel 11 variant, broadening security options for Android users.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-10",
-    "readTime": "3 min read",
-    "excerpt": "GrapheneOS now offers experimental builds for every Pixel 11 variant, broadening security options for Android users.",
-    "page": "articles/grapheneos-expands-experimental-builds-to-all-pixel-11-models-2026-12-10.html",
-    "source_urls": [
-      "https://www.androidauthority.com/grapheneos-experimental-builds-pixel-11-3744837/"
     ]
   }
 ]
