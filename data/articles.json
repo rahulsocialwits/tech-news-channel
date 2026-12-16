@@ -1,5 +1,23 @@
 [
   {
+    "id": "three-former-sequoia-investors-launch-new-venture-fund-targeting-indian-startups-2026-12-16",
+    "title": "Three Former Sequoia Investors Launch New Venture Fund Targeting Indian Startups",
+    "description": "A trio of ex-Sequoia partners has raised $335 million to back 20 Indian founders with initial checks between $5M and $30M.",
+    "category": "Startups",
+    "labels": [
+      "Startups",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-16",
+    "readTime": "3 min read",
+    "excerpt": "A trio of ex-Sequoia partners has raised $335 million to back 20 Indian founders with initial checks between $5M and $30M.",
+    "page": "articles/three-former-sequoia-investors-launch-new-venture-fund-targeting-indian-startups-2026-12-16.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
+    ]
+  },
+  {
     "id": "vanta-s-rapid-growth-hits-a-speed-bump-as-it-slashes-16-of-staff-2026-12-16",
     "title": "Vanta’s Rapid Growth Hits a Speed Bump as It Slashes 16% of Staff",
     "description": "The cybersecurity platform Vanta announced a 16% workforce reduction after doubling headcount, citing sluggish growth and operational challenges.",
@@ -1781,23 +1799,6 @@
     "page": "articles/ppsspp-2-0-revives-classic-psp-experience-with-modern-enhancements-2026-12-10.html",
     "source_urls": [
       "https://www.androidauthority.com/ppsspp-v2-0-psp-emulator-update-3744987/"
-    ]
-  },
-  {
-    "id": "nvidia-cuts-ceo-jensen-huang-s-salary-to-1-for-fiscal-year-2026-12-10",
-    "title": "Nvidia Cuts CEO Jensen Huang’s Salary to $1 for Fiscal Year",
-    "description": "Nvidia announced a symbolic salary reduction for CEO Jensen Huang to $1 through the end of the fiscal year, reflecting a shift in executive compensation strategy.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-10",
-    "readTime": "3 min read",
-    "excerpt": "Nvidia announced a symbolic salary reduction for CEO Jensen Huang to $1 through the end of the fiscal year, reflecting a shift in executive compensation strategy.",
-    "page": "articles/nvidia-cuts-ceo-jensen-huang-s-salary-to-1-for-fiscal-year-2026-12-10.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
     ]
   }
 ]
