@@ -1,5 +1,23 @@
 [
   {
+    "id": "vanta-s-rapid-growth-hits-a-speed-bump-as-it-slashes-16-of-staff-2026-12-16",
+    "title": "Vanta’s Rapid Growth Hits a Speed Bump as It Slashes 16% of Staff",
+    "description": "The cybersecurity platform Vanta announced a 16% workforce reduction after doubling headcount, citing sluggish growth and operational challenges.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-16",
+    "readTime": "3 min read",
+    "excerpt": "The cybersecurity platform Vanta announced a 16% workforce reduction after doubling headcount, citing sluggish growth and operational challenges.",
+    "page": "articles/vanta-s-rapid-growth-hits-a-speed-bump-as-it-slashes-16-of-staff-2026-12-16.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"
+    ]
+  },
+  {
     "id": "top-laptop-deals-of-december-2026-savings-up-to-70-on-premium-models-2026-12-16",
     "title": "Top Laptop Deals of December 2026: Savings Up to 70% on Premium Models",
     "description": "Discover the best laptop bargains this month, including discounted MacBooks and budget Windows machines that cut hundreds off retail prices.",
@@ -1780,24 +1798,6 @@
     "page": "articles/nvidia-cuts-ceo-jensen-huang-s-salary-to-1-for-fiscal-year-2026-12-10.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
-    ]
-  },
-  {
-    "id": "valkai-secures-1-5-b-valuation-after-series-b-funding-2026-12-10",
-    "title": "Valkai Secures $1.5 B Valuation After Series B Funding",
-    "description": "AI‑driven drug discovery startup Valkai raises a Series B round that values the company at $1.5 billion, backed by Sequoia, Index, and a16z.",
-    "category": "Startups",
-    "labels": [
-      "Startups",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-10",
-    "readTime": "3 min read",
-    "excerpt": "AI‑driven drug discovery startup Valkai raises a Series B round that values the company at $1.5 billion, backed by Sequoia, Index, and a16z.",
-    "page": "articles/valkai-secures-1-5-b-valuation-after-series-b-funding-2026-12-10.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
     ]
   }
 ]
