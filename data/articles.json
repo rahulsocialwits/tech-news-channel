@@ -1,5 +1,23 @@
 [
   {
+    "id": "adobe-adds-switch-to-disable-generative-ai-features-in-photoshop-and-lightroom-2026-12-16",
+    "title": "Adobe Adds Switch to Disable Generative AI Features in Photoshop and Lightroom",
+    "description": "Adobe introduces a new setting that lets users turn off generative AI tools like Generative Fill in Photoshop and Lightroom, responding to photographer concerns about authenticity.",
+    "category": "Technology",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-16",
+    "readTime": "3 min read",
+    "excerpt": "Adobe introduces a new setting that lets users turn off generative AI tools like Generative Fill in Photoshop and Lightroom, responding to photographer concerns about authenticity.",
+    "page": "articles/adobe-adds-switch-to-disable-generative-ai-features-in-photoshop-and-lightroom-2026-12-16.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+    ]
+  },
+  {
     "id": "sk-hynix-plans-3-1-b-japanese-chip-packaging-plant-to-advance-memory-technology-2026-12-16",
     "title": "SK Hynix Plans $3.1 B Japanese Chip Packaging Plant to Advance Memory Technology",
     "description": "South Korean memory giant SK Hynix announced a $3.1 billion investment in a new chip‑packaging facility and R&D hub in Japan, aiming to pioneer next‑generation memory packaging.",
@@ -1781,24 +1799,6 @@
     "page": "articles/nvidia-unveils-reflex-2-bringing-low-latency-gaming-to-all-geforce-rtx-gpus-2026-12-10.html",
     "source_urls": [
       "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWVd3Q0FFTFlhUHZWcmNyb3o1ZlhnWWtCaTYyNktwTGhuOGhqdXdqcV96dHZnRU1ENDhsLXJ3bFJhdTJHM3RVcnVlRmxPbUdCYVhFZzlRZzJHNjNVcXNTZ3ZnMEZ4V2MyNnhtRjNDWjJYOVNpampSVWJwd25zanZRNGxYdw?oc=5"
-    ]
-  },
-  {
-    "id": "best-buy-unveils-dedicated-gemini-labs-for-google-s-new-ai-powered-hardware-2026-12-10",
-    "title": "Best Buy Unveils Dedicated Gemini Labs for Google’s New AI‑Powered Hardware",
-    "description": "Best Buy opens in‑store spaces showcasing Google Gemini‑enabled devices, including Pixel phones, Samsung gear, and Googlebook laptops.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-10",
-    "readTime": "3 min read",
-    "excerpt": "Best Buy opens in‑store spaces showcasing Google Gemini‑enabled devices, including Pixel phones, Samsung gear, and Googlebook laptops.",
-    "page": "articles/best-buy-unveils-dedicated-gemini-labs-for-google-s-new-ai-powered-hardware-2026-12-10.html",
-    "source_urls": [
-      "https://9to5google.com/2026/12/09/gemini-lab-best-buy/"
     ]
   }
 ]
