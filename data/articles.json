@@ -1,5 +1,23 @@
 [
   {
+    "id": "retro-revival-new-handheld-boots-directly-into-snes-cartridges-2026-12-16",
+    "title": "Retro Revival: New Handheld Boots Directly Into SNES Cartridges",
+    "description": "A handheld console that runs SNES games straight from cartridges, bypassing emulation, has hit the market, offering a fresh take on classic gaming.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-16",
+    "readTime": "3 min read",
+    "excerpt": "A handheld console that runs SNES games straight from cartridges, bypassing emulation, has hit the market, offering a fresh take on classic gaming.",
+    "page": "articles/retro-revival-new-handheld-boots-directly-into-snes-cartridges-2026-12-16.html",
+    "source_urls": [
+      "https://www.xda-developers.com/handheld-that-boots-straight-into-snes-cartridges-no-rom-library-needed/"
+    ]
+  },
+  {
     "id": "meta-launches-muse-ai-app-in-india-expanding-its-superintelligence-reach-2026-12-16",
     "title": "Meta Launches Muse AI App in India, Expanding Its Superintelligence Reach",
     "description": "Meta introduces its Muse AI app to Indian users on iOS, following the removal of the Instinct feature from WhatsApp.",
@@ -1780,24 +1798,6 @@
     "page": "articles/whatsapp-adds-27-day-status-scheduling-feature-2026-12-10.html",
     "source_urls": [
       "https://www.androidauthority.com/whatsapp-status-scheduling-3744816/"
-    ]
-  },
-  {
-    "id": "nothing-eyes-ai-powered-wearables-but-stays-a-challenger-2026-12-10",
-    "title": "Nothing Eyes AI‑Powered Wearables, but Stays a Challenger",
-    "description": "Nothing founder Carl Pei says the company will not become an AI‑native firm, but aims to accelerate its wearable lineup.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-10",
-    "readTime": "3 min read",
-    "excerpt": "Nothing founder Carl Pei says the company will not become an AI‑native firm, but aims to accelerate its wearable lineup.",
-    "page": "articles/nothing-eyes-ai-powered-wearables-but-stays-a-challenger-2026-12-10.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
     ]
   }
 ]
