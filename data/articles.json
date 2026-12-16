@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-mandates-third-party-ai-agents-to-route-gmail-and-drive-access-through-mcp-servers-2026-12-16",
+    "title": "Google Mandates Third‑Party AI Agents to Route Gmail and Drive Access Through MCP Servers",
+    "description": "Google’s new Workspace AI Tools Addendum forces external AI tools to use its MCP servers for Gmail and Drive, tightening security and control over data access.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "AI"
+    ],
+    "feature_image": "",
+    "date": "2026-12-16",
+    "readTime": "3 min read",
+    "excerpt": "Google’s new Workspace AI Tools Addendum forces external AI tools to use its MCP servers for Gmail and Drive, tightening security and control over data access.",
+    "page": "articles/google-mandates-third-party-ai-agents-to-route-gmail-and-drive-access-through-mcp-servers-2026-12-16.html",
+    "source_urls": [
+      "https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/"
+    ]
+  },
+  {
     "id": "nasa-s-imap-probe-uncovers-unseen-heliosphere-filament-2026-12-16",
     "title": "NASA’s IMAP Probe Uncovers Unseen Heliosphere Filament",
     "description": "NASA’s Interstellar Mapping and Acceleration Probe (IMAP) has detected a previously unseen filamentary structure in the heliosphere, offering new insights into the Sun’s protective bubble.",
@@ -1780,23 +1798,6 @@
     "page": "articles/former-x-product-chief-launches-foil-to-help-companies-differentiate-good-bots-from-bad-2026-12-10.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
-    ]
-  },
-  {
-    "id": "nvidia-issues-flood-of-new-warnings-amid-business-challenges-2026-12-10",
-    "title": "Nvidia Issues Flood of New Warnings Amid Business Challenges",
-    "description": "Nvidia’s latest 10‑Q reveals a cascade of new warnings covering export compliance, China sales, and neocloud issues, signaling growing operational turbulence.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-10",
-    "readTime": "3 min read",
-    "excerpt": "Nvidia’s latest 10‑Q reveals a cascade of new warnings covering export compliance, China sales, and neocloud issues, signaling growing operational turbulence.",
-    "page": "articles/nvidia-issues-flood-of-new-warnings-amid-business-challenges-2026-12-10.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
     ]
   }
 ]
