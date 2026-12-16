@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-unveils-gemini-titanium-a-cybersecurity-ai-that-found-100-critical-vulnerabilities--2026-12-16",
+    "title": "Google Unveils Gemini Titanium, a Cybersecurity AI That Found 100+ Critical Vulnerabilities in 48 Hours",
+    "description": "Google’s new Gemini Titanium AI model scans code and discovers critical security flaws faster than traditional methods, finding over 100 vulnerabilities in just two days.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-16",
+    "readTime": "3 min read",
+    "excerpt": "Google’s new Gemini Titanium AI model scans code and discovers critical security flaws faster than traditional methods, finding over 100 vulnerabilities in just two days.",
+    "page": "articles/google-unveils-gemini-titanium-a-cybersecurity-ai-that-found-100-critical-vulnerabilities--2026-12-16.html",
+    "source_urls": [
+      "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5"
+    ]
+  },
+  {
     "id": "california-police-recover-two-stolen-nvidia-chip-trailers-arrest-two-men-2026-12-16",
     "title": "California Police Recover Two Stolen Nvidia Chip Trailers, Arrest Two Men",
     "description": "California authorities recovered two trailers carrying $200 million in Nvidia chips and arrested two suspects as the investigation continues.",
@@ -1781,24 +1799,6 @@
     "page": "articles/meta-expands-video-editing-app-with-paid-plan-offering-extra-storage-and-higher-ai-limits-2026-12-10.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/"
-    ]
-  },
-  {
-    "id": "google-s-intelligent-eyewear-pushes-ambient-computing-into-everyday-life-2026-12-10",
-    "title": "Google’s Intelligent Eyewear Pushes Ambient Computing Into Everyday Life",
-    "description": "Google’s new Intelligent Eyewear, built with partners like Samsung and Warby Parker, offers a hands‑free interface that blends AR with everyday tasks.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-10",
-    "readTime": "3 min read",
-    "excerpt": "Google’s new Intelligent Eyewear, built with partners like Samsung and Warby Parker, offers a hands‑free interface that blends AR with everyday tasks.",
-    "page": "articles/google-s-intelligent-eyewear-pushes-ambient-computing-into-everyday-life-2026-12-10.html",
-    "source_urls": [
-      "https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
     ]
   }
 ]
