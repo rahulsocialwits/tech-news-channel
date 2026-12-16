@@ -1,5 +1,23 @@
 [
   {
+    "id": "cxl-memory-expansion-moves-from-preview-to-production-at-meta-and-microsoft-2026-12-16",
+    "title": "CXL Memory Expansion Moves From Preview to Production at Meta and Microsoft",
+    "description": "CXL, the next‑generation memory‑expansion protocol, is now in production at Meta and previewed by Microsoft, while Alibaba Cloud offers limited pooled memory deployments.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "CXL"
+    ],
+    "feature_image": "",
+    "date": "2026-12-16",
+    "readTime": "3 min read",
+    "excerpt": "CXL, the next‑generation memory‑expansion protocol, is now in production at Meta and previewed by Microsoft, while Alibaba Cloud offers limited pooled memory deployments.",
+    "page": "articles/cxl-memory-expansion-moves-from-preview-to-production-at-meta-and-microsoft-2026-12-16.html",
+    "source_urls": [
+      "https://www.tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment"
+    ]
+  },
+  {
     "id": "tesla-secures-eu-approval-to-sell-assisted-driving-software-2026-12-15",
     "title": "Tesla Secures EU Approval to Sell Assisted Driving Software",
     "description": "Tesla’s advanced driving system receives European Union approval, paving the way for broader sales across the bloc.",
@@ -1779,24 +1797,6 @@
     "page": "articles/microsoft-outlook-outage-disrupts-email-flow-for-users-2026-12-09.html",
     "source_urls": [
       "https://www.androidauthority.com/microsoft-outlook-outage-dec-2026-3744739/"
-    ]
-  },
-  {
-    "id": "hercules-secures-41m-to-democratize-ai-generated-apps-for-businesses-2026-12-09",
-    "title": "Hercules Secures $41M to Democratize AI‑Generated Apps for Businesses",
-    "description": "Former Fig founder launches Hercules, backed by General Catalyst and a16z, to replace off‑the‑shelf software with custom AI apps.",
-    "category": "Startups",
-    "labels": [
-      "Startups",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-09",
-    "readTime": "3 min read",
-    "excerpt": "Former Fig founder launches Hercules, backed by General Catalyst and a16z, to replace off‑the‑shelf software with custom AI apps.",
-    "page": "articles/hercules-secures-41m-to-democratize-ai-generated-apps-for-businesses-2026-12-09.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
     ]
   }
 ]
