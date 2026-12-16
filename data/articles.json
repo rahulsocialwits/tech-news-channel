@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-opens-gemini-s-computer-use-feature-to-all-mac-users-2026-12-16",
+    "title": "Google Opens Gemini’s Computer Use Feature to All Mac Users",
+    "description": "Google has made its Gemini AI computer‑use capability available to free Mac users, removing the subscription barrier that previously limited access.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-16",
+    "readTime": "3 min read",
+    "excerpt": "Google has made its Gemini AI computer‑use capability available to free Mac users, removing the subscription barrier that previously limited access.",
+    "page": "articles/google-opens-gemini-s-computer-use-feature-to-all-mac-users-2026-12-16.html",
+    "source_urls": [
+      "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/"
+    ]
+  },
+  {
     "id": "superheat-s-ai-server-turns-gpu-heat-into-home-hot-water-2026-12-16",
     "title": "Superheat’s AI Server Turns GPU Heat Into Home Hot Water",
     "description": "Superheat’s prototype AI server uses the waste heat from two RTX 4090 GPUs to generate hot water for homes, offering a novel way to recycle computing energy.",
@@ -1779,24 +1797,6 @@
     "page": "articles/grapheneos-expands-experimental-builds-to-all-pixel-11-models-2026-12-10.html",
     "source_urls": [
       "https://www.androidauthority.com/grapheneos-experimental-builds-pixel-11-3744837/"
-    ]
-  },
-  {
-    "id": "missouri-senator-proposes-one-year-moratorium-on-new-ai-data-center-construction-2026-12-10",
-    "title": "Missouri Senator Proposes One‑Year Moratorium on New AI Data Center Construction",
-    "description": "A Missouri senator has introduced a federal bill that would pause the building of new AI data centers for twelve months, marking the first Republican‑led effort to curb data center expansion.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-10",
-    "readTime": "3 min read",
-    "excerpt": "A Missouri senator has introduced a federal bill that would pause the building of new AI data centers for twelve months, marking the first Republican‑led effort to curb data center expansion.",
-    "page": "articles/missouri-senator-proposes-one-year-moratorium-on-new-ai-data-center-construction-2026-12-10.html",
-    "source_urls": [
-      "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/"
     ]
   }
 ]
