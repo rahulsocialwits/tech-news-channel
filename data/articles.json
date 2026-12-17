@@ -1,5 +1,23 @@
 [
   {
+    "id": "ribbit-capital-launches-three-500-million-funds-to-fuel-fintech-innovation-2026-12-17",
+    "title": "Ribbit Capital Launches Three $500 Million Funds to Fuel Fintech Innovation",
+    "description": "Fintech VC Ribbit Capital has unveiled three new investment vehicles, each targeting $500 million to support startups across payments, banking, and regulatory technology.",
+    "category": "Startups",
+    "labels": [
+      "Startups",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-17",
+    "readTime": "3 min read",
+    "excerpt": "Fintech VC Ribbit Capital has unveiled three new investment vehicles, each targeting $500 million to support startups across payments, banking, and regulatory technology.",
+    "page": "articles/ribbit-capital-launches-three-500-million-funds-to-fuel-fintech-innovation-2026-12-17.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
+    ]
+  },
+  {
     "id": "escan-releases-automated-mitigation-for-escalating-nemesiis-attacks-2026-12-17",
     "title": "eScan Releases Automated Mitigation for Escalating NemesIIS Attacks",
     "description": "eScan’s latest update blocks the high‑severity NemesIIS vulnerability (CVE‑2026‑142748) across Windows Server 2012 and newer, protecting critical IIS deployments worldwide.",
@@ -1782,24 +1800,6 @@
     "page": "articles/cheq-integrates-real-world-payments-into-chatgpt-and-claude-2026-12-11.html",
     "source_urls": [
       "https://indiatechnologynews.in/cheq-brings-financial-transactions-to-chatgpt-and-claude-ushering-in-a-new-era-of-ai-led-credit-management/"
-    ]
-  },
-  {
-    "id": "google-play-moves-biometric-purchase-verification-to-default-on-android-2026-12-11",
-    "title": "Google Play Moves Biometric Purchase Verification to Default on Android",
-    "description": "Google Play will soon require biometric verification for all purchases, enhancing security and streamlining the checkout process for Android users.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-11",
-    "readTime": "3 min read",
-    "excerpt": "Google Play will soon require biometric verification for all purchases, enhancing security and streamlining the checkout process for Android users.",
-    "page": "articles/google-play-moves-biometric-purchase-verification-to-default-on-android-2026-12-11.html",
-    "source_urls": [
-      "https://www.androidauthority.com/google-play-store-biometric-purchase-verification-3745519/"
     ]
   }
 ]
