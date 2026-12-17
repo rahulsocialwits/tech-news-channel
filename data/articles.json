@@ -1,5 +1,23 @@
 [
   {
+    "id": "apple-s-vision-pro-is-vanishing-from-stores-leaving-only-three-shelves-2026-12-17",
+    "title": "Apple’s Vision Pro Is Vanishing From Stores, Leaving Only Three Shelves",
+    "description": "Apple’s Vision Pro headset is disappearing from retail shelves, with only three of 269 stores still stocking the device, according to TechCrunch.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-17",
+    "readTime": "3 min read",
+    "excerpt": "Apple’s Vision Pro headset is disappearing from retail shelves, with only three of 269 stores still stocking the device, according to TechCrunch.",
+    "page": "articles/apple-s-vision-pro-is-vanishing-from-stores-leaving-only-three-shelves-2026-12-17.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
+    ]
+  },
+  {
     "id": "lg-tv-firmware-reveals-review-site-bias-prompting-calls-for-transparency-2026-12-17",
     "title": "LG TV Firmware Reveals Review‑Site Bias, Prompting Calls for Transparency",
     "description": "LG’s latest firmware update shows a hidden tweak favoring RTINGS reviews, sparking debate over how manufacturers calibrate displays for critics.",
@@ -1781,24 +1799,6 @@
     "page": "articles/instinct-expands-reach-with-ai-agent-in-google-messages-via-rcs-2026-12-10.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
-    ]
-  },
-  {
-    "id": "google-expands-shopping-protocol-to-enable-in-app-purchases-on-youtube-2026-12-10",
-    "title": "Google Expands Shopping Protocol to Enable In‑App Purchases on YouTube",
-    "description": "Google’s new shopping protocol lets users buy products directly from YouTube ads on mobile and TV, streamlining the checkout flow for advertisers and shoppers.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-10",
-    "readTime": "3 min read",
-    "excerpt": "Google’s new shopping protocol lets users buy products directly from YouTube ads on mobile and TV, streamlining the checkout flow for advertisers and shoppers.",
-    "page": "articles/google-expands-shopping-protocol-to-enable-in-app-purchases-on-youtube-2026-12-10.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/"
     ]
   }
 ]
