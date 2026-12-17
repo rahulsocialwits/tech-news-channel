@@ -1,5 +1,23 @@
 [
   {
+    "id": "meta-s-muse-expands-creative-toolkit-to-include-images-and-video-2026-12-17",
+    "title": "Meta’s Muse Expands Creative Toolkit to Include Images and Video",
+    "description": "Meta’s Muse agent now lets users generate images and videos, broadening its AI assistant capabilities across social media apps.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-17",
+    "readTime": "3 min read",
+    "excerpt": "Meta’s Muse agent now lets users generate images and videos, broadening its AI assistant capabilities across social media apps.",
+    "page": "articles/meta-s-muse-expands-creative-toolkit-to-include-images-and-video-2026-12-17.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+    ]
+  },
+  {
     "id": "higgsfield-accelerates-ai-video-market-with-rapid-growth-2026-12-17",
     "title": "Higgsfield Accelerates AI Video Market with Rapid Growth",
     "description": "AI video startup Higgsfield reports swift expansion, leveraging advanced generative models to outpace competitors.",
@@ -1782,24 +1800,6 @@
     "page": "articles/prime-minute-secures-24-5-million-to-deploy-autonomous-water-dropping-for-wildfire-suppres-2026-12-11.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
-    ]
-  },
-  {
-    "id": "android-17-qpr3-beta-5-1-rolls-out-to-pixel-with-stability-fixes-2026-12-11",
-    "title": "Android 17 QPR3 Beta 5.1 Rolls Out to Pixel with Stability Fixes",
-    "description": "Google releases Android 17 QPR3 Beta 5.1 for Pixel devices, focusing on stability improvements and bug fixes.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-11",
-    "readTime": "3 min read",
-    "excerpt": "Google releases Android 17 QPR3 Beta 5.1 for Pixel devices, focusing on stability improvements and bug fixes.",
-    "page": "articles/android-17-qpr3-beta-5-1-rolls-out-to-pixel-with-stability-fixes-2026-12-11.html",
-    "source_urls": [
-      "https://www.androidauthority.com/android-17-qpr3-beta-5-1-3745467/"
     ]
   }
 ]
