@@ -1,5 +1,23 @@
 [
   {
+    "id": "microsoft-s-rust-based-xbox-pc-app-slashes-startup-time-by-nearly-80-2026-12-17",
+    "title": "Microsoft’s Rust‑Based Xbox PC App Slashes Startup Time by Nearly 80%",
+    "description": "Microsoft’s new Xbox app, built in Rust, cuts launch times by almost 80% compared to the previous version, boosting PC gaming performance.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-17",
+    "readTime": "3 min read",
+    "excerpt": "Microsoft’s new Xbox app, built in Rust, cuts launch times by almost 80% compared to the previous version, boosting PC gaming performance.",
+    "page": "articles/microsoft-s-rust-based-xbox-pc-app-slashes-startup-time-by-nearly-80-2026-12-17.html",
+    "source_urls": [
+      "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/"
+    ]
+  },
+  {
     "id": "crux-secures-100-million-series-c-to-power-energy-financing-for-ai-expansion-2026-12-17",
     "title": "Crux Secures $100 Million Series C to Power Energy Financing for AI Expansion",
     "description": "Energy‑finance platform Crux raises $100 million in Series C to support the growing electricity demand of AI infrastructure.",
@@ -1782,24 +1800,6 @@
     "page": "articles/aura-frames-hit-holiday-sale-offering-smart-photo-displays-at-a-steal-2026-12-11.html",
     "source_urls": [
       "https://www.wired.com/story/aura-frames-holiday-sale-12-2026/"
-    ]
-  },
-  {
-    "id": "galaxy-watch-7-now-works-with-iphone-a-free-open-source-solution-2026-12-11",
-    "title": "Galaxy Watch 7 Now Works with iPhone—A Free, Open‑Source Solution",
-    "description": "A new open‑source app lets Galaxy Watch 7 users pair their smartwatch with an iPhone, breaking the Android‑only barrier.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-11",
-    "readTime": "3 min read",
-    "excerpt": "A new open‑source app lets Galaxy Watch 7 users pair their smartwatch with an iPhone, breaking the Android‑only barrier.",
-    "page": "articles/galaxy-watch-7-now-works-with-iphone-a-free-open-source-solution-2026-12-11.html",
-    "source_urls": [
-      "https://www.androidauthority.com/galaxy-watch-iphone-support-3745594/"
     ]
   }
 ]
