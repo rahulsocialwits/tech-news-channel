@@ -1,5 +1,23 @@
 [
   {
+    "id": "openai-unveils-skydive-voice-controlled-chatgpt-for-mac-applications-2026-12-17",
+    "title": "OpenAI Unveils Skydive: Voice‑Controlled ChatGPT for Mac Applications",
+    "description": "OpenAI’s new Skydive feature lets Mac users command ChatGPT to act across apps via voice, starting at $100/month for individuals.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-17",
+    "readTime": "3 min read",
+    "excerpt": "OpenAI’s new Skydive feature lets Mac users command ChatGPT to act across apps via voice, starting at $100/month for individuals.",
+    "page": "articles/openai-unveils-skydive-voice-controlled-chatgpt-for-mac-applications-2026-12-17.html",
+    "source_urls": [
+      "https://www.technewsworld.com/story/openai-advances-voice-ux-computing-with-debut-of-skydive-180776.html?rss=1"
+    ]
+  },
+  {
     "id": "apple-s-vision-pro-is-vanishing-from-stores-leaving-only-three-shelves-2026-12-17",
     "title": "Apple’s Vision Pro Is Vanishing From Stores, Leaving Only Three Shelves",
     "description": "Apple’s Vision Pro headset is disappearing from retail shelves, with only three of 269 stores still stocking the device, according to TechCrunch.",
@@ -1781,24 +1799,6 @@
     "page": "articles/cloudflare-to-pull-1-1-1-1-dns-resolver-from-belgium-amid-streaming-dispute-2026-12-11.html",
     "source_urls": [
       "https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization"
-    ]
-  },
-  {
-    "id": "instinct-expands-reach-with-ai-agent-in-google-messages-via-rcs-2026-12-10",
-    "title": "Instinct Expands Reach with AI Agent in Google Messages via RCS",
-    "description": "Instinct’s AI assistant now works directly in Google Messages, letting users chat through RCS without a separate app.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-10",
-    "readTime": "3 min read",
-    "excerpt": "Instinct’s AI assistant now works directly in Google Messages, letting users chat through RCS without a separate app.",
-    "page": "articles/instinct-expands-reach-with-ai-agent-in-google-messages-via-rcs-2026-12-10.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
     ]
   }
 ]
