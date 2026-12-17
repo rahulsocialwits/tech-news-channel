@@ -1,5 +1,23 @@
 [
   {
+    "id": "ai-driven-cyberattacks-surge-alarm-cisos-worldwide-2026-12-17",
+    "title": "AI‑Driven Cyberattacks Surge, Alarm CISOs Worldwide",
+    "description": "CISOs face a new wave of AI‑powered cyberattacks that outpace traditional defenses, prompting urgent calls for stronger security measures.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-17",
+    "readTime": "3 min read",
+    "excerpt": "CISOs face a new wave of AI‑powered cyberattacks that outpace traditional defenses, prompting urgent calls for stronger security measures.",
+    "page": "articles/ai-driven-cyberattacks-surge-alarm-cisos-worldwide-2026-12-17.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/"
+    ]
+  },
+  {
     "id": "ribbit-capital-launches-three-500-million-funds-to-fuel-fintech-innovation-2026-12-17",
     "title": "Ribbit Capital Launches Three $500 Million Funds to Fuel Fintech Innovation",
     "description": "Fintech VC Ribbit Capital has unveiled three new investment vehicles, each targeting $500 million to support startups across payments, banking, and regulatory technology.",
@@ -1782,24 +1800,6 @@
     "page": "articles/gamesir-super-nova-wireless-controller-hits-39-99-after-20-discount-2026-12-11.html",
     "source_urls": [
       "https://www.tomshardware.com/peripherals/controllers-gamepads/save-20-percent-on-this-gamesir-super-nova-wireless-controller-for-your-pc-and-switch-2-now-under-usd40-limited-time-deal-nets-you-a-gamepad-with-hall-effect-sticks-charging-dock-and-a-customizable-layout"
-    ]
-  },
-  {
-    "id": "cheq-integrates-real-world-payments-into-chatgpt-and-claude-2026-12-11",
-    "title": "CheQ Integrates Real‑World Payments into ChatGPT and Claude",
-    "description": "CheQ expands AI assistants with direct credit‑card payment and bill‑management features, enabling users to transact through chat.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-11",
-    "readTime": "3 min read",
-    "excerpt": "CheQ expands AI assistants with direct credit‑card payment and bill‑management features, enabling users to transact through chat.",
-    "page": "articles/cheq-integrates-real-world-payments-into-chatgpt-and-claude-2026-12-11.html",
-    "source_urls": [
-      "https://indiatechnologynews.in/cheq-brings-financial-transactions-to-chatgpt-and-claude-ushering-in-a-new-era-of-ai-led-credit-management/"
     ]
   }
 ]
