@@ -1,5 +1,23 @@
 [
   {
+    "id": "former-ai-researchers-claim-openai-and-anthropic-prioritized-competition-over-safety-2026-12-17",
+    "title": "Former AI Researchers Claim OpenAI and Anthropic Prioritized Competition Over Safety",
+    "description": "Ex‑researchers allege that OpenAI and Anthropic lowered safety standards to stay ahead in the AI race.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-17",
+    "readTime": "3 min read",
+    "excerpt": "Ex‑researchers allege that OpenAI and Anthropic lowered safety standards to stay ahead in the AI race.",
+    "page": "articles/former-ai-researchers-claim-openai-and-anthropic-prioritized-competition-over-safety-2026-12-17.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    ]
+  },
+  {
     "id": "hygon-unveils-290-billion-transistor-ai-accelerator-promising-70-of-nvidia-gb300-performan-2026-12-17",
     "title": "Hygon Unveils 290‑Billion‑Transistor AI Accelerator Promising 70% of Nvidia GB300 Performance",
     "description": "Hygon’s new DCU‑4G AI accelerator reaches 60‑70% of Nvidia GB300 performance while consuming 3,000W, according to Tom’s Hardware.",
@@ -1782,24 +1800,6 @@
     "page": "articles/yaber-l3-projector-launches-with-1-200-lumen-brightness-and-built-in-tv-channels-2026-12-11.html",
     "source_urls": [
       "https://www.androidauthority.com/yaber-l3-projector-launch-3745499/"
-    ]
-  },
-  {
-    "id": "google-s-latest-android-update-boosts-performance-and-security-with-background-ram-retenti-2026-12-11",
-    "title": "Google’s Latest Android Update Boosts Performance and Security with Background RAM Retention",
-    "description": "Google’s newest Android OS update introduces background RAM retention, memory‑safe code, and seamless media conversion to deliver faster, more efficient smartphones.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-11",
-    "readTime": "3 min read",
-    "excerpt": "Google’s newest Android OS update introduces background RAM retention, memory‑safe code, and seamless media conversion to deliver faster, more efficient smartphones.",
-    "page": "articles/google-s-latest-android-update-boosts-performance-and-security-with-background-ram-retenti-2026-12-11.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/how-androids-newest-os-update-can-change-your-smartphone/article71803103.ece"
     ]
   }
 ]
