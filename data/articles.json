@@ -1,5 +1,23 @@
 [
   {
+    "id": "meta-unveils-muse-voice-model-for-developers-expanding-voice-interaction-capabilities-2026-12-17",
+    "title": "Meta Unveils Muse Voice Model for Developers, Expanding Voice Interaction Capabilities",
+    "description": "Meta releases the Muse voice model to developers, enabling richer voice interactions in apps and services.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-17",
+    "readTime": "3 min read",
+    "excerpt": "Meta releases the Muse voice model to developers, enabling richer voice interactions in apps and services.",
+    "page": "articles/meta-unveils-muse-voice-model-for-developers-expanding-voice-interaction-capabilities-2026-12-17.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+    ]
+  },
+  {
     "id": "pool-launches-sign-in-with-photos-to-let-apps-access-only-what-users-share-2026-12-17",
     "title": "Pool Launches ‘Sign in with Photos’ to Let Apps Access Only What Users Share",
     "description": "Pool’s new developer tool lets users share selected photos with apps without exposing their entire library.",
@@ -1782,24 +1800,6 @@
     "page": "articles/linux-media-player-brings-native-dolby-vision-and-hdr10-to-4k-pcs-2026-12-11.html",
     "source_urls": [
       "https://www.tomshardware.com/software/linux/linux-based-media-player-brings-native-dolby-vision-and-hdr10-to-pcs-for-4k-viewing-supports-nvidia-amd-and-intel-graphics-also-supports-3d-playback-and-lossless-audio-pass-through"
-    ]
-  },
-  {
-    "id": "discord-s-rust-rewrite-promises-10-x-less-resource-use-for-gamers-2026-12-11",
-    "title": "Discord’s Rust Rewrite Promises 10‑X Less Resource Use for Gamers",
-    "description": "Discord is launching a Rust‑based core that could cut CPU and RAM usage by up to ten times, according to early access data for Nitro members.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-11",
-    "readTime": "3 min read",
-    "excerpt": "Discord is launching a Rust‑based core that could cut CPU and RAM usage by up to ten times, according to early access data for Nitro members.",
-    "page": "articles/discord-s-rust-rewrite-promises-10-x-less-resource-use-for-gamers-2026-12-11.html",
-    "source_urls": [
-      "https://www.tomshardware.com/software/applications/discord-rebuilt-using-rust-to-reduce-impact-on-pc-resources-and-gaming-performance-early-access-program-up-to-10x-less-resource-intensive-using-less-ram-and-cpu"
     ]
   }
 ]
