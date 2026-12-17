@@ -1,5 +1,23 @@
 [
   {
+    "id": "higgsfield-accelerates-ai-video-market-with-rapid-growth-2026-12-17",
+    "title": "Higgsfield Accelerates AI Video Market with Rapid Growth",
+    "description": "AI video startup Higgsfield reports swift expansion, leveraging advanced generative models to outpace competitors.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-17",
+    "readTime": "3 min read",
+    "excerpt": "AI video startup Higgsfield reports swift expansion, leveraging advanced generative models to outpace competitors.",
+    "page": "articles/higgsfield-accelerates-ai-video-market-with-rapid-growth-2026-12-17.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+    ]
+  },
+  {
     "id": "gemini-agent-expands-free-availability-to-four-countries-2026-12-17",
     "title": "Gemini Agent Expands Free Availability to Four Countries",
     "description": "Google’s Gemini Agent is now freely accessible in Australia, Canada, South Korea and the United States, marking a significant rollout milestone.",
@@ -1782,23 +1800,6 @@
     "page": "articles/android-17-qpr3-beta-5-1-rolls-out-to-pixel-with-stability-fixes-2026-12-11.html",
     "source_urls": [
       "https://www.androidauthority.com/android-17-qpr3-beta-5-1-3745467/"
-    ]
-  },
-  {
-    "id": "north-korean-hackers-leave-keylogger-database-exposed-on-github-2026-12-11",
-    "title": "North Korean Hackers Leave Keylogger Database Exposed on GitHub",
-    "description": "Security researchers uncover a keylogger database left open by a sophisticated North Korean operation, exposing how the fake job interview scam worked.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-11",
-    "readTime": "3 min read",
-    "excerpt": "Security researchers uncover a keylogger database left open by a sophisticated North Korean operation, exposing how the fake job interview scam worked.",
-    "page": "articles/north-korean-hackers-leave-keylogger-database-exposed-on-github-2026-12-11.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/cyber-security/north-korean-fake-job-interview-hackers-leave-keylogger-database-open-security-researchers-discover-github-containing-source-code-revealing-how-operation-worked"
     ]
   }
 ]
