@@ -1,5 +1,23 @@
 [
   {
+    "id": "toronto-imposes-one-year-moratorium-on-large-ai-data-centers-2026-12-17",
+    "title": "Toronto Imposes One‑Year Moratorium on Large AI Data Centers",
+    "description": "Toronto council votes to pause construction of AI data centers over 54,000 sq ft amid concerns about power use and noise.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-17",
+    "readTime": "3 min read",
+    "excerpt": "Toronto council votes to pause construction of AI data centers over 54,000 sq ft amid concerns about power use and noise.",
+    "page": "articles/toronto-imposes-one-year-moratorium-on-large-ai-data-centers-2026-12-17.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium"
+    ]
+  },
+  {
     "id": "intel-s-core-ultra-7-4850k-outperforms-flagship-270k-plus-in-leaked-multi-core-benchmarks-2026-12-17",
     "title": "Intel’s Core Ultra 7 4850K Outperforms Flagship 270K Plus in Leaked Multi‑Core Benchmarks",
     "description": "Leaked tests show Intel’s new Core Ultra 7 4850K beating the 270K Plus by 10% on multi‑core workloads, while an early Core Ultra 5 4650KF sample lags behind.",
@@ -1781,24 +1799,6 @@
     "page": "articles/microsoft-urges-immediate-patch-for-critical-server-vulnerability-under-active-attack-2026-12-11.html",
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/microsoft-issues-emergency-fix-for-critical-flaw-under-active-attack/article71802617.ece"
-    ]
-  },
-  {
-    "id": "google-rolls-out-android-17-qpr3-beta-5-1-to-pixel-devices-2026-12-11",
-    "title": "Google Rolls Out Android 17 QPR3 Beta 5.1 to Pixel Devices",
-    "description": "Google has released the latest Android 17 QPR3 Beta 5.1 patch for Pixel phones, adding new features and security updates.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-11",
-    "readTime": "3 min read",
-    "excerpt": "Google has released the latest Android 17 QPR3 Beta 5.1 patch for Pixel phones, adding new features and security updates.",
-    "page": "articles/google-rolls-out-android-17-qpr3-beta-5-1-to-pixel-devices-2026-12-11.html",
-    "source_urls": [
-      "https://9to5google.com/2026/12/10/android-17-qpr3-beta-5-1-pixel/"
     ]
   }
 ]
