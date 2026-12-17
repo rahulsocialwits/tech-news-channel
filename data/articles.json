@@ -1,5 +1,23 @@
 [
   {
+    "id": "escan-releases-automated-mitigation-for-escalating-nemesiis-attacks-2026-12-17",
+    "title": "eScan Releases Automated Mitigation for Escalating NemesIIS Attacks",
+    "description": "eScan’s latest update blocks the high‑severity NemesIIS vulnerability (CVE‑2026‑142748) across Windows Server 2012 and newer, protecting critical IIS deployments worldwide.",
+    "category": "Cybersecurity",
+    "labels": [
+      "Cybersecurity",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-17",
+    "readTime": "3 min read",
+    "excerpt": "eScan’s latest update blocks the high‑severity NemesIIS vulnerability (CVE‑2026‑142748) across Windows Server 2012 and newer, protecting critical IIS deployments worldwide.",
+    "page": "articles/escan-releases-automated-mitigation-for-escalating-nemesiis-attacks-2026-12-17.html",
+    "source_urls": [
+      "https://indiatechnologynews.in/escan-deploys-automated-iis-mitigation-as-nemesiis-attacks-escalate-worldwide/"
+    ]
+  },
+  {
     "id": "former-ai-researchers-claim-openai-and-anthropic-prioritized-competition-over-safety-2026-12-17",
     "title": "Former AI Researchers Claim OpenAI and Anthropic Prioritized Competition Over Safety",
     "description": "Ex‑researchers allege that OpenAI and Anthropic lowered safety standards to stay ahead in the AI race.",
@@ -1782,24 +1800,6 @@
     "page": "articles/google-play-moves-biometric-purchase-verification-to-default-on-android-2026-12-11.html",
     "source_urls": [
       "https://www.androidauthority.com/google-play-store-biometric-purchase-verification-3745519/"
-    ]
-  },
-  {
-    "id": "yaber-l3-projector-launches-with-1-200-lumen-brightness-and-built-in-tv-channels-2026-12-11",
-    "title": "Yaber L3 Projector Launches with 1,200‑Lumen Brightness and Built‑In TV Channels",
-    "description": "Yaber unveils its L3 projector featuring 1,200 ISO lumens, JBL audio, and a custom VIDAA OS that streams over a thousand free TV channels.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-11",
-    "readTime": "3 min read",
-    "excerpt": "Yaber unveils its L3 projector featuring 1,200 ISO lumens, JBL audio, and a custom VIDAA OS that streams over a thousand free TV channels.",
-    "page": "articles/yaber-l3-projector-launches-with-1-200-lumen-brightness-and-built-in-tv-channels-2026-12-11.html",
-    "source_urls": [
-      "https://www.androidauthority.com/yaber-l3-projector-launch-3745499/"
     ]
   }
 ]
