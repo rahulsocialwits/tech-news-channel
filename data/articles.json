@@ -1,5 +1,23 @@
 [
   {
+    "id": "gemini-agent-expands-free-availability-to-four-countries-2026-12-17",
+    "title": "Gemini Agent Expands Free Availability to Four Countries",
+    "description": "Google’s Gemini Agent is now freely accessible in Australia, Canada, South Korea and the United States, marking a significant rollout milestone.",
+    "category": "Software",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-17",
+    "readTime": "3 min read",
+    "excerpt": "Google’s Gemini Agent is now freely accessible in Australia, Canada, South Korea and the United States, marking a significant rollout milestone.",
+    "page": "articles/gemini-agent-expands-free-availability-to-four-countries-2026-12-17.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/16/gemini-agent-rollout/"
+    ]
+  },
+  {
     "id": "toronto-imposes-one-year-moratorium-on-large-ai-data-centers-2026-12-17",
     "title": "Toronto Imposes One‑Year Moratorium on Large AI Data Centers",
     "description": "Toronto council votes to pause construction of AI data centers over 54,000 sq ft amid concerns about power use and noise.",
@@ -1781,24 +1799,6 @@
     "page": "articles/north-korean-hackers-leave-keylogger-database-exposed-on-github-2026-12-11.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/cyber-security/north-korean-fake-job-interview-hackers-leave-keylogger-database-open-security-researchers-discover-github-containing-source-code-revealing-how-operation-worked"
-    ]
-  },
-  {
-    "id": "microsoft-urges-immediate-patch-for-critical-server-vulnerability-under-active-attack-2026-12-11",
-    "title": "Microsoft Urges Immediate Patch for Critical Server Vulnerability Under Active Attack",
-    "description": "Microsoft has released an emergency fix for a critical flaw affecting internet‑exposed servers and business‑critical applications, urging rapid deployment.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-11",
-    "readTime": "3 min read",
-    "excerpt": "Microsoft has released an emergency fix for a critical flaw affecting internet‑exposed servers and business‑critical applications, urging rapid deployment.",
-    "page": "articles/microsoft-urges-immediate-patch-for-critical-server-vulnerability-under-active-attack-2026-12-11.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/microsoft-issues-emergency-fix-for-critical-flaw-under-active-attack/article71802617.ece"
     ]
   }
 ]
