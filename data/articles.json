@@ -1,5 +1,23 @@
 [
   {
+    "id": "lg-tv-firmware-reveals-review-site-bias-prompting-calls-for-transparency-2026-12-17",
+    "title": "LG TV Firmware Reveals Review‑Site Bias, Prompting Calls for Transparency",
+    "description": "LG’s latest firmware update shows a hidden tweak favoring RTINGS reviews, sparking debate over how manufacturers calibrate displays for critics.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-17",
+    "readTime": "3 min read",
+    "excerpt": "LG’s latest firmware update shows a hidden tweak favoring RTINGS reviews, sparking debate over how manufacturers calibrate displays for critics.",
+    "page": "articles/lg-tv-firmware-reveals-review-site-bias-prompting-calls-for-transparency-2026-12-17.html",
+    "source_urls": [
+      "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/"
+    ]
+  },
+  {
     "id": "google-unveils-gemini-titanium-a-cybersecurity-ai-that-found-100-critical-vulnerabilities--2026-12-16",
     "title": "Google Unveils Gemini Titanium, a Cybersecurity AI That Found 100+ Critical Vulnerabilities in 48 Hours",
     "description": "Google’s new Gemini Titanium AI model scans code and discovers critical security flaws faster than traditional methods, finding over 100 vulnerabilities in just two days.",
@@ -1781,24 +1799,6 @@
     "page": "articles/google-expands-shopping-protocol-to-enable-in-app-purchases-on-youtube-2026-12-10.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/"
-    ]
-  },
-  {
-    "id": "meta-expands-video-editing-app-with-paid-plan-offering-extra-storage-and-higher-ai-limits-2026-12-10",
-    "title": "Meta Expands Video‑Editing App with Paid Plan Offering Extra Storage and Higher AI Limits",
-    "description": "Meta’s new paid tier for its video‑editing app adds 10GB of free cloud storage and lifts AI usage caps, giving creators more flexibility.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-10",
-    "readTime": "3 min read",
-    "excerpt": "Meta’s new paid tier for its video‑editing app adds 10GB of free cloud storage and lifts AI usage caps, giving creators more flexibility.",
-    "page": "articles/meta-expands-video-editing-app-with-paid-plan-offering-extra-storage-and-higher-ai-limits-2026-12-10.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/"
     ]
   }
 ]
