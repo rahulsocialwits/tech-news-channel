@@ -1,5 +1,23 @@
 [
   {
+    "id": "intel-s-core-ultra-7-4850k-outperforms-flagship-270k-plus-in-leaked-multi-core-benchmarks-2026-12-17",
+    "title": "Intel’s Core Ultra 7 4850K Outperforms Flagship 270K Plus in Leaked Multi‑Core Benchmarks",
+    "description": "Leaked tests show Intel’s new Core Ultra 7 4850K beating the 270K Plus by 10% on multi‑core workloads, while an early Core Ultra 5 4650KF sample lags behind.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-17",
+    "readTime": "3 min read",
+    "excerpt": "Leaked tests show Intel’s new Core Ultra 7 4850K beating the 270K Plus by 10% on multi‑core workloads, while an early Core Ultra 5 4650KF sample lags behind.",
+    "page": "articles/intel-s-core-ultra-7-4850k-outperforms-flagship-270k-plus-in-leaked-multi-core-benchmarks-2026-12-17.html",
+    "source_urls": [
+      "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles"
+    ]
+  },
+  {
     "id": "openai-unveils-skydive-voice-controlled-chatgpt-for-mac-applications-2026-12-17",
     "title": "OpenAI Unveils Skydive: Voice‑Controlled ChatGPT for Mac Applications",
     "description": "OpenAI’s new Skydive feature lets Mac users command ChatGPT to act across apps via voice, starting at $100/month for individuals.",
@@ -1781,24 +1799,6 @@
     "page": "articles/google-rolls-out-android-17-qpr3-beta-5-1-to-pixel-devices-2026-12-11.html",
     "source_urls": [
       "https://9to5google.com/2026/12/10/android-17-qpr3-beta-5-1-pixel/"
-    ]
-  },
-  {
-    "id": "cloudflare-to-pull-1-1-1-1-dns-resolver-from-belgium-amid-streaming-dispute-2026-12-11",
-    "title": "Cloudflare to Pull 1.1.1.1 DNS Resolver from Belgium Amid Streaming Dispute",
-    "description": "Cloudflare will remove its popular 1.1.1.1 DNS service from Belgium after complaints from soccer streaming companies, sparking concerns over internet access and potential fines.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-11",
-    "readTime": "3 min read",
-    "excerpt": "Cloudflare will remove its popular 1.1.1.1 DNS service from Belgium after complaints from soccer streaming companies, sparking concerns over internet access and potential fines.",
-    "page": "articles/cloudflare-to-pull-1-1-1-1-dns-resolver-from-belgium-amid-streaming-dispute-2026-12-11.html",
-    "source_urls": [
-      "https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization"
     ]
   }
 ]
