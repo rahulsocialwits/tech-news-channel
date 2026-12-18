@@ -1,5 +1,23 @@
 [
   {
+    "id": "finova-motors-secures-first-institutional-investment-to-accelerate-space-grade-motor-devel-2026-12-18",
+    "title": "Finova Motors Secures First Institutional Investment to Accelerate Space‑Grade Motor Development",
+    "description": "Finova Motors, a Bengaluru‑based space‑tech startup, has raised its first institutional funding from Inflection Point Ventures to build custom reaction wheels and control moment gyroscopes for satellites.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Startups"
+    ],
+    "feature_image": "",
+    "date": "2026-12-18",
+    "readTime": "3 min read",
+    "excerpt": "Finova Motors, a Bengaluru‑based space‑tech startup, has raised its first institutional funding from Inflection Point Ventures to build custom reaction wheels and control moment gyroscopes for satellites.",
+    "page": "articles/finova-motors-secures-first-institutional-investment-to-accelerate-space-grade-motor-devel-2026-12-18.html",
+    "source_urls": [
+      "https://indiatechnologynews.in/indigenous-space-tech-company-finova-motors-raises-first-institutional-investment-from-inflection-point-ventures/"
+    ]
+  },
+  {
     "id": "anthropic-expands-claude-with-multilingual-voice-dictation-2026-12-18",
     "title": "Anthropic Expands Claude with Multilingual Voice Dictation",
     "description": "Anthropic launches a desktop dictation tool for Claude, adding voice command support and new language options.",
@@ -1781,24 +1799,6 @@
     "page": "articles/rokid-color-glasses-offer-dual-color-displays-and-gesture-control-2026-12-12.html",
     "source_urls": [
       "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/"
-    ]
-  },
-  {
-    "id": "printful-s-hidden-engine-how-a-single-order-becomes-a-mass-custom-production-line-2026-12-12",
-    "title": "Printful’s Hidden Engine: How a Single Order Becomes a Mass‑Custom Production Line",
-    "description": "Discover the technology that lets Printful deliver a unique, made‑to‑order item in minutes, turning a single customer request into a fully automated production run.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-12",
-    "readTime": "3 min read",
-    "excerpt": "Discover the technology that lets Printful deliver a unique, made‑to‑order item in minutes, turning a single customer request into a fully automated production run.",
-    "page": "articles/printful-s-hidden-engine-how-a-single-order-becomes-a-mass-custom-production-line-2026-12-12.html",
-    "source_urls": [
-      "https://www.technewsworld.com/story/mass-customization-at-scale-the-print-tech-behind-a-printful-order-180759.html?rss=1"
     ]
   }
 ]
