@@ -1,5 +1,23 @@
 [
   {
+    "id": "android-18-beta-2-brings-hilight-pin-recovery-and-wi-fi-hotspot-management-2026-12-18",
+    "title": "Android 18 Beta 2 Brings HiLight, PIN Recovery and Wi‑Fi Hotspot Management",
+    "description": "Android 18 Beta 2 introduces new HiLight functionality, PIN recovery tools and improved hotspot device access control.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-18",
+    "readTime": "3 min read",
+    "excerpt": "Android 18 Beta 2 introduces new HiLight functionality, PIN recovery tools and improved hotspot device access control.",
+    "page": "articles/android-18-beta-2-brings-hilight-pin-recovery-and-wi-fi-hotspot-management-2026-12-18.html",
+    "source_urls": [
+      "https://www.androidauthority.com/android-18-beta-2-whats-new-3747950/"
+    ]
+  },
+  {
     "id": "meta-unveils-muse-voice-model-for-developers-expanding-voice-interaction-capabilities-2026-12-17",
     "title": "Meta Unveils Muse Voice Model for Developers, Expanding Voice Interaction Capabilities",
     "description": "Meta releases the Muse voice model to developers, enabling richer voice interactions in apps and services.",
@@ -1782,24 +1800,6 @@
     "page": "articles/threads-adds-close-friends-style-feature-to-sharpen-personal-sharing-2026-12-11.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"
-    ]
-  },
-  {
-    "id": "linux-media-player-brings-native-dolby-vision-and-hdr10-to-4k-pcs-2026-12-11",
-    "title": "Linux Media Player Brings Native Dolby Vision and HDR10+ to 4K PCs",
-    "description": "A new open‑source media player now supports Dolby Vision Profile 7 and HDR10+ on Linux, enabling high‑quality 4K playback using PC graphics hardware.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-11",
-    "readTime": "3 min read",
-    "excerpt": "A new open‑source media player now supports Dolby Vision Profile 7 and HDR10+ on Linux, enabling high‑quality 4K playback using PC graphics hardware.",
-    "page": "articles/linux-media-player-brings-native-dolby-vision-and-hdr10-to-4k-pcs-2026-12-11.html",
-    "source_urls": [
-      "https://www.tomshardware.com/software/linux/linux-based-media-player-brings-native-dolby-vision-and-hdr10-to-pcs-for-4k-viewing-supports-nvidia-amd-and-intel-graphics-also-supports-3d-playback-and-lossless-audio-pass-through"
     ]
   }
 ]
