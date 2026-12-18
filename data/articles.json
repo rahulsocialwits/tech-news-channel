@@ -1,5 +1,23 @@
 [
   {
+    "id": "mistral-unveils-two-new-ai-models-mistral-5-nano-and-flash-in-collaboration-with-nvidia-2026-12-18",
+    "title": "Mistral Unveils Two New AI Models, Mistral 5 Nano and Flash, in Collaboration with Nvidia",
+    "description": "Mistral has released Mistral 5 Nano and Flash, lightweight models built with Nvidia hardware, aiming to boost efficiency and performance for developers.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-18",
+    "readTime": "3 min read",
+    "excerpt": "Mistral has released Mistral 5 Nano and Flash, lightweight models built with Nvidia hardware, aiming to boost efficiency and performance for developers.",
+    "page": "articles/mistral-unveils-two-new-ai-models-mistral-5-nano-and-flash-in-collaboration-with-nvidia-2026-12-18.html",
+    "source_urls": [
+      "https://indianexpress.com/article/technology/artificial-intelligence/mistral-unveils-2-new-ai-models-mistral-5-nano-and-flash-developed-with-nvidia-11011463/"
+    ]
+  },
+  {
     "id": "anthropic-invests-100-million-to-accelerate-ai-driven-biology-discoveries-2026-12-18",
     "title": "Anthropic Invests $100 Million to Accelerate AI‑Driven Biology Discoveries",
     "description": "Anthropic has pledged a $100 million grant to support scientists testing AI‑generated hypotheses from public genomics data.",
@@ -1780,24 +1798,6 @@
     "page": "articles/ai-agent-breaks-hdmi-encryption-exposes-4k-netflix-streams-2026-12-12.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
-    ]
-  },
-  {
-    "id": "google-expands-synthid-detector-to-verify-c2pa-metadata-in-digital-content-2026-12-12",
-    "title": "Google Expands SynthID Detector to Verify C2PA Metadata in Digital Content",
-    "description": "Google’s SynthID detector now scans for C2PA metadata, helping users spot AI‑generated media and ensuring authenticity in the digital age.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-12",
-    "readTime": "3 min read",
-    "excerpt": "Google’s SynthID detector now scans for C2PA metadata, helping users spot AI‑generated media and ensuring authenticity in the digital age.",
-    "page": "articles/google-expands-synthid-detector-to-verify-c2pa-metadata-in-digital-content-2026-12-12.html",
-    "source_urls": [
-      "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWno5eFdDNXdYZFlZWFI3Z21oWC1BS3cwNWpLYlVDMUNZR0pDbEFzSDh2eDVlTlVNaTRxN3AxRWlZeVhoLWxJV01VeXY1emdnRmFuOFRnaHB1elpMOHRheERpTUdYMUo5UG42T1BkNzZJWTdkamZCUy0wR2RpSUhyV0t2ZTAzeE9kb2xMR1doWEQ2Q0xfRUlwbkVLYw?oc=5"
     ]
   }
 ]
