@@ -1,5 +1,23 @@
 [
   {
+    "id": "anthropic-invests-100-million-to-accelerate-ai-driven-biology-discoveries-2026-12-18",
+    "title": "Anthropic Invests $100 Million to Accelerate AI‑Driven Biology Discoveries",
+    "description": "Anthropic has pledged a $100 million grant to support scientists testing AI‑generated hypotheses from public genomics data.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-18",
+    "readTime": "3 min read",
+    "excerpt": "Anthropic has pledged a $100 million grant to support scientists testing AI‑generated hypotheses from public genomics data.",
+    "page": "articles/anthropic-invests-100-million-to-accelerate-ai-driven-biology-discoveries-2026-12-18.html",
+    "source_urls": [
+      "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/"
+    ]
+  },
+  {
     "id": "openai-postpones-launch-of-its-first-ai-powered-smart-speaker-2026-12-18",
     "title": "OpenAI Postpones Launch of Its First AI‑Powered Smart Speaker",
     "description": "OpenAI has delayed the release of its screenless smart speaker, citing a shift toward potential business applications.",
@@ -1780,24 +1798,6 @@
     "page": "articles/google-expands-synthid-detector-to-verify-c2pa-metadata-in-digital-content-2026-12-12.html",
     "source_urls": [
       "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWno5eFdDNXdYZFlZWFI3Z21oWC1BS3cwNWpLYlVDMUNZR0pDbEFzSDh2eDVlTlVNaTRxN3AxRWlZeVhoLWxJV01VeXY1emdnRmFuOFRnaHB1elpMOHRheERpTUdYMUo5UG42T1BkNzZJWTdkamZCUy0wR2RpSUhyV0t2ZTAzeE9kb2xMR1doWEQ2Q0xfRUlwbkVLYw?oc=5"
-    ]
-  },
-  {
-    "id": "openmouse-launches-standalone-desktop-app-for-linux-removing-browser-dependency-2026-12-12",
-    "title": "OpenMouse Launches Standalone Desktop App for Linux, Removing Browser Dependency",
-    "description": "OpenMouse now offers a native Linux desktop application that lets Logitech and Razer users tweak mouse settings offline.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-12",
-    "readTime": "3 min read",
-    "excerpt": "OpenMouse now offers a native Linux desktop application that lets Logitech and Razer users tweak mouse settings offline.",
-    "page": "articles/openmouse-launches-standalone-desktop-app-for-linux-removing-browser-dependency-2026-12-12.html",
-    "source_urls": [
-      "https://www.xda-developers.com/openmouse-desktop-linux/"
     ]
   }
 ]
