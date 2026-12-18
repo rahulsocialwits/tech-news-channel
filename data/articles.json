@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-unveils-gemini-live-1-and-gemini-live-duplex-1-for-real-time-audio-and-video-conver-2026-12-18",
+    "title": "Google Unveils Gemini Live 1 and Gemini Live Duplex 1 for Real‑Time Audio and Video Conversation",
+    "description": "Google launches Gemini Live 1 and Gemini Live Duplex 1, new AI tools that enable natural, real‑time audio and video conversations across devices.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-18",
+    "readTime": "3 min read",
+    "excerpt": "Google launches Gemini Live 1 and Gemini Live Duplex 1, new AI tools that enable natural, real‑time audio and video conversations across devices.",
+    "page": "articles/google-unveils-gemini-live-1-and-gemini-live-duplex-1-for-real-time-audio-and-video-conver-2026-12-18.html",
+    "source_urls": [
+      "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-live-1-and-gemini-live-duplex-1/article71830141.ece"
+    ]
+  },
+  {
     "id": "from-perimeter-to-rack-new-blueprint-enhances-data-center-access-control-2026-12-18",
     "title": "From Perimeter to Rack: New Blueprint Enhances Data Center Access Control",
     "description": "A detailed guide outlines how data centers can tighten security from the outer perimeter to individual racks, improving protection against insider threats and unauthorized access.",
@@ -1781,24 +1799,6 @@
     "source_urls": [
       "https://www.androidauthority.com/gpt-6-3-astra-3745840/",
       "https://indianexpress.com/article/technology/artificial-intelligence/openai-unveils-gpt-6-3-astra-as-it-seeks-to-keep-pace-with-anthropic-11002324/"
-    ]
-  },
-  {
-    "id": "quad-lock-unveils-5-000mah-power-bank-with-mag-compatibility-2026-12-12",
-    "title": "Quad Lock Unveils 5,000mAh Power Bank with MAG Compatibility",
-    "description": "Quad Lock releases a new 5,000mAh power bank featuring 18W wired charging and MAG compatibility, designed to stay securely attached to MagSafe accessories.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-12",
-    "readTime": "3 min read",
-    "excerpt": "Quad Lock releases a new 5,000mAh power bank featuring 18W wired charging and MAG compatibility, designed to stay securely attached to MagSafe accessories.",
-    "page": "articles/quad-lock-unveils-5-000mah-power-bank-with-mag-compatibility-2026-12-12.html",
-    "source_urls": [
-      "https://9to5google.com/2026/12/11/magsafe-accessories-are-too-easy-to-detach-but-this-quad-lock-power-bank-seems-to-fix-that/"
     ]
   }
 ]
