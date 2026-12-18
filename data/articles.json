@@ -1,5 +1,23 @@
 [
   {
+    "id": "huawei-turns-to-customer-supplied-hbm-memory-as-nvidia-shipments-stall-2026-12-18",
+    "title": "Huawei Turns to Customer‑Supplied HBM Memory as Nvidia Shipments Stall",
+    "description": "Huawei is asking some customers to bring their own high‑bandwidth memory for its AI chips after Nvidia pauses shipments, highlighting a supply crunch in the AI hardware market.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Hardware"
+    ],
+    "feature_image": "",
+    "date": "2026-12-18",
+    "readTime": "3 min read",
+    "excerpt": "Huawei is asking some customers to bring their own high‑bandwidth memory for its AI chips after Nvidia pauses shipments, highlighting a supply crunch in the AI hardware market.",
+    "page": "articles/huawei-turns-to-customer-supplied-hbm-memory-as-nvidia-shipments-stall-2026-12-18.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000"
+    ]
+  },
+  {
     "id": "nvidia-shifts-to-gpu-hour-rentals-to-curb-hardware-smuggling-2026-12-18",
     "title": "Nvidia Shifts to GPU‑Hour Rentals to Curb Hardware Smuggling",
     "description": "Nvidia announces a new business model that rents out AI servers by the hour instead of selling them, aiming to reduce hardware smuggling to China.",
@@ -1780,24 +1798,6 @@
     "page": "articles/data-centers-now-power-half-of-dublin-s-electricity-grid-2026-12-12.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/data-centers/data-centers-consume-50-percent-of-dublins-power-as-ireland-hits-europes-highest-household-electricity-rates-thousands-march-to-protest-being-held-to-ransom-as-rates-are-28-percent-higher-than-european-median-un-calls-grid-strain-a-cautionary-example"
-    ]
-  },
-  {
-    "id": "fixing-the-windows-ran-into-a-problem-screen-what-causes-it-and-how-to-resolve-it-2026-12-12",
-    "title": "Fixing the Windows ‘Ran Into a Problem’ Screen: What Causes It and How to Resolve It",
-    "description": "Learn why Windows laptops show the ‘ran into a problem’ screen and step‑by‑step fixes to get your system back online.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-12",
-    "readTime": "3 min read",
-    "excerpt": "Learn why Windows laptops show the ‘ran into a problem’ screen and step‑by‑step fixes to get your system back online.",
-    "page": "articles/fixing-the-windows-ran-into-a-problem-screen-what-causes-it-and-how-to-resolve-it-2026-12-12.html",
-    "source_urls": [
-      "https://www.engadget.com/2337889/windows-laptop-ran-into-problem-screen-fix/"
     ]
   }
 ]
