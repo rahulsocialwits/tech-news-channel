@@ -1,5 +1,22 @@
 [
   {
+    "id": "binance-hack-leaves-6-3-billion-in-crypto-cold-storage-gone-2026-12-18",
+    "title": "Binance Hack Leaves $6.3 Billion in Crypto Cold Storage Gone",
+    "description": "The largest cryptocurrency heist in history saw attackers siphon $6.3 billion from Binance’s cold wallets, sparking a global security debate.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-18",
+    "readTime": "3 min read",
+    "excerpt": "The largest cryptocurrency heist in history saw attackers siphon $6.3 billion from Binance’s cold wallets, sparking a global security debate.",
+    "page": "articles/binance-hack-leaves-6-3-billion-in-crypto-cold-storage-gone-2026-12-18.html",
+    "source_urls": [
+      "https://www.thehindu.com/sci-tech/technology/crypto-in-2026-from-a-63-billion-binance-hack-to-bitcoins-fall/article71830017.ece"
+    ]
+  },
+  {
     "id": "google-unveils-gemini-live-1-and-gemini-live-duplex-1-for-real-time-audio-and-video-conver-2026-12-18",
     "title": "Google Unveils Gemini Live 1 and Gemini Live Duplex 1 for Real‑Time Audio and Video Conversation",
     "description": "Google launches Gemini Live 1 and Gemini Live Duplex 1, new AI tools that enable natural, real‑time audio and video conversations across devices.",
@@ -1780,25 +1797,6 @@
     "page": "articles/hyprlabs-unveils-shape-shifting-delivery-robot-that-promises-zero-delivery-fees-2026-12-12.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
-    ]
-  },
-  {
-    "id": "openai-unveils-gpt-6-3-astra-the-fastest-frontier-model-yet-2026-12-12",
-    "title": "OpenAI Unveils GPT‑6.3 Astra, the Fastest Frontier Model Yet",
-    "description": "OpenAI launches GPT‑6.3 Astra, a new model that adds advanced sound and video understanding to its AI lineup.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-12",
-    "readTime": "3 min read",
-    "excerpt": "OpenAI launches GPT‑6.3 Astra, a new model that adds advanced sound and video understanding to its AI lineup.",
-    "page": "articles/openai-unveils-gpt-6-3-astra-the-fastest-frontier-model-yet-2026-12-12.html",
-    "source_urls": [
-      "https://www.androidauthority.com/gpt-6-3-astra-3745840/",
-      "https://indianexpress.com/article/technology/artificial-intelligence/openai-unveils-gpt-6-3-astra-as-it-seeks-to-keep-pace-with-anthropic-11002324/"
     ]
   }
 ]
