@@ -1,5 +1,23 @@
 [
   {
+    "id": "openai-unveils-live-video-chat-for-chatgpt-powered-by-gpt-live-1-2-2026-12-18",
+    "title": "OpenAI Unveils Live Video Chat for ChatGPT Powered by GPT‑Live‑1.2",
+    "description": "OpenAI launches real‑time video chat in ChatGPT, leveraging its new GPT‑Live‑1.2 model to enable interactive video conversations.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-18",
+    "readTime": "3 min read",
+    "excerpt": "OpenAI launches real‑time video chat in ChatGPT, leveraging its new GPT‑Live‑1.2 model to enable interactive video conversations.",
+    "page": "articles/openai-unveils-live-video-chat-for-chatgpt-powered-by-gpt-live-1-2-2026-12-18.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    ]
+  },
+  {
     "id": "huawei-turns-to-customer-supplied-hbm-memory-as-nvidia-shipments-stall-2026-12-18",
     "title": "Huawei Turns to Customer‑Supplied HBM Memory as Nvidia Shipments Stall",
     "description": "Huawei is asking some customers to bring their own high‑bandwidth memory for its AI chips after Nvidia pauses shipments, highlighting a supply crunch in the AI hardware market.",
@@ -1780,24 +1798,6 @@
     "page": "articles/nvidia-unveils-compact-dgx-spark-for-local-ai-development-2026-12-12.html",
     "source_urls": [
       "https://indiatechnologynews.in/nvidia-dgx-spark-specs-ai-capabilities-business-applications-limitations-and-price-in-india/"
-    ]
-  },
-  {
-    "id": "data-centers-now-power-half-of-dublin-s-electricity-grid-2026-12-12",
-    "title": "Data Centers Now Power Half of Dublin’s Electricity Grid",
-    "description": "Ireland’s data centers are consuming 50% of Dublin’s power, driving up household costs and sparking protests.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-12",
-    "readTime": "3 min read",
-    "excerpt": "Ireland’s data centers are consuming 50% of Dublin’s power, driving up household costs and sparking protests.",
-    "page": "articles/data-centers-now-power-half-of-dublin-s-electricity-grid-2026-12-12.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/data-centers/data-centers-consume-50-percent-of-dublins-power-as-ireland-hits-europes-highest-household-electricity-rates-thousands-march-to-protest-being-held-to-ransom-as-rates-are-28-percent-higher-than-european-median-un-calls-grid-strain-a-cautionary-example"
     ]
   }
 ]
