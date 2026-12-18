@@ -1,5 +1,23 @@
 [
   {
+    "id": "nvidia-shifts-to-gpu-hour-rentals-to-curb-hardware-smuggling-2026-12-18",
+    "title": "Nvidia Shifts to GPU‑Hour Rentals to Curb Hardware Smuggling",
+    "description": "Nvidia announces a new business model that rents out AI servers by the hour instead of selling them, aiming to reduce hardware smuggling to China.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-18",
+    "readTime": "3 min read",
+    "excerpt": "Nvidia announces a new business model that rents out AI servers by the hour instead of selling them, aiming to reduce hardware smuggling to China.",
+    "page": "articles/nvidia-shifts-to-gpu-hour-rentals-to-curb-hardware-smuggling-2026-12-18.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership"
+    ]
+  },
+  {
     "id": "mistral-unveils-two-new-ai-models-mistral-5-nano-and-flash-in-collaboration-with-nvidia-2026-12-18",
     "title": "Mistral Unveils Two New AI Models, Mistral 5 Nano and Flash, in Collaboration with Nvidia",
     "description": "Mistral has released Mistral 5 Nano and Flash, lightweight models built with Nvidia hardware, aiming to boost efficiency and performance for developers.",
@@ -1780,24 +1798,6 @@
     "page": "articles/fixing-the-windows-ran-into-a-problem-screen-what-causes-it-and-how-to-resolve-it-2026-12-12.html",
     "source_urls": [
       "https://www.engadget.com/2337889/windows-laptop-ran-into-problem-screen-fix/"
-    ]
-  },
-  {
-    "id": "ai-agent-breaks-hdmi-encryption-exposes-4k-netflix-streams-2026-12-12",
-    "title": "AI Agent Breaks HDMI Encryption, Exposes 4K Netflix Streams",
-    "description": "A security researcher exposed how an AI model can crack HDCP 2.x video encryption by extracting private keys from monitor firmware, allowing unauthorized recording of 4K Netflix content.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-12",
-    "readTime": "3 min read",
-    "excerpt": "A security researcher exposed how an AI model can crack HDCP 2.x video encryption by extracting private keys from monitor firmware, allowing unauthorized recording of 4K Netflix content.",
-    "page": "articles/ai-agent-breaks-hdmi-encryption-exposes-4k-netflix-streams-2026-12-12.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
     ]
   }
 ]
