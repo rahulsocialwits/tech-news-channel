@@ -1,5 +1,22 @@
 [
   {
+    "id": "chemists-convert-airborne-co2-into-recyclable-plastic-paving-way-for-carbon-neutral-materi-2026-12-19",
+    "title": "Chemists Convert Airborne CO₂ into Recyclable Plastic, Paving Way for Carbon-Neutral Materials",
+    "description": "Scientists have developed a process that captures carbon dioxide from the atmosphere and turns it into a recyclable plastic, offering a new route to reduce greenhouse gases and plastic waste.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-19",
+    "readTime": "3 min read",
+    "excerpt": "Scientists have developed a process that captures carbon dioxide from the atmosphere and turns it into a recyclable plastic, offering a new route to reduce greenhouse gases and plastic waste.",
+    "page": "articles/chemists-convert-airborne-co2-into-recyclable-plastic-paving-way-for-carbon-neutral-materi-2026-12-19.html",
+    "source_urls": [
+      "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
+    ]
+  },
+  {
     "id": "google-rolls-out-gemini-powered-enhancements-to-android-messages-2026-12-19",
     "title": "Google Rolls Out Gemini‑Powered Enhancements to Android Messages",
     "description": "Google expands Gemini AI integration into Android Messages, adding new features and deeper context for users.",
@@ -1780,24 +1797,6 @@
     "page": "articles/oled-tvs-aren-t-ideal-pc-monitors-experts-warn-2026-12-13.html",
     "source_urls": [
       "https://www.engadget.com/2338756/biggest-issues-using-oled-tvs-as-pc-monitors/"
-    ]
-  },
-  {
-    "id": "ai-security-risks-create-a-closing-window-of-peril-for-critical-infrastructure-2026-12-13",
-    "title": "AI Security Risks Create a ‘Closing Window of Peril’ for Critical Infrastructure",
-    "description": "Former CISA chief Jen Easterly warns that rising AI-driven cyber threats are tightening a narrow window of vulnerability for national security systems.",
-    "category": "Software",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-13",
-    "readTime": "3 min read",
-    "excerpt": "Former CISA chief Jen Easterly warns that rising AI-driven cyber threats are tightening a narrow window of vulnerability for national security systems.",
-    "page": "articles/ai-security-risks-create-a-closing-window-of-peril-for-critical-infrastructure-2026-12-13.html",
-    "source_urls": [
-      "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"
     ]
   }
 ]
