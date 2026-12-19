@@ -1,5 +1,23 @@
 [
   {
+    "id": "border-control-data-breaches-spark-global-privacy-investigations-2026-12-19",
+    "title": "Border Control Data Breaches Spark Global Privacy Investigations",
+    "description": "Multiple countries launch probes after widespread travel‑data exposures revealed by WIRED.",
+    "category": "Cybersecurity",
+    "labels": [
+      "Cybersecurity",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-19",
+    "readTime": "3 min read",
+    "excerpt": "Multiple countries launch probes after widespread travel‑data exposures revealed by WIRED.",
+    "page": "articles/border-control-data-breaches-spark-global-privacy-investigations-2026-12-19.html",
+    "source_urls": [
+      "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/"
+    ]
+  },
+  {
     "id": "google-researcher-leaves-over-ai-safety-concerns-2026-12-19",
     "title": "Google Researcher Leaves Over AI Safety Concerns",
     "description": "A senior Google AI researcher has resigned, citing a rapid pace of AI development and a lack of safety research.",
@@ -1779,24 +1797,6 @@
     "page": "articles/rocco-essential-fridge-review-a-smart-beverage-cooler-that-keeps-it-simple-2026-12-13.html",
     "source_urls": [
       "https://www.wired.com/review/rocco-essential-fridge/"
-    ]
-  },
-  {
-    "id": "hp-s-ai-powered-pcs-outshine-competitors-after-hpe-split-2026-12-13",
-    "title": "HP’s AI‑Powered PCs Outshine Competitors After HPE Split",
-    "description": "HP’s focus on AI workloads gives it a competitive edge in the desktop market, according to industry analysis.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-13",
-    "readTime": "3 min read",
-    "excerpt": "HP’s focus on AI workloads gives it a competitive edge in the desktop market, according to industry analysis.",
-    "page": "articles/hp-s-ai-powered-pcs-outshine-competitors-after-hpe-split-2026-12-13.html",
-    "source_urls": [
-      "https://www.technewsworld.com/story/ai-pcs-make-hp-the-better-bet-after-the-hpe-split-180753.html?rss=1"
     ]
   }
 ]
