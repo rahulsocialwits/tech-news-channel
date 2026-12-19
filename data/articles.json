@@ -1,5 +1,23 @@
 [
   {
+    "id": "ai-driven-cyberattacks-surge-leaving-cisos-alarmed-2026-12-19",
+    "title": "AI‑Driven Cyberattacks Surge, Leaving CISOs Alarmed",
+    "description": "A sharp rise in AI‑powered cyberattacks has put chief information security officers on high alert, raising concerns about defenses against both criminal and state actors.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-19",
+    "readTime": "3 min read",
+    "excerpt": "A sharp rise in AI‑powered cyberattacks has put chief information security officers on high alert, raising concerns about defenses against both criminal and state actors.",
+    "page": "articles/ai-driven-cyberattacks-surge-leaving-cisos-alarmed-2026-12-19.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+    ]
+  },
+  {
     "id": "meta-expands-ad-personalization-with-optional-muse-connector-2026-12-19",
     "title": "Meta Expands Ad Personalization with Optional Muse Connector",
     "description": "Meta introduces a new optional connector that lets users share Muse conversations to tailor ads on Facebook and Instagram.",
@@ -1780,24 +1798,6 @@
     "page": "articles/huawei-watch-d3-breaks-new-ground-with-blood-pressure-monitoring-2026-12-13.html",
     "source_urls": [
       "https://www.xda-developers.com/huawei-watch-d3-smartwatch-does-something-google-samsung-cant-manage-yet/"
-    ]
-  },
-  {
-    "id": "google-opens-android-auto-beta-to-all-users-ahead-of-redesign-2026-12-13",
-    "title": "Google Opens Android Auto Beta to All Users Ahead of Redesign",
-    "description": "Google expands access to the Android Auto beta, allowing more drivers to test the upcoming redesign and new features.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-13",
-    "readTime": "3 min read",
-    "excerpt": "Google expands access to the Android Auto beta, allowing more drivers to test the upcoming redesign and new features.",
-    "page": "articles/google-opens-android-auto-beta-to-all-users-ahead-of-redesign-2026-12-13.html",
-    "source_urls": [
-      "https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/"
     ]
   }
 ]
