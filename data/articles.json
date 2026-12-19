@@ -1,5 +1,23 @@
 [
   {
+    "id": "openai-unveils-gpt-live-1-2-adding-voice-and-video-to-live-interaction-2026-12-19",
+    "title": "OpenAI Unveils GPT‑Live‑1.2, Adding Voice and Video to Live Interaction",
+    "description": "OpenAI’s new GPT‑Live‑1.2 version expands real‑time chat with enhanced voice and video capabilities, boosting its live‑interaction platform.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-19",
+    "readTime": "3 min read",
+    "excerpt": "OpenAI’s new GPT‑Live‑1.2 version expands real‑time chat with enhanced voice and video capabilities, boosting its live‑interaction platform.",
+    "page": "articles/openai-unveils-gpt-live-1-2-adding-voice-and-video-to-live-interaction-2026-12-19.html",
+    "source_urls": [
+      "https://indianexpress.com/article/technology/artificial-intelligence/openai-rolls-out-gpt-live-1-2-with-improved-voice-and-video-capabilities-11012711/"
+    ]
+  },
+  {
     "id": "unhobblex-unlocks-multi-threaded-physx-on-amd-and-intel-pcs-2026-12-19",
     "title": "UnhobbleX Unlocks Multi‑Threaded PhysX on AMD and Intel PCs",
     "description": "An open‑source tool now lets classic PhysX games run on multi‑core CPUs, boosting performance on AMD and Intel systems.",
@@ -1779,24 +1797,6 @@
     "page": "articles/windows-11-s-built-in-features-cut-peripheral-costs-for-home-users-2026-12-13.html",
     "source_urls": [
       "https://www.xda-developers.com/i-almost-spent-400-on-peripherals-for-my-pc-but-windows-11-already-does-their-jobs/"
-    ]
-  },
-  {
-    "id": "microsoft-word-1-0-runs-entirely-inside-webgpu-shaders-2026-12-13",
-    "title": "Microsoft Word 1.0 Runs Entirely Inside WebGPU Shaders",
-    "description": "A developer has recreated the classic Windows 1.0 Word processor to run inside WebGPU shaders, showcasing the power of modern web graphics APIs.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-13",
-    "readTime": "3 min read",
-    "excerpt": "A developer has recreated the classic Windows 1.0 Word processor to run inside WebGPU shaders, showcasing the power of modern web graphics APIs.",
-    "page": "articles/microsoft-word-1-0-runs-entirely-inside-webgpu-shaders-2026-12-13.html",
-    "source_urls": [
-      "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser"
     ]
   }
 ]
