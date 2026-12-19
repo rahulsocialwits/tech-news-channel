@@ -1,5 +1,23 @@
 [
   {
+    "id": "meta-expands-ad-personalization-with-optional-muse-connector-2026-12-19",
+    "title": "Meta Expands Ad Personalization with Optional Muse Connector",
+    "description": "Meta introduces a new optional connector that lets users share Muse conversations to tailor ads on Facebook and Instagram.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-19",
+    "readTime": "3 min read",
+    "excerpt": "Meta introduces a new optional connector that lets users share Muse conversations to tailor ads on Facebook and Instagram.",
+    "page": "articles/meta-expands-ad-personalization-with-optional-muse-connector-2026-12-19.html",
+    "source_urls": [
+      "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/"
+    ]
+  },
+  {
     "id": "valve-developer-revives-15-year-old-amd-gpus-with-vulkan-update-2026-12-19",
     "title": "Valve Developer Revives 15‑Year‑Old AMD GPUs with Vulkan Update",
     "description": "A lone Valve engineer released a driver update that lets older AMD GPUs better use limited VRAM and fixes a cache‑sync bug, extending the life of legacy hardware.",
@@ -1780,24 +1798,6 @@
     "page": "articles/google-opens-android-auto-beta-to-all-users-ahead-of-redesign-2026-12-13.html",
     "source_urls": [
       "https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/"
-    ]
-  },
-  {
-    "id": "samsung-prepares-bigger-batteries-for-next-gen-galaxy-phones-2026-12-13",
-    "title": "Samsung Prepares Bigger Batteries for Next‑Gen Galaxy Phones",
-    "description": "Samsung is reportedly gearing up to introduce larger batteries in future Galaxy smartphones following a silicon‑carbon upgrade, according to recent leaks.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-13",
-    "readTime": "3 min read",
-    "excerpt": "Samsung is reportedly gearing up to introduce larger batteries in future Galaxy smartphones following a silicon‑carbon upgrade, according to recent leaks.",
-    "page": "articles/samsung-prepares-bigger-batteries-for-next-gen-galaxy-phones-2026-12-13.html",
-    "source_urls": [
-      "https://9to5google.com/2026/12/12/samsung-galaxy-bigger-batteries-silicon-carbon/"
     ]
   }
 ]
