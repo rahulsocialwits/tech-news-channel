@@ -1,5 +1,23 @@
 [
   {
+    "id": "gaming-pc-inside-an-outdoor-ac-unit-beats-the-heat-by-30-c-2026-12-19",
+    "title": "Gaming PC Inside an Outdoor AC Unit Beats the Heat by 30°C",
+    "description": "A custom build inside a discarded air‑conditioning unit keeps an RTX 3080 GPU 30°C cooler than a standard case.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-19",
+    "readTime": "3 min read",
+    "excerpt": "A custom build inside a discarded air‑conditioning unit keeps an RTX 3080 GPU 30°C cooler than a standard case.",
+    "page": "articles/gaming-pc-inside-an-outdoor-ac-unit-beats-the-heat-by-30-c-2026-12-19.html",
+    "source_urls": [
+      "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c"
+    ]
+  },
+  {
     "id": "old-android-phone-becomes-affordable-linux-desktop-thin-client-2026-12-19",
     "title": "Old Android Phone Becomes Affordable Linux Desktop Thin Client",
     "description": "A budget Android device can now run a full Linux desktop, offering a cheap thin‑client solution for users and developers.",
@@ -1779,24 +1797,6 @@
     "page": "articles/google-pixel-10-gets-new-vacation-mode-to-help-users-disconnect-2026-12-13.html",
     "source_urls": [
       "https://9to5google.com/2026/12/13/google-pixel-vacation-mode/"
-    ]
-  },
-  {
-    "id": "unlocking-samsung-s-hidden-camera-power-5-settings-that-deliver-studio-quality-photos-2026-12-13",
-    "title": "Unlocking Samsung’s Hidden Camera Power: 5 Settings That Deliver Studio‑Quality Photos",
-    "description": "Discover how to tweak five simple Samsung camera settings to elevate your smartphone photography from good to great.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-13",
-    "readTime": "3 min read",
-    "excerpt": "Discover how to tweak five simple Samsung camera settings to elevate your smartphone photography from good to great.",
-    "page": "articles/unlocking-samsung-s-hidden-camera-power-5-settings-that-deliver-studio-quality-photos-2026-12-13.html",
-    "source_urls": [
-      "https://www.engadget.com/2338767/change-samsung-camera-settings-for-better-photos/"
     ]
   }
 ]
