@@ -1,5 +1,23 @@
 [
   {
+    "id": "xteink-x4-classic-a-budget-mini-reader-that-keeps-you-engaged-2026-12-19",
+    "title": "Xteink X4 Classic: A Budget Mini‑Reader That Keeps You Engaged",
+    "description": "The $59 Xteink X4 Classic offers a solid e‑ink experience, but its app store can pull users into distractions.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-19",
+    "readTime": "3 min read",
+    "excerpt": "The $59 Xteink X4 Classic offers a solid e‑ink experience, but its app store can pull users into distractions.",
+    "page": "articles/xteink-x4-classic-a-budget-mini-reader-that-keeps-you-engaged-2026-12-19.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/"
+    ]
+  },
+  {
     "id": "border-control-data-breaches-spark-global-privacy-investigations-2026-12-19",
     "title": "Border Control Data Breaches Spark Global Privacy Investigations",
     "description": "Multiple countries launch probes after widespread travel‑data exposures revealed by WIRED.",
@@ -1779,24 +1797,6 @@
     "page": "articles/uniformation-s10-a-resin-3d-printer-that-automates-the-messy-parts-2026-12-13.html",
     "source_urls": [
       "https://www.tomshardware.com/3d-printing/uniformation-s10-resin-3d-printer-review-less-mess-with-automated-washing-and-drying"
-    ]
-  },
-  {
-    "id": "rocco-essential-fridge-review-a-smart-beverage-cooler-that-keeps-it-simple-2026-12-13",
-    "title": "Rocco Essential Fridge Review: A Smart Beverage Cooler That Keeps It Simple",
-    "description": "Rocco’s new Essential Fridge offers a budget-friendly, smart beverage cooling solution with a sleek design and basic features.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-13",
-    "readTime": "3 min read",
-    "excerpt": "Rocco’s new Essential Fridge offers a budget-friendly, smart beverage cooling solution with a sleek design and basic features.",
-    "page": "articles/rocco-essential-fridge-review-a-smart-beverage-cooler-that-keeps-it-simple-2026-12-13.html",
-    "source_urls": [
-      "https://www.wired.com/review/rocco-essential-fridge/"
     ]
   }
 ]
