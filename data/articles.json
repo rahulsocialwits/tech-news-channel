@@ -1,5 +1,23 @@
 [
   {
+    "id": "micron-reports-record-86-7-gross-margin-amid-memory-price-surge-2026-12-19",
+    "title": "Micron Reports Record 86.7% Gross Margin Amid Memory Price Surge",
+    "description": "Micron’s latest earnings show a 621% revenue jump and an 86.7% gross margin driven by higher DRAM prices, signaling strong demand for memory chips.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Software"
+    ],
+    "feature_image": "",
+    "date": "2026-12-19",
+    "readTime": "3 min read",
+    "excerpt": "Micron’s latest earnings show a 621% revenue jump and an 86.7% gross margin driven by higher DRAM prices, signaling strong demand for memory chips.",
+    "page": "articles/micron-reports-record-86-7-gross-margin-amid-memory-price-surge-2026-12-19.html",
+    "source_urls": [
+      "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028"
+    ]
+  },
+  {
     "id": "pbs-station-loses-50tb-of-data-after-cloud-provider-vanishes-2026-12-19",
     "title": "PBS Station Loses 50TB of Data After Cloud Provider Vanishes",
     "description": "A PBS affiliate lost access to 50TB of archival footage when its cloud service provider abruptly stopped support, highlighting the risks of relying on third‑party storage.",
@@ -1779,24 +1797,6 @@
     "page": "articles/when-is-a-cellular-smartwatch-worth-the-extra-data-plan-cost-2026-12-13.html",
     "source_urls": [
       "https://www.engadget.com/2335235/when-is-cellular-smartwatch-worth-it/"
-    ]
-  },
-  {
-    "id": "google-s-new-pixel-widget-creator-lets-you-build-custom-home-screen-widgets-2026-12-13",
-    "title": "Google’s New Pixel Widget Creator Lets You Build Custom Home‑Screen Widgets",
-    "description": "Google’s latest Pixel widget tool gives users a drag‑and‑drop interface to create personalized widgets, but limits readability when customizing text.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-13",
-    "readTime": "3 min read",
-    "excerpt": "Google’s latest Pixel widget tool gives users a drag‑and‑drop interface to create personalized widgets, but limits readability when customizing text.",
-    "page": "articles/google-s-new-pixel-widget-creator-lets-you-build-custom-home-screen-widgets-2026-12-13.html",
-    "source_urls": [
-      "https://www.xda-developers.com/googles-new-pixel-widget-creator-hands-on/"
     ]
   }
 ]
