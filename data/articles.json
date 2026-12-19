@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-rolls-out-gemini-powered-enhancements-to-android-messages-2026-12-19",
+    "title": "Google Rolls Out Gemini‑Powered Enhancements to Android Messages",
+    "description": "Google expands Gemini AI integration into Android Messages, adding new features and deeper context for users.",
+    "category": "Software",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-19",
+    "readTime": "3 min read",
+    "excerpt": "Google expands Gemini AI integration into Android Messages, adding new features and deeper context for users.",
+    "page": "articles/google-rolls-out-gemini-powered-enhancements-to-android-messages-2026-12-19.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/"
+    ]
+  },
+  {
     "id": "ai-driven-cyberattacks-surge-leaving-cisos-alarmed-2026-12-19",
     "title": "AI‑Driven Cyberattacks Surge, Leaving CISOs Alarmed",
     "description": "A sharp rise in AI‑powered cyberattacks has put chief information security officers on high alert, raising concerns about defenses against both criminal and state actors.",
@@ -1780,24 +1798,6 @@
     "page": "articles/ai-security-risks-create-a-closing-window-of-peril-for-critical-infrastructure-2026-12-13.html",
     "source_urls": [
       "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"
-    ]
-  },
-  {
-    "id": "huawei-watch-d3-breaks-new-ground-with-blood-pressure-monitoring-2026-12-13",
-    "title": "Huawei Watch D3 Breaks New Ground with Blood‑Pressure Monitoring",
-    "description": "Huawei’s latest smartwatch, the Watch D3, now tracks blood pressure, a feature that rivals none of its competitors yet.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-13",
-    "readTime": "3 min read",
-    "excerpt": "Huawei’s latest smartwatch, the Watch D3, now tracks blood pressure, a feature that rivals none of its competitors yet.",
-    "page": "articles/huawei-watch-d3-breaks-new-ground-with-blood-pressure-monitoring-2026-12-13.html",
-    "source_urls": [
-      "https://www.xda-developers.com/huawei-watch-d3-smartwatch-does-something-google-samsung-cant-manage-yet/"
     ]
   }
 ]
