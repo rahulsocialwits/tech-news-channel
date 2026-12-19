@@ -1,5 +1,23 @@
 [
   {
+    "id": "nintendo-unveils-ai-powered-lossless-compression-to-shrink-game-files-2026-12-19",
+    "title": "Nintendo Unveils AI‑Powered Lossless Compression to Shrink Game Files",
+    "description": "Nintendo’s new patent details an AI method that reduces download sizes without quality loss, promising faster load times and smaller cartridges.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Software"
+    ],
+    "feature_image": "",
+    "date": "2026-12-19",
+    "readTime": "3 min read",
+    "excerpt": "Nintendo’s new patent details an AI method that reduces download sizes without quality loss, promising faster load times and smaller cartridges.",
+    "page": "articles/nintendo-unveils-ai-powered-lossless-compression-to-shrink-game-files-2026-12-19.html",
+    "source_urls": [
+      "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times"
+    ]
+  },
+  {
     "id": "micron-reports-record-86-7-gross-margin-amid-memory-price-surge-2026-12-19",
     "title": "Micron Reports Record 86.7% Gross Margin Amid Memory Price Surge",
     "description": "Micron’s latest earnings show a 621% revenue jump and an 86.7% gross margin driven by higher DRAM prices, signaling strong demand for memory chips.",
@@ -1779,24 +1797,6 @@
     "page": "articles/esp32-c3-air-quality-monitor-turns-exhaust-fans-on-itself-2026-12-13.html",
     "source_urls": [
       "https://www.xda-developers.com/someone-used-an-esp32-c3-to-make-an-air-quality-monitor-that-automatically-turns-on-exhaust-fans/"
-    ]
-  },
-  {
-    "id": "when-is-a-cellular-smartwatch-worth-the-extra-data-plan-cost-2026-12-13",
-    "title": "When Is a Cellular Smartwatch Worth the Extra Data Plan Cost?",
-    "description": "Explore the real benefits of adding a data plan to your smartwatch and when it makes sense to pay the extra monthly fee.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-13",
-    "readTime": "3 min read",
-    "excerpt": "Explore the real benefits of adding a data plan to your smartwatch and when it makes sense to pay the extra monthly fee.",
-    "page": "articles/when-is-a-cellular-smartwatch-worth-the-extra-data-plan-cost-2026-12-13.html",
-    "source_urls": [
-      "https://www.engadget.com/2335235/when-is-cellular-smartwatch-worth-it/"
     ]
   }
 ]
