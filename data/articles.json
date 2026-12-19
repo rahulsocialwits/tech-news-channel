@@ -1,5 +1,23 @@
 [
   {
+    "id": "old-android-phone-becomes-affordable-linux-desktop-thin-client-2026-12-19",
+    "title": "Old Android Phone Becomes Affordable Linux Desktop Thin Client",
+    "description": "A budget Android device can now run a full Linux desktop, offering a cheap thin‑client solution for users and developers.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-19",
+    "readTime": "3 min read",
+    "excerpt": "A budget Android device can now run a full Linux desktop, offering a cheap thin‑client solution for users and developers.",
+    "page": "articles/old-android-phone-becomes-affordable-linux-desktop-thin-client-2026-12-19.html",
+    "source_urls": [
+      "https://www.xda-developers.com/my-old-android-phone-runs-a-full-linux-desktop-now/"
+    ]
+  },
+  {
     "id": "openai-unveils-gpt-live-1-2-adding-voice-and-video-to-live-interaction-2026-12-19",
     "title": "OpenAI Unveils GPT‑Live‑1.2, Adding Voice and Video to Live Interaction",
     "description": "OpenAI’s new GPT‑Live‑1.2 version expands real‑time chat with enhanced voice and video capabilities, boosting its live‑interaction platform.",
@@ -1779,24 +1797,6 @@
     "page": "articles/unlocking-samsung-s-hidden-camera-power-5-settings-that-deliver-studio-quality-photos-2026-12-13.html",
     "source_urls": [
       "https://www.engadget.com/2338767/change-samsung-camera-settings-for-better-photos/"
-    ]
-  },
-  {
-    "id": "windows-11-s-built-in-features-cut-peripheral-costs-for-home-users-2026-12-13",
-    "title": "Windows 11’s Built‑In Features Cut Peripheral Costs for Home Users",
-    "description": "Windows 11 now includes native tools that replace many third‑party peripherals, saving users up to $300 on accessories.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-13",
-    "readTime": "3 min read",
-    "excerpt": "Windows 11 now includes native tools that replace many third‑party peripherals, saving users up to $300 on accessories.",
-    "page": "articles/windows-11-s-built-in-features-cut-peripheral-costs-for-home-users-2026-12-13.html",
-    "source_urls": [
-      "https://www.xda-developers.com/i-almost-spent-400-on-peripherals-for-my-pc-but-windows-11-already-does-their-jobs/"
     ]
   }
 ]
