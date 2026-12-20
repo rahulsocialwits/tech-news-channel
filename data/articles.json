@@ -1,5 +1,23 @@
 [
   {
+    "id": "tsa-updates-20-unexpected-gadgets-you-can-now-bring-on-board-2026-12-20",
+    "title": "TSA Updates: 20 Unexpected Gadgets You Can Now Bring on Board",
+    "description": "The TSA has expanded its list of allowed carry‑on items, letting travelers bring a surprising array of gadgets that were previously restricted.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-20",
+    "readTime": "3 min read",
+    "excerpt": "The TSA has expanded its list of allowed carry‑on items, letting travelers bring a surprising array of gadgets that were previously restricted.",
+    "page": "articles/tsa-updates-20-unexpected-gadgets-you-can-now-bring-on-board-2026-12-20.html",
+    "source_urls": [
+      "https://www.engadget.com/2345444/unexpected-gadgets-allowed-take-through-tsa/"
+    ]
+  },
+  {
     "id": "rolling-square-s-await-turns-digital-photography-into-a-hassle-free-print-experience-2026-12-20",
     "title": "Rolling Square’s Await Turns Digital Photography Into a Hassle‑Free Print Experience",
     "description": "The new Await camera from Rolling Square lets users capture grainy, nostalgic photos and automatically send them to a print shop, eliminating the need for a screen or editing software.",
@@ -1774,24 +1792,6 @@
     "page": "articles/lab-grown-diamonds-cool-ai-chips-y-combinator-startup-kara-raises-8-2-m-2026-12-14.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
-    ]
-  },
-  {
-    "id": "tsmc-targets-830-fold-ai-memory-bandwidth-leap-by-2029-2026-12-14",
-    "title": "TSMC Targets 830‑Fold AI Memory Bandwidth Leap by 2029",
-    "description": "TSMC plans 3D‑stacked SRAM to boost AI accelerator bandwidth to unprecedented levels.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Hardware"
-    ],
-    "feature_image": "",
-    "date": "2026-12-14",
-    "readTime": "3 min read",
-    "excerpt": "TSMC plans 3D‑stacked SRAM to boost AI accelerator bandwidth to unprecedented levels.",
-    "page": "articles/tsmc-targets-830-fold-ai-memory-bandwidth-leap-by-2029-2026-12-14.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2"
     ]
   }
 ]
