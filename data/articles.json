@@ -1,5 +1,23 @@
 [
   {
+    "id": "how-to-spot-a-pre-owned-phone-a-quick-guide-for-smart-buyers-2026-12-20",
+    "title": "How to Spot a Pre‑Owned Phone: A Quick Guide for Smart Buyers",
+    "description": "Learn the key signs that a new phone might actually be a used device and avoid costly mistakes.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-20",
+    "readTime": "3 min read",
+    "excerpt": "Learn the key signs that a new phone might actually be a used device and avoid costly mistakes.",
+    "page": "articles/how-to-spot-a-pre-owned-phone-a-quick-guide-for-smart-buyers-2026-12-20.html",
+    "source_urls": [
+      "https://www.androidauthority.com/new-phone-hardware-checklist-3747401/"
+    ]
+  },
+  {
     "id": "nvidia-s-new-rules-push-cloud-providers-to-track-ai-gpu-rentals-2026-12-20",
     "title": "Nvidia’s New Rules Push Cloud Providers to Track AI GPU Rentals",
     "description": "Nvidia has issued new regulations that require cloud service providers to monitor who rents their AI GPUs, aiming to curb unauthorized access and remote‑access risks.",
@@ -1777,24 +1795,6 @@
     "page": "articles/turn-your-smartphone-into-a-pocket-sized-thermal-camera-with-a-simple-plug-in-2026-12-14.html",
     "source_urls": [
       "https://www.engadget.com/2339400/how-to-turn-smartphone-into-thermal-camera/"
-    ]
-  },
-  {
-    "id": "windows-11-update-leaves-users-with-a-gigabyte-sized-leftover-folder-2026-12-14",
-    "title": "Windows 11 Update Leaves Users with a Gigabyte‑Sized Leftover Folder",
-    "description": "A recent Windows 11 update can leave a Windows.old folder that consumes several gigabytes of disk space, according to Engadget.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-14",
-    "readTime": "3 min read",
-    "excerpt": "A recent Windows 11 update can leave a Windows.old folder that consumes several gigabytes of disk space, according to Engadget.",
-    "page": "articles/windows-11-update-leaves-users-with-a-gigabyte-sized-leftover-folder-2026-12-14.html",
-    "source_urls": [
-      "https://www.engadget.com/2339178/one-leftover-folder-hogging-gigabytes-windows-11-update/"
     ]
   }
 ]
