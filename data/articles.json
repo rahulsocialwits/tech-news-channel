@@ -1,5 +1,23 @@
 [
   {
+    "id": "esp32-s3-becomes-offline-multiplayer-game-server-with-wifi-games-2026-12-20",
+    "title": "ESP32‑S3 Becomes Offline Multiplayer Game Server with Wifi‑Games",
+    "description": "XDA Developers shows how to turn an ESP32‑S3 into a local multiplayer game server, enabling offline play without internet.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-20",
+    "readTime": "3 min read",
+    "excerpt": "XDA Developers shows how to turn an ESP32‑S3 into a local multiplayer game server, enabling offline play without internet.",
+    "page": "articles/esp32-s3-becomes-offline-multiplayer-game-server-with-wifi-games-2026-12-20.html",
+    "source_urls": [
+      "https://www.xda-developers.com/wifi-games-turns-your-esp32-s3-into-an-offline-multiplayer-game-server/"
+    ]
+  },
+  {
     "id": "google-maps-decodes-traffic-lines-what-the-colors-really-mean-2026-12-20",
     "title": "Google Maps Decodes Traffic Lines: What the Colors Really Mean",
     "description": "Google Maps uses color-coded lines to show traffic speed and flow. Learn what each hue indicates and how it helps drivers navigate congestion.",
@@ -1776,24 +1794,6 @@
     "page": "articles/google-s-vizag-data-centre-a-new-benchmark-for-global-cloud-infrastructure-2026-12-14.html",
     "source_urls": [
       "https://www.thehindu.com/news/national/andhra-pradesh/modi-checks-on-google-data-centre-in-vizag-during-miami-meeting-with-sundar-pichai/article71813055.ece"
-    ]
-  },
-  {
-    "id": "samsung-eyes-gold-edition-galaxy-watch-9-and-watch-ultra-2-to-capture-golfers-2026-12-14",
-    "title": "Samsung Eyes Gold‑Edition Galaxy Watch 9 and Watch Ultra 2 to Capture Golfers",
-    "description": "Samsung plans limited‑edition gold watches aimed at golf enthusiasts, featuring premium finishes and sport‑specific features.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-14",
-    "readTime": "3 min read",
-    "excerpt": "Samsung plans limited‑edition gold watches aimed at golf enthusiasts, featuring premium finishes and sport‑specific features.",
-    "page": "articles/samsung-eyes-gold-edition-galaxy-watch-9-and-watch-ultra-2-to-capture-golfers-2026-12-14.html",
-    "source_urls": [
-      "https://www.androidauthority.com/samsung-galaxy-watch-ultra-2-golf-edition-3745932/"
     ]
   }
 ]
