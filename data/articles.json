@@ -1,5 +1,24 @@
 [
   {
+    "id": "google-nest-cam-gets-2k-update-blink-security-cameras-urged-to-change-settings-2026-12-20",
+    "title": "Google Nest Cam Gets 2K Update, Blink Security Cameras Urged to Change Settings",
+    "description": "Google’s 5‑year‑old Nest Cam models are slated for a 2K hardware update, while Blink owners should tweak settings to secure footage and preserve battery life.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-20",
+    "readTime": "3 min read",
+    "excerpt": "Google’s 5‑year‑old Nest Cam models are slated for a 2K hardware update, while Blink owners should tweak settings to secure footage and preserve battery life.",
+    "page": "articles/google-nest-cam-gets-2k-update-blink-security-cameras-urged-to-change-settings-2026-12-20.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/20/google-nest-cam-floodlight-2nd-gen-2k-leak/",
+      "https://www.engadget.com/2345423/change-these-settings-blink-security-cameras-right-away/"
+    ]
+  },
+  {
     "id": "tsa-updates-20-unexpected-gadgets-you-can-now-bring-on-board-2026-12-20",
     "title": "TSA Updates: 20 Unexpected Gadgets You Can Now Bring on Board",
     "description": "The TSA has expanded its list of allowed carry‑on items, letting travelers bring a surprising array of gadgets that were previously restricted.",
@@ -1774,24 +1793,6 @@
     "source_urls": [
       "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
       "https://www.thehindu.com/sci-tech/technology/microsoft-says-network-level-issue-identified-in-west-europe-impacting-microsoft-365-services/article71815209.ece"
-    ]
-  },
-  {
-    "id": "lab-grown-diamonds-cool-ai-chips-y-combinator-startup-kara-raises-8-2-m-2026-12-14",
-    "title": "Lab‑Grown Diamonds Cool AI Chips, Y Combinator Startup Kara Raises $8.2 M",
-    "description": "Y Combinator‑backed Kara has secured $8.2 M to use lab‑grown diamonds as a cost‑effective heat spreader for AI processors.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-14",
-    "readTime": "3 min read",
-    "excerpt": "Y Combinator‑backed Kara has secured $8.2 M to use lab‑grown diamonds as a cost‑effective heat spreader for AI processors.",
-    "page": "articles/lab-grown-diamonds-cool-ai-chips-y-combinator-startup-kara-raises-8-2-m-2026-12-14.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
     ]
   }
 ]
