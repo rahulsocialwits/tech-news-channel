@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-maps-decodes-traffic-lines-what-the-colors-really-mean-2026-12-20",
+    "title": "Google Maps Decodes Traffic Lines: What the Colors Really Mean",
+    "description": "Google Maps uses color-coded lines to show traffic speed and flow. Learn what each hue indicates and how it helps drivers navigate congestion.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Gadgets"
+    ],
+    "feature_image": "",
+    "date": "2026-12-20",
+    "readTime": "3 min read",
+    "excerpt": "Google Maps uses color-coded lines to show traffic speed and flow. Learn what each hue indicates and how it helps drivers navigate congestion.",
+    "page": "articles/google-maps-decodes-traffic-lines-what-the-colors-really-mean-2026-12-20.html",
+    "source_urls": [
+      "https://www.engadget.com/2345348/google-maps-different-lines-meaning/"
+    ]
+  },
+  {
     "id": "tesla-s-8-b-terafab-chip-facility-sets-new-benchmark-for-semiconductor-r-d-2026-12-20",
     "title": "Tesla’s $8 B Terafab Chip Facility Sets New Benchmark for Semiconductor R&D",
     "description": "Tesla’s latest semiconductor research center, the Terafab, will cost $8 billion and outsize America’s biggest chip labs.",
@@ -1776,25 +1794,6 @@
     "page": "articles/samsung-eyes-gold-edition-galaxy-watch-9-and-watch-ultra-2-to-capture-golfers-2026-12-14.html",
     "source_urls": [
       "https://www.androidauthority.com/samsung-galaxy-watch-ultra-2-golf-edition-3745932/"
-    ]
-  },
-  {
-    "id": "microsoft-azure-outage-grounds-over-250-indigo-flights-prompting-rapid-service-restoration-2026-12-14",
-    "title": "Microsoft Azure Outage Grounds Over 250 IndiGo Flights, Prompting Rapid Service Restoration",
-    "description": "A widespread Azure outage disrupted IndiGo’s operations, leaving hundreds of passengers stranded as Microsoft swiftly restored services.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-14",
-    "readTime": "3 min read",
-    "excerpt": "A widespread Azure outage disrupted IndiGo’s operations, leaving hundreds of passengers stranded as Microsoft swiftly restored services.",
-    "page": "articles/microsoft-azure-outage-grounds-over-250-indigo-flights-prompting-rapid-service-restoration-2026-12-14.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/microsoft-restores-services-after-azure-outage-that-grounded-over-250-indigo-flights/article71813079.ece",
-      "https://indianexpress.com/article/technology/tech-news-technology/microsoft-azure-outage-5-things-to-know-11004831/"
     ]
   }
 ]
