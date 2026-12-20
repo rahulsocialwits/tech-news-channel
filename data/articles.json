@@ -1,5 +1,23 @@
 [
   {
+    "id": "new-gaming-pcs-ship-with-refurbished-ram-to-combat-memory-shortage-2026-12-20",
+    "title": "New Gaming PCs Ship with Refurbished RAM to Combat Memory Shortage",
+    "description": "Unitcom’s Memory Re line pairs Ryzen CPUs with single refurbished 16GB DDR4 sticks, addressing the 2026 memory shortage in gaming PCs.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Gaming"
+    ],
+    "feature_image": "",
+    "date": "2026-12-20",
+    "readTime": "3 min read",
+    "excerpt": "Unitcom’s Memory Re line pairs Ryzen CPUs with single refurbished 16GB DDR4 sticks, addressing the 2026 memory shortage in gaming PCs.",
+    "page": "articles/new-gaming-pcs-ship-with-refurbished-ram-to-combat-memory-shortage-2026-12-20.html",
+    "source_urls": [
+      "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112"
+    ]
+  },
+  {
     "id": "raspberry-pi-to-shut-flagship-cambridge-store-as-company-shifts-focus-2026-12-20",
     "title": "Raspberry Pi to Shut Flagship Cambridge Store as Company Shifts Focus",
     "description": "Raspberry Pi announced the closure of its flagship Cambridge store, signaling a strategic pivot toward online sales and future pop‑up events.",
@@ -1779,24 +1797,6 @@
       "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
       "https://www.androidauthority.com/iphone-18-pro-charging-test-3745183/",
       "https://www.engadget.com/2338830/what-computers-looked-like-1980s-vs-today/"
-    ]
-  },
-  {
-    "id": "samsung-galaxy-phones-reveal-hidden-wi-fi-dead-zones-in-your-home-2026-12-14",
-    "title": "Samsung Galaxy Phones Reveal Hidden Wi‑Fi Dead Zones in Your Home",
-    "description": "A new Samsung Galaxy feature lets users map Wi‑Fi coverage gaps using a built‑in tool, helping homeowners improve network reach.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-14",
-    "readTime": "3 min read",
-    "excerpt": "A new Samsung Galaxy feature lets users map Wi‑Fi coverage gaps using a built‑in tool, helping homeowners improve network reach.",
-    "page": "articles/samsung-galaxy-phones-reveal-hidden-wi-fi-dead-zones-in-your-home-2026-12-14.html",
-    "source_urls": [
-      "https://www.engadget.com/2338832/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/"
     ]
   }
 ]
