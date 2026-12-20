@@ -1,5 +1,23 @@
 [
   {
+    "id": "tesla-s-8-b-terafab-chip-facility-sets-new-benchmark-for-semiconductor-r-d-2026-12-20",
+    "title": "Tesla’s $8 B Terafab Chip Facility Sets New Benchmark for Semiconductor R&D",
+    "description": "Tesla’s latest semiconductor research center, the Terafab, will cost $8 billion and outsize America’s biggest chip labs.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Semiconductors"
+    ],
+    "feature_image": "",
+    "date": "2026-12-20",
+    "readTime": "3 min read",
+    "excerpt": "Tesla’s latest semiconductor research center, the Terafab, will cost $8 billion and outsize America’s biggest chip labs.",
+    "page": "articles/tesla-s-8-b-terafab-chip-facility-sets-new-benchmark-for-semiconductor-r-d-2026-12-20.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex"
+    ]
+  },
+  {
     "id": "how-to-spot-a-pre-owned-phone-a-quick-guide-for-smart-buyers-2026-12-20",
     "title": "How to Spot a Pre‑Owned Phone: A Quick Guide for Smart Buyers",
     "description": "Learn the key signs that a new phone might actually be a used device and avoid costly mistakes.",
@@ -1777,24 +1795,6 @@
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/microsoft-restores-services-after-azure-outage-that-grounded-over-250-indigo-flights/article71813079.ece",
       "https://indianexpress.com/article/technology/tech-news-technology/microsoft-azure-outage-5-things-to-know-11004831/"
-    ]
-  },
-  {
-    "id": "turn-your-smartphone-into-a-pocket-sized-thermal-camera-with-a-simple-plug-in-2026-12-14",
-    "title": "Turn Your Smartphone Into a Pocket‑Sized Thermal Camera with a Simple Plug‑In",
-    "description": "A new infrared sensor attachment lets Android and iOS phones capture heat signatures, offering a low‑cost alternative to dedicated thermal cameras.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-14",
-    "readTime": "3 min read",
-    "excerpt": "A new infrared sensor attachment lets Android and iOS phones capture heat signatures, offering a low‑cost alternative to dedicated thermal cameras.",
-    "page": "articles/turn-your-smartphone-into-a-pocket-sized-thermal-camera-with-a-simple-plug-in-2026-12-14.html",
-    "source_urls": [
-      "https://www.engadget.com/2339400/how-to-turn-smartphone-into-thermal-camera/"
     ]
   }
 ]
