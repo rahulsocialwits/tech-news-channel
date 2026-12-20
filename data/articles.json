@@ -1,5 +1,22 @@
 [
   {
+    "id": "amd-breaks-barriers-by-running-763-billion-parameter-ai-model-on-a-single-192gb-ryzen-chip-2026-12-20",
+    "title": "AMD Breaks Barriers by Running 763‑Billion‑Parameter AI Model on a Single 192GB Ryzen Chip",
+    "description": "AMD demonstrates that a single high‑capacity Ryzen chip can power the world’s largest AI model, pushing the limits of consumer‑grade hardware.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-20",
+    "readTime": "3 min read",
+    "excerpt": "AMD demonstrates that a single high‑capacity Ryzen chip can power the world’s largest AI model, pushing the limits of consumer‑grade hardware.",
+    "page": "articles/amd-breaks-barriers-by-running-763-billion-parameter-ai-model-on-a-single-192gb-ryzen-chip-2026-12-20.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter"
+    ]
+  },
+  {
     "id": "us-ai-data-centers-could-match-canada-s-2024-emissions-report-warns-2026-12-20",
     "title": "US AI Data Centers Could Match Canada’s 2024 Emissions, Report Warns",
     "description": "A new study warns that 130 proposed natural‑gas power plants for AI data centers in the United States could rival Canada’s entire 2024 greenhouse‑gas emissions, highlighting the need for cleaner energy solutions.",
@@ -1775,24 +1792,6 @@
     "page": "articles/azure-outages-in-2026-a-timeline-of-disruptions-2026-12-14.html",
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/microsoft-outages-in-2026-a-timeline/article71813748.ece"
-    ]
-  },
-  {
-    "id": "lineageos-expands-to-odin3-portal-and-retroid-pocket-duo-boosting-android-gaming-handhelds-2026-12-14",
-    "title": "LineageOS Expands to Odin3 Portal and Retroid Pocket Duo, Boosting Android Gaming Handhelds",
-    "description": "LineageOS now officially supports the Odin3 Portal and Retroid Pocket Duo, giving Android gaming enthusiasts more options for custom ROMs.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-14",
-    "readTime": "3 min read",
-    "excerpt": "LineageOS now officially supports the Odin3 Portal and Retroid Pocket Duo, giving Android gaming enthusiasts more options for custom ROMs.",
-    "page": "articles/lineageos-expands-to-odin3-portal-and-retroid-pocket-duo-boosting-android-gaming-handhelds-2026-12-14.html",
-    "source_urls": [
-      "https://9to5google.com/2026/12/14/lineageos-now-officially-supports-the-odin3-portal-and-retroid-pocket/"
     ]
   }
 ]
