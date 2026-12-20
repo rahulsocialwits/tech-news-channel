@@ -1,5 +1,23 @@
 [
   {
+    "id": "nvidia-s-new-rules-push-cloud-providers-to-track-ai-gpu-rentals-2026-12-20",
+    "title": "Nvidia’s New Rules Push Cloud Providers to Track AI GPU Rentals",
+    "description": "Nvidia has issued new regulations that require cloud service providers to monitor who rents their AI GPUs, aiming to curb unauthorized access and remote‑access risks.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-20",
+    "readTime": "3 min read",
+    "excerpt": "Nvidia has issued new regulations that require cloud service providers to monitor who rents their AI GPUs, aiming to curb unauthorized access and remote‑access risks.",
+    "page": "articles/nvidia-s-new-rules-push-cloud-providers-to-track-ai-gpu-rentals-2026-12-20.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays"
+    ]
+  },
+  {
     "id": "asus-rog-strix-xg259qwpg-ace-25-inch-oled-monitor-sets-new-esports-benchmark-2026-12-20",
     "title": "Asus ROG Strix XG259QWPG Ace: 25‑inch OLED Monitor Sets New eSports Benchmark",
     "description": "The new 25‑inch OLED eSports monitor from Asus delivers 540 Hz refresh, FHD resolution and a Tandem WOLED panel designed for competitive play.",
@@ -1777,24 +1795,6 @@
     "page": "articles/windows-11-update-leaves-users-with-a-gigabyte-sized-leftover-folder-2026-12-14.html",
     "source_urls": [
       "https://www.engadget.com/2339178/one-leftover-folder-hogging-gigabytes-windows-11-update/"
-    ]
-  },
-  {
-    "id": "google-pixel-s-now-playing-gets-a-major-upgrade-expanding-beyond-music-discovery-2026-12-14",
-    "title": "Google Pixel’s Now Playing Gets a Major Upgrade, Expanding Beyond Music Discovery",
-    "description": "Google Pixel’s Now Playing feature is set to evolve into a full‑featured media hub, offering richer music discovery and integration with Google services.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-14",
-    "readTime": "3 min read",
-    "excerpt": "Google Pixel’s Now Playing feature is set to evolve into a full‑featured media hub, offering richer music discovery and integration with Google services.",
-    "page": "articles/google-pixel-s-now-playing-gets-a-major-upgrade-expanding-beyond-music-discovery-2026-12-14.html",
-    "source_urls": [
-      "https://www.androidauthority.com/google-pixel-now-playing-upgrade-3745876/"
     ]
   }
 ]
