@@ -1,5 +1,23 @@
 [
   {
+    "id": "raspberry-pi-to-shut-flagship-cambridge-store-as-company-shifts-focus-2026-12-20",
+    "title": "Raspberry Pi to Shut Flagship Cambridge Store as Company Shifts Focus",
+    "description": "Raspberry Pi announced the closure of its flagship Cambridge store, signaling a strategic pivot toward online sales and future pop‑up events.",
+    "category": "Startups",
+    "labels": [
+      "Startups",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-20",
+    "readTime": "3 min read",
+    "excerpt": "Raspberry Pi announced the closure of its flagship Cambridge store, signaling a strategic pivot toward online sales and future pop‑up events.",
+    "page": "articles/raspberry-pi-to-shut-flagship-cambridge-store-as-company-shifts-focus-2026-12-20.html",
+    "source_urls": [
+      "https://www.tomshardware.com/raspberry-pi/raspberry-pi-confirms-it-will-close-its-flagship-store-in-cambridge-firm-gives-no-reason-for-dec-31-shutdown-hasnt-ruled-out-future-pop-up-stores"
+    ]
+  },
+  {
     "id": "xteink-x4-classic-a-budget-mini-reader-that-keeps-you-engaged-2026-12-19",
     "title": "Xteink X4 Classic: A Budget Mini‑Reader That Keeps You Engaged",
     "description": "The $59 Xteink X4 Classic offers a solid e‑ink experience, but its app store can pull users into distractions.",
@@ -1779,24 +1797,6 @@
     "page": "articles/samsung-galaxy-phones-reveal-hidden-wi-fi-dead-zones-in-your-home-2026-12-14.html",
     "source_urls": [
       "https://www.engadget.com/2338832/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/"
-    ]
-  },
-  {
-    "id": "uniformation-s10-a-resin-3d-printer-that-automates-the-messy-parts-2026-12-13",
-    "title": "Uniformation S10: A Resin 3D Printer That Automates the Messy Parts",
-    "description": "Uniformation’s S10 resin printer brings a built‑in wash station and heated drying to the home lab, reducing post‑print cleanup while adding safety features like a heated vat and air filtration.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-13",
-    "readTime": "3 min read",
-    "excerpt": "Uniformation’s S10 resin printer brings a built‑in wash station and heated drying to the home lab, reducing post‑print cleanup while adding safety features like a heated vat and air filtration.",
-    "page": "articles/uniformation-s10-a-resin-3d-printer-that-automates-the-messy-parts-2026-12-13.html",
-    "source_urls": [
-      "https://www.tomshardware.com/3d-printing/uniformation-s10-resin-3d-printer-review-less-mess-with-automated-washing-and-drying"
     ]
   }
 ]
