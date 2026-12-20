@@ -1,5 +1,23 @@
 [
   {
+    "id": "at-t-offers-new-iphone-deals-with-trade-ins-and-flexible-plans-2026-12-20",
+    "title": "AT&T Offers New iPhone Deals with Trade‑Ins and Flexible Plans",
+    "description": "AT&T unveils a lineup of iPhone offers featuring trade‑in options and a range of data plans to attract new and existing customers.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-20",
+    "readTime": "3 min read",
+    "excerpt": "AT&T unveils a lineup of iPhone offers featuring trade‑in options and a range of data plans to attract new and existing customers.",
+    "page": "articles/at-t-offers-new-iphone-deals-with-trade-ins-and-flexible-plans-2026-12-20.html",
+    "source_urls": [
+      "https://www.wired.com/story/best-atandt-iphone-deal/"
+    ]
+  },
+  {
     "id": "apple-tv-gets-automatic-software-updates-making-it-easier-to-stay-current-2026-12-20",
     "title": "Apple TV Gets Automatic Software Updates, Making It Easier to Stay Current",
     "description": "Apple’s streaming box now supports automatic tvOS updates, ensuring users receive the latest features and security patches without manual intervention.",
@@ -1774,24 +1792,6 @@
     "page": "articles/outlook-s-new-one-click-mass-delete-feature-lets-users-reclaim-storage-fast-2026-12-14.html",
     "source_urls": [
       "https://www.engadget.com/2339146/outlook-mass-delete-all-emails-easy-way/"
-    ]
-  },
-  {
-    "id": "lego-powered-3d-scanner-turns-smartphones-into-photogrammetry-workstations-2026-12-14",
-    "title": "LEGO‑Powered 3D Scanner Turns Smartphones Into Photogrammetry Workstations",
-    "description": "An enthusiast builds a low‑cost, open‑source 3D scanner using LEGO bricks and an ESP32 microcontroller, enabling anyone to capture detailed 3D models with a smartphone.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-14",
-    "readTime": "3 min read",
-    "excerpt": "An enthusiast builds a low‑cost, open‑source 3D scanner using LEGO bricks and an ESP32 microcontroller, enabling anyone to capture detailed 3D models with a smartphone.",
-    "page": "articles/lego-powered-3d-scanner-turns-smartphones-into-photogrammetry-workstations-2026-12-14.html",
-    "source_urls": [
-      "https://www.tomshardware.com/3d-printing/3d-scanning/enthusiast-builds-open-source-photogrammetry-3d-scanner-using-lego-and-an-esp32-microcontroller-handles-servo-motors-to-manipulate-subject-automatically-captures-images-on-smartphone-via-bluetooth"
     ]
   }
 ]
