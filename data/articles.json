@@ -1,5 +1,23 @@
 [
   {
+    "id": "asus-rog-strix-xg259qwpg-ace-25-inch-oled-monitor-sets-new-esports-benchmark-2026-12-20",
+    "title": "Asus ROG Strix XG259QWPG Ace: 25‑inch OLED Monitor Sets New eSports Benchmark",
+    "description": "The new 25‑inch OLED eSports monitor from Asus delivers 540 Hz refresh, FHD resolution and a Tandem WOLED panel designed for competitive play.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-20",
+    "readTime": "3 min read",
+    "excerpt": "The new 25‑inch OLED eSports monitor from Asus delivers 540 Hz refresh, FHD resolution and a Tandem WOLED panel designed for competitive play.",
+    "page": "articles/asus-rog-strix-xg259qwpg-ace-25-inch-oled-monitor-sets-new-esports-benchmark-2026-12-20.html",
+    "source_urls": [
+      "https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg259qwpg-ace-25-inch-oled-esports-gaming-monitor-review"
+    ]
+  },
+  {
     "id": "new-gaming-pcs-ship-with-refurbished-ram-to-combat-memory-shortage-2026-12-20",
     "title": "New Gaming PCs Ship with Refurbished RAM to Combat Memory Shortage",
     "description": "Unitcom’s Memory Re line pairs Ryzen CPUs with single refurbished 16GB DDR4 sticks, addressing the 2026 memory shortage in gaming PCs.",
@@ -1777,26 +1795,6 @@
     "page": "articles/google-pixel-s-now-playing-gets-a-major-upgrade-expanding-beyond-music-discovery-2026-12-14.html",
     "source_urls": [
       "https://www.androidauthority.com/google-pixel-now-playing-upgrade-3745876/"
-    ]
-  },
-  {
-    "id": "apple-eyes-smart-glasses-and-a-surge-of-iphones-for-2027-2026-12-14",
-    "title": "Apple Eyes Smart Glasses and a Surge of iPhones for 2027",
-    "description": "Apple plans a wave of new iPhones and may launch smart glasses in 2027 to celebrate the iPhone’s 20th anniversary.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-14",
-    "readTime": "3 min read",
-    "excerpt": "Apple plans a wave of new iPhones and may launch smart glasses in 2027 to celebrate the iPhone’s 20th anniversary.",
-    "page": "articles/apple-eyes-smart-glasses-and-a-surge-of-iphones-for-2027-2026-12-14.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "https://www.androidauthority.com/iphone-18-pro-charging-test-3745183/",
-      "https://www.engadget.com/2338830/what-computers-looked-like-1980s-vs-today/"
     ]
   }
 ]
