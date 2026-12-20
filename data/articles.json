@@ -1,5 +1,23 @@
 [
   {
+    "id": "us-ai-data-centers-could-match-canada-s-2024-emissions-report-warns-2026-12-20",
+    "title": "US AI Data Centers Could Match Canada’s 2024 Emissions, Report Warns",
+    "description": "A new study warns that 130 proposed natural‑gas power plants for AI data centers in the United States could rival Canada’s entire 2024 greenhouse‑gas emissions, highlighting the need for cleaner energy solutions.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-20",
+    "readTime": "3 min read",
+    "excerpt": "A new study warns that 130 proposed natural‑gas power plants for AI data centers in the United States could rival Canada’s entire 2024 greenhouse‑gas emissions, highlighting the need for cleaner energy solutions.",
+    "page": "articles/us-ai-data-centers-could-match-canada-s-2024-emissions-report-warns-2026-12-20.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors"
+    ]
+  },
+  {
     "id": "chromebooks-to-stop-receiving-updates-in-2027-users-can-still-use-devices-2026-12-20",
     "title": "Chromebooks to Stop Receiving Updates in 2027, Users Can Still Use Devices",
     "description": "Chromebook owners learn that official updates will end in 2027, but the devices will remain functional with some limitations.",
@@ -1775,24 +1793,6 @@
     "page": "articles/lineageos-expands-to-odin3-portal-and-retroid-pocket-duo-boosting-android-gaming-handhelds-2026-12-14.html",
     "source_urls": [
       "https://9to5google.com/2026/12/14/lineageos-now-officially-supports-the-odin3-portal-and-retroid-pocket/"
-    ]
-  },
-  {
-    "id": "indigo-flights-disrupted-as-microsoft-azure-storage-outage-hits-indian-airlines-2026-12-14",
-    "title": "IndiGo Flights Disrupted as Microsoft Azure Storage Outage Hits Indian Airlines",
-    "description": "A Microsoft Azure outage caused widespread flight cancellations for IndiGo, affecting 51,000 passengers and prompting a swift response from the Civil Aviation Ministry.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-14",
-    "readTime": "3 min read",
-    "excerpt": "A Microsoft Azure outage caused widespread flight cancellations for IndiGo, affecting 51,000 passengers and prompting a swift response from the Civil Aviation Ministry.",
-    "page": "articles/indigo-flights-disrupted-as-microsoft-azure-storage-outage-hits-indian-airlines-2026-12-14.html",
-    "source_urls": [
-      "https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece"
     ]
   }
 ]
