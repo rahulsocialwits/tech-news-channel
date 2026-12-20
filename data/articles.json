@@ -1,5 +1,22 @@
 [
   {
+    "id": "chromebooks-to-stop-receiving-updates-in-2027-users-can-still-use-devices-2026-12-20",
+    "title": "Chromebooks to Stop Receiving Updates in 2027, Users Can Still Use Devices",
+    "description": "Chromebook owners learn that official updates will end in 2027, but the devices will remain functional with some limitations.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-20",
+    "readTime": "3 min read",
+    "excerpt": "Chromebook owners learn that official updates will end in 2027, but the devices will remain functional with some limitations.",
+    "page": "articles/chromebooks-to-stop-receiving-updates-in-2027-users-can-still-use-devices-2026-12-20.html",
+    "source_urls": [
+      "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/"
+    ]
+  },
+  {
     "id": "roku-red-light-woes-how-to-diagnose-and-fix-your-streaming-player-2026-12-20",
     "title": "Roku Red‑Light Woes: How to Diagnose and Fix Your Streaming Player",
     "description": "A guide to understanding the red‑light error on Roku devices and steps to restore streaming service.",
@@ -1776,24 +1793,6 @@
     "page": "articles/indigo-flights-disrupted-as-microsoft-azure-storage-outage-hits-indian-airlines-2026-12-14.html",
     "source_urls": [
       "https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece"
-    ]
-  },
-  {
-    "id": "google-gemini-adds-skills-to-chrome-letting-users-automate-tasks-2026-12-14",
-    "title": "Google Gemini Adds ‘Skills’ to Chrome, Letting Users Automate Tasks",
-    "description": "Google’s Gemini now offers a new skills feature in Chrome, enabling users to create custom automations for everyday tasks.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-14",
-    "readTime": "3 min read",
-    "excerpt": "Google’s Gemini now offers a new skills feature in Chrome, enabling users to create custom automations for everyday tasks.",
-    "page": "articles/google-gemini-adds-skills-to-chrome-letting-users-automate-tasks-2026-12-14.html",
-    "source_urls": [
-      "https://indianexpress.com/article/technology/tech-news-technology/google-gemini-in-chrome-skills-feature-how-to-use-11005057/"
     ]
   }
 ]
