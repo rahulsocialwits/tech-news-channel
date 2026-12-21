@@ -1,5 +1,23 @@
 [
   {
+    "id": "microsoft-365-security-settings-you-must-configure-now-2026-12-21",
+    "title": "Microsoft 365 Security Settings You Must Configure Now",
+    "description": "Five essential Microsoft 365 security settings protect your cloud data from AI‑powered phishing attacks.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-21",
+    "readTime": "3 min read",
+    "excerpt": "Five essential Microsoft 365 security settings protect your cloud data from AI‑powered phishing attacks.",
+    "page": "articles/microsoft-365-security-settings-you-must-configure-now-2026-12-21.html",
+    "source_urls": [
+      "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/"
+    ]
+  },
+  {
     "id": "google-nest-cam-gets-2k-update-blink-security-cameras-urged-to-change-settings-2026-12-20",
     "title": "Google Nest Cam Gets 2K Update, Blink Security Cameras Urged to Change Settings",
     "description": "Google’s 5‑year‑old Nest Cam models are slated for a 2K hardware update, while Blink owners should tweak settings to secure footage and preserve battery life.",
@@ -1774,25 +1792,6 @@
     "page": "articles/oracle-quickly-sells-microsoft-s-abandoned-gpus-after-contract-termination-2026-12-15.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"
-    ]
-  },
-  {
-    "id": "microsoft-365-outage-hits-europe-as-teams-sharepoint-and-onedrive-go-dark-2026-12-14",
-    "title": "Microsoft 365 Outage Hits Europe as Teams, SharePoint and OneDrive Go Dark",
-    "description": "A network‑level issue in West Europe has disrupted Microsoft 365 services, prompting Microsoft to investigate the outage affecting Teams, SharePoint, OneDrive and other cloud apps.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-14",
-    "readTime": "3 min read",
-    "excerpt": "A network‑level issue in West Europe has disrupted Microsoft 365 services, prompting Microsoft to investigate the outage affecting Teams, SharePoint, OneDrive and other cloud apps.",
-    "page": "articles/microsoft-365-outage-hits-europe-as-teams-sharepoint-and-onedrive-go-dark-2026-12-14.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
-      "https://www.thehindu.com/sci-tech/technology/microsoft-says-network-level-issue-identified-in-west-europe-impacting-microsoft-365-services/article71815209.ece"
     ]
   }
 ]
