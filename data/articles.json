@@ -1,5 +1,23 @@
 [
   {
+    "id": "motorola-s-razr-flex-27-unveiled-ahead-of-ces-a-foldable-that-stretches-the-limits-2026-12-21",
+    "title": "Motorola’s Razr Flex 27 Unveiled Ahead of CES: A Foldable That Stretches the Limits",
+    "description": "Motorola’s latest wide‑foldable, the Razr Flex 27, showcases a new design and performance specs ahead of its CES debut.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-21",
+    "readTime": "3 min read",
+    "excerpt": "Motorola’s latest wide‑foldable, the Razr Flex 27, showcases a new design and performance specs ahead of its CES debut.",
+    "page": "articles/motorola-s-razr-flex-27-unveiled-ahead-of-ces-a-foldable-that-stretches-the-limits-2026-12-21.html",
+    "source_urls": [
+      "https://www.androidauthority.com/motorola-razr-flex-27-hands-on-video-leak-3748510/"
+    ]
+  },
+  {
     "id": "xgimi-turns-projector-into-laser-engraver-while-apple-unsold-resells-store-only-accessorie-2026-12-21",
     "title": "XGIMI Turns Projector Into Laser Engraver While Apple Unsold Resells Store‑Only Accessories",
     "description": "A new laser engraver built around a projector and a resale site for Apple’s unused hardware show how makers and retailers are redefining consumer tech.",
@@ -1775,24 +1793,6 @@
     "page": "articles/google-messages-adds-smart-inbox-categories-to-help-users-prioritize-conversations-2026-12-15.html",
     "source_urls": [
       "https://www.androidauthority.com/google-messages-inbox-categories-apk-teardown-3746405/"
-    ]
-  },
-  {
-    "id": "intel-s-nova-lake-cpus-unlock-native-ddr5-8000-raising-memory-cost-concerns-2026-12-15",
-    "title": "Intel’s Nova Lake CPUs Unlock Native DDR5‑8000, Raising Memory Cost Concerns",
-    "description": "Intel’s upcoming Nova Lake desktop processors will natively support DDR5‑8000 memory, potentially making RAM more expensive than the flagship CPU.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-15",
-    "readTime": "3 min read",
-    "excerpt": "Intel’s upcoming Nova Lake desktop processors will natively support DDR5‑8000 memory, potentially making RAM more expensive than the flagship CPU.",
-    "page": "articles/intel-s-nova-lake-cpus-unlock-native-ddr5-8000-raising-memory-cost-concerns-2026-12-15.html",
-    "source_urls": [
-      "https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu"
     ]
   }
 ]
