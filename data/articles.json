@@ -1,5 +1,23 @@
 [
   {
+    "id": "from-wrist-to-home-hub-how-an-old-apple-watch-can-power-your-smart-house-2026-12-21",
+    "title": "From Wrist to Home Hub: How an Old Apple Watch Can Power Your Smart House",
+    "description": "Discover practical ways to repurpose an unused Apple Watch as a smart home controller, offering new functions and cost‑effective automation.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-21",
+    "readTime": "3 min read",
+    "excerpt": "Discover practical ways to repurpose an unused Apple Watch as a smart home controller, offering new functions and cost‑effective automation.",
+    "page": "articles/from-wrist-to-home-hub-how-an-old-apple-watch-can-power-your-smart-house-2026-12-21.html",
+    "source_urls": [
+      "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home/"
+    ]
+  },
+  {
     "id": "motorola-s-razr-flex-27-unveiled-ahead-of-ces-a-foldable-that-stretches-the-limits-2026-12-21",
     "title": "Motorola’s Razr Flex 27 Unveiled Ahead of CES: A Foldable That Stretches the Limits",
     "description": "Motorola’s latest wide‑foldable, the Razr Flex 27, showcases a new design and performance specs ahead of its CES debut.",
@@ -1775,24 +1793,6 @@
     "page": "articles/oracle-announces-full-funding-through-2030-for-ai-infrastructure-expansion-2026-12-15.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
-    ]
-  },
-  {
-    "id": "google-messages-adds-smart-inbox-categories-to-help-users-prioritize-conversations-2026-12-15",
-    "title": "Google Messages Adds Smart Inbox Categories to Help Users Prioritize Conversations",
-    "description": "Google Messages introduces new inbox categories that automatically sort messages into tabs like Primary, Social, and Promotions, aiming to reduce clutter on Android phones.",
-    "category": "Mobile",
-    "labels": [
-      "Mobile",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-15",
-    "readTime": "3 min read",
-    "excerpt": "Google Messages introduces new inbox categories that automatically sort messages into tabs like Primary, Social, and Promotions, aiming to reduce clutter on Android phones.",
-    "page": "articles/google-messages-adds-smart-inbox-categories-to-help-users-prioritize-conversations-2026-12-15.html",
-    "source_urls": [
-      "https://www.androidauthority.com/google-messages-inbox-categories-apk-teardown-3746405/"
     ]
   }
 ]
