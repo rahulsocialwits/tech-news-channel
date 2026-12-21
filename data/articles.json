@@ -1,5 +1,23 @@
 [
   {
+    "id": "axiloop-mc8-a-1-499-eight-tool-klipper-3d-printer-that-undercuts-bambu-lab-2026-12-21",
+    "title": "Axiloop MC8: A $1,499 Eight‑Tool Klipper 3D Printer That Undercuts Bambu Lab",
+    "description": "The Axiloop MC8 offers eight extruders and Klipper firmware for under $1,500, beating Bambu Lab’s H3C by about a thousand dollars.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-21",
+    "readTime": "3 min read",
+    "excerpt": "The Axiloop MC8 offers eight extruders and Klipper firmware for under $1,500, beating Bambu Lab’s H3C by about a thousand dollars.",
+    "page": "articles/axiloop-mc8-a-1-499-eight-tool-klipper-3d-printer-that-undercuts-bambu-lab-2026-12-21.html",
+    "source_urls": [
+      "https://www.tomshardware.com/3d-printing/axiloop-mc8-hands-on-usd1-499-eight-tool-klipper-3d-printer-undercuts-bambu-labs-h3c-by-usd1-000"
+    ]
+  },
+  {
     "id": "from-wrist-to-home-hub-how-an-old-apple-watch-can-power-your-smart-house-2026-12-21",
     "title": "From Wrist to Home Hub: How an Old Apple Watch Can Power Your Smart House",
     "description": "Discover practical ways to repurpose an unused Apple Watch as a smart home controller, offering new functions and cost‑effective automation.",
@@ -1775,24 +1793,6 @@
     "page": "articles/nvidia-s-shift-to-ai-landlord-model-raises-questions-for-cloud-providers-2026-12-15.html",
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/nvidia-is-turning-into-an-ai-landlord-will-its-customers-pay-the-price/article71816553.ece"
-    ]
-  },
-  {
-    "id": "oracle-announces-full-funding-through-2030-for-ai-infrastructure-expansion-2026-12-15",
-    "title": "Oracle Announces Full Funding Through 2030 for AI Infrastructure Expansion",
-    "description": "Oracle confirms it has secured sufficient capital to support its AI build‑out through 2030, underscoring the company’s commitment to cloud‑based AI services.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-15",
-    "readTime": "3 min read",
-    "excerpt": "Oracle confirms it has secured sufficient capital to support its AI build‑out through 2030, underscoring the company’s commitment to cloud‑based AI services.",
-    "page": "articles/oracle-announces-full-funding-through-2030-for-ai-infrastructure-expansion-2026-12-15.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
     ]
   }
 ]
