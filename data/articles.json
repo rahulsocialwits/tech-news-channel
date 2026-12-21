@@ -1,5 +1,23 @@
 [
   {
+    "id": "motorola-s-signature-27-launches-unlocked-ready-for-grapheneos-2026-12-21",
+    "title": "Motorola’s Signature 27 Launches Unlocked, Ready for GrapheneOS",
+    "description": "Motorola’s new Signature 27 smartphone skips carrier lock‑in and supports the secure GrapheneOS, offering a privacy‑focused option for Android users.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-21",
+    "readTime": "3 min read",
+    "excerpt": "Motorola’s new Signature 27 smartphone skips carrier lock‑in and supports the secure GrapheneOS, offering a privacy‑focused option for Android users.",
+    "page": "articles/motorola-s-signature-27-launches-unlocked-ready-for-grapheneos-2026-12-21.html",
+    "source_urls": [
+      "https://www.androidauthority.com/motorola-signature-27-graphene-os-unlocked-3748548/"
+    ]
+  },
+  {
     "id": "axiloop-mc8-a-1-499-eight-tool-klipper-3d-printer-that-undercuts-bambu-lab-2026-12-21",
     "title": "Axiloop MC8: A $1,499 Eight‑Tool Klipper 3D Printer That Undercuts Bambu Lab",
     "description": "The Axiloop MC8 offers eight extruders and Klipper firmware for under $1,500, beating Bambu Lab’s H3C by about a thousand dollars.",
@@ -1775,24 +1793,6 @@
     "page": "articles/kodiak-ai-launches-driverless-big-rigs-on-texas-highways-2026-12-15.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
-    ]
-  },
-  {
-    "id": "nvidia-s-shift-to-ai-landlord-model-raises-questions-for-cloud-providers-2026-12-15",
-    "title": "Nvidia’s Shift to AI Landlord Model Raises Questions for Cloud Providers",
-    "description": "Nvidia is moving beyond chip sales to supply complete AI systems to regional cloud providers, keeping ownership and tightening controls amid export‑control concerns.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-15",
-    "readTime": "3 min read",
-    "excerpt": "Nvidia is moving beyond chip sales to supply complete AI systems to regional cloud providers, keeping ownership and tightening controls amid export‑control concerns.",
-    "page": "articles/nvidia-s-shift-to-ai-landlord-model-raises-questions-for-cloud-providers-2026-12-15.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/nvidia-is-turning-into-an-ai-landlord-will-its-customers-pay-the-price/article71816553.ece"
     ]
   }
 ]
