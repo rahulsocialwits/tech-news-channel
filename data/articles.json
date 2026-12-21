@@ -1,5 +1,23 @@
 [
   {
+    "id": "earendil-unveils-pi-roam-an-open-source-agentic-operating-system-2026-12-21",
+    "title": "Earendil Unveils Pi Roam, an Open‑Source Agentic Operating System",
+    "description": "Earendil launches Pi Roam, a new agentic OS built on the Pi coding harness, after raising $25 million in seed funding.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-21",
+    "readTime": "3 min read",
+    "excerpt": "Earendil launches Pi Roam, a new agentic OS built on the Pi coding harness, after raising $25 million in seed funding.",
+    "page": "articles/earendil-unveils-pi-roam-an-open-source-agentic-operating-system-2026-12-21.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+    ]
+  },
+  {
     "id": "states-secure-59-million-to-protect-consumers-after-at-t-data-breaches-2026-12-21",
     "title": "States Secure $59 Million to Protect Consumers After AT&T Data Breaches",
     "description": "U.S. attorneys general recover $59 million for consumers after two AT&T data breaches exposed millions of customer records.",
@@ -1778,24 +1796,6 @@
     "page": "articles/tesla-secures-eu-approval-to-sell-assisted-driving-software-2026-12-15.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
-    ]
-  },
-  {
-    "id": "android-17-introduces-ai-seal-to-safeguard-personal-ai-data-2026-12-15",
-    "title": "Android 17 Introduces AI Seal to Safeguard Personal AI Data",
-    "description": "Google’s latest Android 17 update adds a hardware‑based AI seal that locks personal AI activity in a secure vault for select users.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-15",
-    "readTime": "3 min read",
-    "excerpt": "Google’s latest Android 17 update adds a hardware‑based AI seal that locks personal AI activity in a secure vault for select users.",
-    "page": "articles/android-17-introduces-ai-seal-to-safeguard-personal-ai-data-2026-12-15.html",
-    "source_urls": [
-      "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/"
     ]
   }
 ]
