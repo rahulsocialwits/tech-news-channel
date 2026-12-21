@@ -1,5 +1,23 @@
 [
   {
+    "id": "amd-radeon-driver-update-causes-video-playback-loop-on-rx-7000-and-some-rx-6000-gpus-2026-12-21",
+    "title": "AMD Radeon Driver Update Causes Video Playback Loop on RX 7000 and Some RX 6000 GPUs",
+    "description": "A new AMD Adrenalin 26.12.1 driver has been found to break hardware‑accelerated video playback, causing looping and stutter on Radeon RX 7000 and certain RX 6000 cards.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-21",
+    "readTime": "3 min read",
+    "excerpt": "A new AMD Adrenalin 26.12.1 driver has been found to break hardware‑accelerated video playback, causing looping and stutter on Radeon RX 7000 and certain RX 6000 cards.",
+    "page": "articles/amd-radeon-driver-update-causes-video-playback-loop-on-rx-7000-and-some-rx-6000-gpus-2026-12-21.html",
+    "source_urls": [
+      "https://www.tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch"
+    ]
+  },
+  {
     "id": "google-messages-simplifies-location-sharing-drops-sms-only-toggle-2026-12-21",
     "title": "Google Messages Simplifies Location Sharing, Drops SMS‑Only Toggle",
     "description": "Google Messages is merging its two location‑sharing options and removing the granular SMS‑only toggle, streamlining the app’s messaging experience.",
@@ -1777,24 +1795,6 @@
     "page": "articles/nvidia-halts-ai-chip-shipments-to-china-amid-export-control-debate-2026-12-15.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
-    ]
-  },
-  {
-    "id": "metlife-confirms-data-breach-after-november-cyberattack-2026-12-15",
-    "title": "MetLife Confirms Data Breach After November Cyberattack",
-    "description": "MetLife disclosed a data breach that exposed customer information following a cyberattack in November.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Security"
-    ],
-    "feature_image": "",
-    "date": "2026-12-15",
-    "readTime": "3 min read",
-    "excerpt": "MetLife disclosed a data breach that exposed customer information following a cyberattack in November.",
-    "page": "articles/metlife-confirms-data-breach-after-november-cyberattack-2026-12-15.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"
     ]
   }
 ]
