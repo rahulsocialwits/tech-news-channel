@@ -1,5 +1,23 @@
 [
   {
+    "id": "proton-launches-privacy-first-translation-service-to-rival-google-translate-2026-12-21",
+    "title": "Proton Launches Privacy‑First Translation Service to Rival Google Translate",
+    "description": "Proton’s new AI‑powered translation platform supports 75 languages and promises no data retention or model training.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-21",
+    "readTime": "3 min read",
+    "excerpt": "Proton’s new AI‑powered translation platform supports 75 languages and promises no data retention or model training.",
+    "page": "articles/proton-launches-privacy-first-translation-service-to-rival-google-translate-2026-12-21.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
+    ]
+  },
+  {
     "id": "earendil-unveils-pi-roam-an-open-source-agentic-operating-system-2026-12-21",
     "title": "Earendil Unveils Pi Roam, an Open‑Source Agentic Operating System",
     "description": "Earendil launches Pi Roam, a new agentic OS built on the Pi coding harness, after raising $25 million in seed funding.",
@@ -1778,24 +1796,6 @@
     "page": "articles/cxl-memory-expansion-moves-from-preview-to-production-at-meta-and-microsoft-2026-12-16.html",
     "source_urls": [
       "https://www.tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment"
-    ]
-  },
-  {
-    "id": "tesla-secures-eu-approval-to-sell-assisted-driving-software-2026-12-15",
-    "title": "Tesla Secures EU Approval to Sell Assisted Driving Software",
-    "description": "Tesla’s advanced driving system receives European Union approval, paving the way for broader sales across the bloc.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "AI"
-    ],
-    "feature_image": "",
-    "date": "2026-12-15",
-    "readTime": "3 min read",
-    "excerpt": "Tesla’s advanced driving system receives European Union approval, paving the way for broader sales across the bloc.",
-    "page": "articles/tesla-secures-eu-approval-to-sell-assisted-driving-software-2026-12-15.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
     ]
   }
 ]
