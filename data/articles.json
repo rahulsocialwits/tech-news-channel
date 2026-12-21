@@ -1,5 +1,23 @@
 [
   {
+    "id": "senate-passes-bill-to-tighten-ai-chip-exports-amid-china-concerns-2026-12-21",
+    "title": "Senate Passes Bill to Tighten AI Chip Exports Amid China Concerns",
+    "description": "The U.S. Senate unanimously approved new legislation that imposes stricter controls on the export of AI chips, targeting manufacturers such as NVIDIA to curb technology transfer to China.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-21",
+    "readTime": "3 min read",
+    "excerpt": "The U.S. Senate unanimously approved new legislation that imposes stricter controls on the export of AI chips, targeting manufacturers such as NVIDIA to curb technology transfer to China.",
+    "page": "articles/senate-passes-bill-to-tighten-ai-chip-exports-amid-china-concerns-2026-12-21.html",
+    "source_urls": [
+      "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/"
+    ]
+  },
+  {
     "id": "the-rise-of-smart-chess-boards-from-classic-strategy-to-connected-play-2026-12-21",
     "title": "The Rise of Smart Chess Boards: From Classic Strategy to Connected Play",
     "description": "Explore how modern smart chess boards blend traditional gameplay with online connectivity, offering new ways to learn, compete, and enjoy the game.",
@@ -1775,24 +1793,6 @@
     "page": "articles/kodak-revives-microfilm-to-shield-corporate-archives-from-cyber-threats-2026-12-15.html",
     "source_urls": [
       "https://www.technewsworld.com/story/kodak-revives-microfilm-to-keep-records-out-of-hackers-reach-180773.html?rss=1"
-    ]
-  },
-  {
-    "id": "microsoft-drops-legacy-bios-support-in-windows-11-27h2-shifting-to-uefi-only-boot-2026-12-15",
-    "title": "Microsoft Drops Legacy BIOS Support in Windows 11 27H2, Shifting to UEFI-Only Boot",
-    "description": "Microsoft has announced that Windows 11 27H2 will no longer support legacy BIOS boot, requiring UEFI for modern boot protections.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Software"
-    ],
-    "feature_image": "",
-    "date": "2026-12-15",
-    "readTime": "3 min read",
-    "excerpt": "Microsoft has announced that Windows 11 27H2 will no longer support legacy BIOS boot, requiring UEFI for modern boot protections.",
-    "page": "articles/microsoft-drops-legacy-bios-support-in-windows-11-27h2-shifting-to-uefi-only-boot-2026-12-15.html",
-    "source_urls": [
-      "https://www.tomshardware.com/software/windows/microsoft-removes-1980s-era-legacy-bios-support-in-windows-11-27h2-moving-to-uefi-only-to-support-modern-boot-protections"
     ]
   }
 ]
