@@ -1,5 +1,23 @@
 [
   {
+    "id": "huawei-s-atlas-950-aims-to-challenge-nvidia-in-the-ai-race-2026-12-21",
+    "title": "Huawei’s Atlas 950 Aims to Challenge Nvidia in the AI Race",
+    "description": "Huawei has unveiled its Atlas 950, a custom AI chip backed by a proprietary model designed to help enterprises deploy AI workloads, positioning it as a serious contender to Nvidia’s dominant GPUs.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-21",
+    "readTime": "3 min read",
+    "excerpt": "Huawei has unveiled its Atlas 950, a custom AI chip backed by a proprietary model designed to help enterprises deploy AI workloads, positioning it as a serious contender to Nvidia’s dominant GPUs.",
+    "page": "articles/huawei-s-atlas-950-aims-to-challenge-nvidia-in-the-ai-race-2026-12-21.html",
+    "source_urls": [
+      "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/"
+    ]
+  },
+  {
     "id": "motorola-s-watch-ultra-a-wearable-leap-with-ai-powered-health-features-2026-12-21",
     "title": "Motorola’s Watch Ultra: A Wearable Leap with AI‑Powered Health Features",
     "description": "Motorola unveils the Watch Ultra, a Wear OS smartwatch that blends advanced health tracking with its own Qira AI assistant, setting a new benchmark for smartwatches in 2026.",
@@ -1775,24 +1793,6 @@
     "page": "articles/shine-fusion-secures-over-300-million-to-accelerate-unconventional-fusion-power-path-2026-12-15.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/"
-    ]
-  },
-  {
-    "id": "robots-learn-to-move-the-next-frontier-in-ai-robotics-2026-12-15",
-    "title": "Robots Learn to Move: The Next Frontier in AI Robotics",
-    "description": "MIT researchers reveal that robots must practice movement on their own bodies to execute plans reliably, marking a shift from planning to physical execution.",
-    "category": "Technology",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-15",
-    "readTime": "3 min read",
-    "excerpt": "MIT researchers reveal that robots must practice movement on their own bodies to execute plans reliably, marking a shift from planning to physical execution.",
-    "page": "articles/robots-learn-to-move-the-next-frontier-in-ai-robotics-2026-12-15.html",
-    "source_urls": [
-      "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
     ]
   }
 ]
