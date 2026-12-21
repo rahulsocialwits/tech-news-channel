@@ -1,5 +1,24 @@
 [
   {
+    "id": "xgimi-turns-projector-into-laser-engraver-while-apple-unsold-resells-store-only-accessorie-2026-12-21",
+    "title": "XGIMI Turns Projector Into Laser Engraver While Apple Unsold Resells Store‑Only Accessories",
+    "description": "A new laser engraver built around a projector and a resale site for Apple’s unused hardware show how makers and retailers are redefining consumer tech.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-21",
+    "readTime": "3 min read",
+    "excerpt": "A new laser engraver built around a projector and a resale site for Apple’s unused hardware show how makers and retailers are redefining consumer tech.",
+    "page": "articles/xgimi-turns-projector-into-laser-engraver-while-apple-unsold-resells-store-only-accessorie-2026-12-21.html",
+    "source_urls": [
+      "https://www.tomshardware.com/maker-stem/xgimi-built-a-laser-engraver-with-a-projector-inside-dual-60w-makezen-laser-ditches-vague-red-dots-debuts-at-ces-2027",
+      "https://www.engadget.com/2345214/apple-unsold-products/"
+    ]
+  },
+  {
     "id": "microsoft-365-security-settings-you-must-configure-now-2026-12-21",
     "title": "Microsoft 365 Security Settings You Must Configure Now",
     "description": "Five essential Microsoft 365 security settings protect your cloud data from AI‑powered phishing attacks.",
@@ -1774,24 +1793,6 @@
     "page": "articles/intel-s-nova-lake-cpus-unlock-native-ddr5-8000-raising-memory-cost-concerns-2026-12-15.html",
     "source_urls": [
       "https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu"
-    ]
-  },
-  {
-    "id": "oracle-quickly-sells-microsoft-s-abandoned-gpus-after-contract-termination-2026-12-15",
-    "title": "Oracle Quickly Sells Microsoft’s Abandoned GPUs After Contract Termination",
-    "description": "Oracle divests surplus GPUs from a terminated Microsoft contract, turning a potential loss into a quick sale.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-15",
-    "readTime": "3 min read",
-    "excerpt": "Oracle divests surplus GPUs from a terminated Microsoft contract, turning a potential loss into a quick sale.",
-    "page": "articles/oracle-quickly-sells-microsoft-s-abandoned-gpus-after-contract-termination-2026-12-15.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"
     ]
   }
 ]
