@@ -1,5 +1,23 @@
 [
   {
+    "id": "states-secure-59-million-to-protect-consumers-after-at-t-data-breaches-2026-12-21",
+    "title": "States Secure $59 Million to Protect Consumers After AT&T Data Breaches",
+    "description": "U.S. attorneys general recover $59 million for consumers after two AT&T data breaches exposed millions of customer records.",
+    "category": "Technology",
+    "labels": [
+      "Cybersecurity",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-21",
+    "readTime": "3 min read",
+    "excerpt": "U.S. attorneys general recover $59 million for consumers after two AT&T data breaches exposed millions of customer records.",
+    "page": "articles/states-secure-59-million-to-protect-consumers-after-at-t-data-breaches-2026-12-21.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/"
+    ]
+  },
+  {
     "id": "amd-radeon-driver-update-causes-video-playback-loop-on-rx-7000-and-some-rx-6000-gpus-2026-12-21",
     "title": "AMD Radeon Driver Update Causes Video Playback Loop on RX 7000 and Some RX 6000 GPUs",
     "description": "A new AMD Adrenalin 26.12.1 driver has been found to break hardware‑accelerated video playback, causing looping and stutter on Radeon RX 7000 and certain RX 6000 cards.",
@@ -1778,23 +1796,6 @@
     "page": "articles/android-17-introduces-ai-seal-to-safeguard-personal-ai-data-2026-12-15.html",
     "source_urls": [
       "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/"
-    ]
-  },
-  {
-    "id": "nvidia-halts-ai-chip-shipments-to-china-amid-export-control-debate-2026-12-15",
-    "title": "Nvidia Halts AI Chip Shipments to China Amid Export Control Debate",
-    "description": "Nvidia has paused shipments of several AI chips to China, a move that raises questions about U.S. export controls and the company’s compliance strategy.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-15",
-    "readTime": "3 min read",
-    "excerpt": "Nvidia has paused shipments of several AI chips to China, a move that raises questions about U.S. export controls and the company’s compliance strategy.",
-    "page": "articles/nvidia-halts-ai-chip-shipments-to-china-amid-export-control-debate-2026-12-15.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
     ]
   }
 ]
