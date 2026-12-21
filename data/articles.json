@@ -1,5 +1,23 @@
 [
   {
+    "id": "astrology-apps-surge-in-india-powered-by-ai-outpacing-dating-platforms-2026-12-21",
+    "title": "Astrology Apps Surge in India, Powered by AI, Outpacing Dating Platforms",
+    "description": "In India, astrology apps have doubled in downloads this year, eclipsing dating apps thanks to AI-driven matchmaking features.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-21",
+    "readTime": "3 min read",
+    "excerpt": "In India, astrology apps have doubled in downloads this year, eclipsing dating apps thanks to AI-driven matchmaking features.",
+    "page": "articles/astrology-apps-surge-in-india-powered-by-ai-outpacing-dating-platforms-2026-12-21.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+    ]
+  },
+  {
     "id": "motorola-s-signature-27-launches-unlocked-ready-for-grapheneos-2026-12-21",
     "title": "Motorola’s Signature 27 Launches Unlocked, Ready for GrapheneOS",
     "description": "Motorola’s new Signature 27 smartphone skips carrier lock‑in and supports the secure GrapheneOS, offering a privacy‑focused option for Android users.",
@@ -1775,24 +1793,6 @@
     "page": "articles/perplexity-secures-35b-valuation-in-latest-funding-round-led-by-nvidia-2026-12-15.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
-    ]
-  },
-  {
-    "id": "kodiak-ai-launches-driverless-big-rigs-on-texas-highways-2026-12-15",
-    "title": "Kodiak AI Launches Driverless Big Rigs on Texas Highways",
-    "description": "Kodiak AI’s autonomous trucks begin commercial operations on U.S. highways, hauling Ikea goods without human operators.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Cloud"
-    ],
-    "feature_image": "",
-    "date": "2026-12-15",
-    "readTime": "3 min read",
-    "excerpt": "Kodiak AI’s autonomous trucks begin commercial operations on U.S. highways, hauling Ikea goods without human operators.",
-    "page": "articles/kodiak-ai-launches-driverless-big-rigs-on-texas-highways-2026-12-15.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
     ]
   }
 ]
