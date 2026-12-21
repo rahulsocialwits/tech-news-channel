@@ -1,5 +1,23 @@
 [
   {
+    "id": "the-rise-of-smart-chess-boards-from-classic-strategy-to-connected-play-2026-12-21",
+    "title": "The Rise of Smart Chess Boards: From Classic Strategy to Connected Play",
+    "description": "Explore how modern smart chess boards blend traditional gameplay with online connectivity, offering new ways to learn, compete, and enjoy the game.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-21",
+    "readTime": "3 min read",
+    "excerpt": "Explore how modern smart chess boards blend traditional gameplay with online connectivity, offering new ways to learn, compete, and enjoy the game.",
+    "page": "articles/the-rise-of-smart-chess-boards-from-classic-strategy-to-connected-play-2026-12-21.html",
+    "source_urls": [
+      "https://www.wired.com/story/best-smart-chess-boards/"
+    ]
+  },
+  {
     "id": "huawei-s-atlas-950-aims-to-challenge-nvidia-in-the-ai-race-2026-12-21",
     "title": "Huawei’s Atlas 950 Aims to Challenge Nvidia in the AI Race",
     "description": "Huawei has unveiled its Atlas 950, a custom AI chip backed by a proprietary model designed to help enterprises deploy AI workloads, positioning it as a serious contender to Nvidia’s dominant GPUs.",
@@ -1775,24 +1793,6 @@
     "page": "articles/microsoft-drops-legacy-bios-support-in-windows-11-27h2-shifting-to-uefi-only-boot-2026-12-15.html",
     "source_urls": [
       "https://www.tomshardware.com/software/windows/microsoft-removes-1980s-era-legacy-bios-support-in-windows-11-27h2-moving-to-uefi-only-to-support-modern-boot-protections"
-    ]
-  },
-  {
-    "id": "shine-fusion-secures-over-300-million-to-accelerate-unconventional-fusion-power-path-2026-12-15",
-    "title": "Shine Fusion Secures Over $300 Million to Accelerate Unconventional Fusion Power Path",
-    "description": "Shine Fusion raises more than $300 million in a funding round that backs its novel approach to fusion energy, bypassing traditional demonstration plants.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Cloud"
-    ],
-    "feature_image": "",
-    "date": "2026-12-15",
-    "readTime": "3 min read",
-    "excerpt": "Shine Fusion raises more than $300 million in a funding round that backs its novel approach to fusion energy, bypassing traditional demonstration plants.",
-    "page": "articles/shine-fusion-secures-over-300-million-to-accelerate-unconventional-fusion-power-path-2026-12-15.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/"
     ]
   }
 ]
