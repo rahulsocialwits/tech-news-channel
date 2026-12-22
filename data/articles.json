@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-expands-phone-passkey-sign-ins-to-in-car-systems-2026-12-22",
+    "title": "Google Expands Phone Passkey Sign‑Ins to In‑Car Systems",
+    "description": "Google is rolling out passkey authentication for Android phones to cars, eliminating the need to type passwords in vehicles.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-22",
+    "readTime": "3 min read",
+    "excerpt": "Google is rolling out passkey authentication for Android phones to cars, eliminating the need to type passwords in vehicles.",
+    "page": "articles/google-expands-phone-passkey-sign-ins-to-in-car-systems-2026-12-22.html",
+    "source_urls": [
+      "https://www.androidauthority.com/phone-passkey-sign-in-cars-google-built-in-3749019/"
+    ]
+  },
+  {
     "id": "anthropic-s-new-claude-conjectures-spark-ai-driven-genomics-revolution-2026-12-22",
     "title": "Anthropic’s New Claude Conjectures Spark AI‑Driven Genomics Revolution",
     "description": "Anthropic’s latest Claude release generated over 250 unverified genomic hypotheses, hinting at a new era of AI‑driven biological research.",
@@ -1778,23 +1796,6 @@
     "page": "articles/google-mandates-third-party-ai-agents-to-route-gmail-and-drive-access-through-mcp-servers-2026-12-16.html",
     "source_urls": [
       "https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/"
-    ]
-  },
-  {
-    "id": "nasa-s-imap-probe-uncovers-unseen-heliosphere-filament-2026-12-16",
-    "title": "NASA’s IMAP Probe Uncovers Unseen Heliosphere Filament",
-    "description": "NASA’s Interstellar Mapping and Acceleration Probe (IMAP) has detected a previously unseen filamentary structure in the heliosphere, offering new insights into the Sun’s protective bubble.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-16",
-    "readTime": "3 min read",
-    "excerpt": "NASA’s Interstellar Mapping and Acceleration Probe (IMAP) has detected a previously unseen filamentary structure in the heliosphere, offering new insights into the Sun’s protective bubble.",
-    "page": "articles/nasa-s-imap-probe-uncovers-unseen-heliosphere-filament-2026-12-16.html",
-    "source_urls": [
-      "https://www.engadget.com/2347525/nasa-imap-reveals-heliosphere-filament/"
     ]
   }
 ]
