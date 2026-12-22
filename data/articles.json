@@ -1,5 +1,23 @@
 [
   {
+    "id": "anthropic-s-new-claude-conjectures-spark-ai-driven-genomics-revolution-2026-12-22",
+    "title": "Anthropic’s New Claude Conjectures Spark AI‑Driven Genomics Revolution",
+    "description": "Anthropic’s latest Claude release generated over 250 unverified genomic hypotheses, hinting at a new era of AI‑driven biological research.",
+    "category": "Technology",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-22",
+    "readTime": "3 min read",
+    "excerpt": "Anthropic’s latest Claude release generated over 250 unverified genomic hypotheses, hinting at a new era of AI‑driven biological research.",
+    "page": "articles/anthropic-s-new-claude-conjectures-spark-ai-driven-genomics-revolution-2026-12-22.html",
+    "source_urls": [
+      "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+    ]
+  },
+  {
     "id": "openai-s-voyager-program-unveils-gpt-ada-for-next-gen-chip-design-and-game-development-2026-12-22",
     "title": "OpenAI’s Voyager Program Unveils GPT‑Ada for Next‑Gen Chip Design and Game Development",
     "description": "OpenAI’s new Voyager partnership program brings the GPT‑Ada model to select partners, enabling AI‑assisted chip design, game development, robotics and more.",
@@ -1777,24 +1795,6 @@
     "page": "articles/nasa-s-imap-probe-uncovers-unseen-heliosphere-filament-2026-12-16.html",
     "source_urls": [
       "https://www.engadget.com/2347525/nasa-imap-reveals-heliosphere-filament/"
-    ]
-  },
-  {
-    "id": "retro-revival-new-handheld-boots-directly-into-snes-cartridges-2026-12-16",
-    "title": "Retro Revival: New Handheld Boots Directly Into SNES Cartridges",
-    "description": "A handheld console that runs SNES games straight from cartridges, bypassing emulation, has hit the market, offering a fresh take on classic gaming.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-16",
-    "readTime": "3 min read",
-    "excerpt": "A handheld console that runs SNES games straight from cartridges, bypassing emulation, has hit the market, offering a fresh take on classic gaming.",
-    "page": "articles/retro-revival-new-handheld-boots-directly-into-snes-cartridges-2026-12-16.html",
-    "source_urls": [
-      "https://www.xda-developers.com/handheld-that-boots-straight-into-snes-cartridges-no-rom-library-needed/"
     ]
   }
 ]
