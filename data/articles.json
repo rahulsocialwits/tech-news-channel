@@ -1,5 +1,23 @@
 [
   {
+    "id": "microsoft-ceo-criticizes-ai-labs-over-cybersecurity-crisis-calls-for-accountability-2026-12-22",
+    "title": "Microsoft CEO Criticizes AI Labs Over Cybersecurity Crisis, Calls for Accountability",
+    "description": "Satya Nadella publicly denounces Microsoft’s AI labs for creating a cybersecurity crisis and urges stricter oversight.",
+    "category": "Technology",
+    "labels": [
+      "Cybersecurity",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-22",
+    "readTime": "3 min read",
+    "excerpt": "Satya Nadella publicly denounces Microsoft’s AI labs for creating a cybersecurity crisis and urges stricter oversight.",
+    "page": "articles/microsoft-ceo-criticizes-ai-labs-over-cybersecurity-crisis-calls-for-accountability-2026-12-22.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+    ]
+  },
+  {
     "id": "why-a-vpn-is-becoming-essential-for-everyday-internet-use-2026-12-22",
     "title": "Why a VPN Is Becoming Essential for Everyday Internet Use",
     "description": "A recent Engadget guide outlines five key reasons to start using a VPN, from protecting personal data to accessing region‑locked content.",
@@ -1778,24 +1796,6 @@
     "page": "articles/google-opens-gemini-s-computer-use-feature-to-all-mac-users-2026-12-16.html",
     "source_urls": [
       "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/"
-    ]
-  },
-  {
-    "id": "superheat-s-ai-server-turns-gpu-heat-into-home-hot-water-2026-12-16",
-    "title": "Superheat’s AI Server Turns GPU Heat Into Home Hot Water",
-    "description": "Superheat’s prototype AI server uses the waste heat from two RTX 4090 GPUs to generate hot water for homes, offering a novel way to recycle computing energy.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-16",
-    "readTime": "3 min read",
-    "excerpt": "Superheat’s prototype AI server uses the waste heat from two RTX 4090 GPUs to generate hot water for homes, offering a novel way to recycle computing energy.",
-    "page": "articles/superheat-s-ai-server-turns-gpu-heat-into-home-hot-water-2026-12-16.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform"
     ]
   }
 ]
