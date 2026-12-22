@@ -1,5 +1,23 @@
 [
   {
+    "id": "why-a-vpn-is-becoming-essential-for-everyday-internet-use-2026-12-22",
+    "title": "Why a VPN Is Becoming Essential for Everyday Internet Use",
+    "description": "A recent Engadget guide outlines five key reasons to start using a VPN, from protecting personal data to accessing region‑locked content.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Gadgets"
+    ],
+    "feature_image": "",
+    "date": "2026-12-22",
+    "readTime": "3 min read",
+    "excerpt": "A recent Engadget guide outlines five key reasons to start using a VPN, from protecting personal data to accessing region‑locked content.",
+    "page": "articles/why-a-vpn-is-becoming-essential-for-everyday-internet-use-2026-12-22.html",
+    "source_urls": [
+      "https://www.engadget.com/2347320/reasons-start-using-vpn/"
+    ]
+  },
+  {
     "id": "proton-launches-privacy-first-translation-service-to-rival-google-translate-2026-12-21",
     "title": "Proton Launches Privacy‑First Translation Service to Rival Google Translate",
     "description": "Proton’s new AI‑powered translation platform supports 75 languages and promises no data retention or model training.",
@@ -1778,24 +1796,6 @@
     "page": "articles/superheat-s-ai-server-turns-gpu-heat-into-home-hot-water-2026-12-16.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform"
-    ]
-  },
-  {
-    "id": "cxl-memory-expansion-moves-from-preview-to-production-at-meta-and-microsoft-2026-12-16",
-    "title": "CXL Memory Expansion Moves From Preview to Production at Meta and Microsoft",
-    "description": "CXL, the next‑generation memory‑expansion protocol, is now in production at Meta and previewed by Microsoft, while Alibaba Cloud offers limited pooled memory deployments.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "CXL"
-    ],
-    "feature_image": "",
-    "date": "2026-12-16",
-    "readTime": "3 min read",
-    "excerpt": "CXL, the next‑generation memory‑expansion protocol, is now in production at Meta and previewed by Microsoft, while Alibaba Cloud offers limited pooled memory deployments.",
-    "page": "articles/cxl-memory-expansion-moves-from-preview-to-production-at-meta-and-microsoft-2026-12-16.html",
-    "source_urls": [
-      "https://www.tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment"
     ]
   }
 ]
