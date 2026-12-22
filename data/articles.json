@@ -1,5 +1,23 @@
 [
   {
+    "id": "vibe-coders-turn-strava-s-80-year-in-sport-paywall-into-shareable-data-cards-2026-12-22",
+    "title": "Vibe Coders Turn Strava’s $80 Year‑in‑Sport Paywall into Shareable Data Cards",
+    "description": "Developers are turning Strava’s paid data export into free, shareable cards that let users showcase their yearly activity without the cost.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-22",
+    "readTime": "3 min read",
+    "excerpt": "Developers are turning Strava’s paid data export into free, shareable cards that let users showcase their yearly activity without the cost.",
+    "page": "articles/vibe-coders-turn-strava-s-80-year-in-sport-paywall-into-shareable-data-cards-2026-12-22.html",
+    "source_urls": [
+      "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/"
+    ]
+  },
+  {
     "id": "spacex-s-starship-now-truly-operational-signals-new-era-of-heavy-lift-spaceflight-2026-12-22",
     "title": "SpaceX’s Starship Now Truly Operational, Signals New Era of Heavy‑Lift Spaceflight",
     "description": "SpaceX confirms Starship’s operational status after recent test flight, marking a milestone for reusable launch vehicles.",
@@ -1778,24 +1796,6 @@
     "page": "articles/sk-hynix-plans-3-1-b-japanese-chip-packaging-plant-to-advance-memory-technology-2026-12-16.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns"
-    ]
-  },
-  {
-    "id": "three-former-sequoia-investors-launch-new-venture-fund-targeting-indian-startups-2026-12-16",
-    "title": "Three Former Sequoia Investors Launch New Venture Fund Targeting Indian Startups",
-    "description": "A trio of ex-Sequoia partners has raised $335 million to back 20 Indian founders with initial checks between $5M and $30M.",
-    "category": "Startups",
-    "labels": [
-      "Startups",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-16",
-    "readTime": "3 min read",
-    "excerpt": "A trio of ex-Sequoia partners has raised $335 million to back 20 Indian founders with initial checks between $5M and $30M.",
-    "page": "articles/three-former-sequoia-investors-launch-new-venture-fund-targeting-indian-startups-2026-12-16.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
     ]
   }
 ]
