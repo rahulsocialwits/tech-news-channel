@@ -1,5 +1,23 @@
 [
   {
+    "id": "linux-7-5-patch-unlocks-triple-speed-usb-3-0-drives-2026-12-22",
+    "title": "Linux 7.5 Patch Unlocks Triple‑Speed USB 3.0 Drives",
+    "description": "Kernel 7.5’s new patch fixes a long‑standing FAT32 write‑speed issue, boosting cheap USB flash drives up to three times faster.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-22",
+    "readTime": "3 min read",
+    "excerpt": "Kernel 7.5’s new patch fixes a long‑standing FAT32 write‑speed issue, boosting cheap USB flash drives up to three times faster.",
+    "page": "articles/linux-7-5-patch-unlocks-triple-speed-usb-3-0-drives-2026-12-22.html",
+    "source_urls": [
+      "https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant"
+    ]
+  },
+  {
     "id": "intel-eyes-two-million-ai-accelerators-for-chinese-cloud-giants-2026-12-22",
     "title": "Intel Eyes Two Million AI Accelerators for Chinese Cloud Giants",
     "description": "Intel plans to supply up to $22 billion worth of Crescent Island AI GPUs to Alibaba, ByteDance and Tencent, but export controls could complicate the deal.",
@@ -1778,24 +1796,6 @@
     "page": "articles/lg-tv-firmware-reveals-review-site-bias-prompting-calls-for-transparency-2026-12-17.html",
     "source_urls": [
       "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/"
-    ]
-  },
-  {
-    "id": "google-unveils-gemini-titanium-a-cybersecurity-ai-that-found-100-critical-vulnerabilities--2026-12-16",
-    "title": "Google Unveils Gemini Titanium, a Cybersecurity AI That Found 100+ Critical Vulnerabilities in 48 Hours",
-    "description": "Google’s new Gemini Titanium AI model scans code and discovers critical security flaws faster than traditional methods, finding over 100 vulnerabilities in just two days.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-16",
-    "readTime": "3 min read",
-    "excerpt": "Google’s new Gemini Titanium AI model scans code and discovers critical security flaws faster than traditional methods, finding over 100 vulnerabilities in just two days.",
-    "page": "articles/google-unveils-gemini-titanium-a-cybersecurity-ai-that-found-100-critical-vulnerabilities--2026-12-16.html",
-    "source_urls": [
-      "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5"
     ]
   }
 ]
