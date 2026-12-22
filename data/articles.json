@@ -1,5 +1,23 @@
 [
   {
+    "id": "amazon-eyes-960-mw-of-nuclear-power-for-ai-driven-data-centers-2026-12-22",
+    "title": "Amazon Eyes 960 MW of Nuclear Power for AI‑Driven Data Centers",
+    "description": "Amazon is exploring small modular reactors to power its expanding AI data center network, aiming for up to 960 MW of clean energy.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-22",
+    "readTime": "3 min read",
+    "excerpt": "Amazon is exploring small modular reactors to power its expanding AI data center network, aiming for up to 960 MW of clean energy.",
+    "page": "articles/amazon-eyes-960-mw-of-nuclear-power-for-ai-driven-data-centers-2026-12-22.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal"
+    ]
+  },
+  {
     "id": "lentra-unveils-next-generation-ai-platform-to-transform-bank-credit-risk-and-customer-enga-2026-12-22",
     "title": "Lentra Unveils Next‑Generation AI Platform to Transform Bank Credit Risk and Customer Engagement",
     "description": "Indian fintech Lentra launches an AI‑powered platform aimed at improving credit risk assessment and customer interactions for banks, targeting global expansion.",
@@ -1778,24 +1796,6 @@
     "page": "articles/ramp-secures-3-b-to-double-valuation-and-expand-ai-powered-finance-platform-2026-12-16.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
-    ]
-  },
-  {
-    "id": "adobe-adds-switch-to-disable-generative-ai-features-in-photoshop-and-lightroom-2026-12-16",
-    "title": "Adobe Adds Switch to Disable Generative AI Features in Photoshop and Lightroom",
-    "description": "Adobe introduces a new setting that lets users turn off generative AI tools like Generative Fill in Photoshop and Lightroom, responding to photographer concerns about authenticity.",
-    "category": "Technology",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-16",
-    "readTime": "3 min read",
-    "excerpt": "Adobe introduces a new setting that lets users turn off generative AI tools like Generative Fill in Photoshop and Lightroom, responding to photographer concerns about authenticity.",
-    "page": "articles/adobe-adds-switch-to-disable-generative-ai-features-in-photoshop-and-lightroom-2026-12-16.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
     ]
   }
 ]
