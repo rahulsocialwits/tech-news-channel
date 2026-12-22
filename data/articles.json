@@ -1,5 +1,23 @@
 [
   {
+    "id": "eff-launches-browser-extension-to-strip-ai-summaries-from-google-and-bing-2026-12-22",
+    "title": "EFF Launches Browser Extension to Strip AI Summaries from Google and Bing",
+    "description": "The Electronic Frontier Foundation’s new extension removes AI-generated summaries from search results, keeping only the original links.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-22",
+    "readTime": "3 min read",
+    "excerpt": "The Electronic Frontier Foundation’s new extension removes AI-generated summaries from search results, keeping only the original links.",
+    "page": "articles/eff-launches-browser-extension-to-strip-ai-summaries-from-google-and-bing-2026-12-22.html",
+    "source_urls": [
+      "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/"
+    ]
+  },
+  {
     "id": "microsoft-ceo-criticizes-ai-labs-over-cybersecurity-crisis-calls-for-accountability-2026-12-22",
     "title": "Microsoft CEO Criticizes AI Labs Over Cybersecurity Crisis, Calls for Accountability",
     "description": "Satya Nadella publicly denounces Microsoft’s AI labs for creating a cybersecurity crisis and urges stricter oversight.",
@@ -1778,24 +1796,6 @@
     "source_urls": [
       "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
       "https://www.thehindu.com/sci-tech/technology/metas-muse-ai-comes-to-india-via-app-and-whatsapp/article71821121.ece"
-    ]
-  },
-  {
-    "id": "google-opens-gemini-s-computer-use-feature-to-all-mac-users-2026-12-16",
-    "title": "Google Opens Gemini’s Computer Use Feature to All Mac Users",
-    "description": "Google has made its Gemini AI computer‑use capability available to free Mac users, removing the subscription barrier that previously limited access.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-16",
-    "readTime": "3 min read",
-    "excerpt": "Google has made its Gemini AI computer‑use capability available to free Mac users, removing the subscription barrier that previously limited access.",
-    "page": "articles/google-opens-gemini-s-computer-use-feature-to-all-mac-users-2026-12-16.html",
-    "source_urls": [
-      "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/"
     ]
   }
 ]
