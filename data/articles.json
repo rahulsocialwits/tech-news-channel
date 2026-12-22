@@ -1,5 +1,23 @@
 [
   {
+    "id": "dyson-unveils-v8-cyclone-vacuum-for-indian-market-2026-12-22",
+    "title": "Dyson Unveils V8 Cyclone Vacuum for Indian Market",
+    "description": "Dyson launches its V8 Cyclone cordless vacuum in India, featuring a seven‑cell battery and advanced cyclone technology for powerful suction.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-22",
+    "readTime": "3 min read",
+    "excerpt": "Dyson launches its V8 Cyclone cordless vacuum in India, featuring a seven‑cell battery and advanced cyclone technology for powerful suction.",
+    "page": "articles/dyson-unveils-v8-cyclone-vacuum-for-indian-market-2026-12-22.html",
+    "source_urls": [
+      "https://www.thehindu.com/sci-tech/technology/gadgets/dyson-launches-v8-cyclone-vacuum-cleaner-in-india/article71844078.ece"
+    ]
+  },
+  {
     "id": "amazon-eyes-960-mw-of-nuclear-power-for-ai-driven-data-centers-2026-12-22",
     "title": "Amazon Eyes 960 MW of Nuclear Power for AI‑Driven Data Centers",
     "description": "Amazon is exploring small modular reactors to power its expanding AI data center network, aiming for up to 960 MW of clean energy.",
@@ -1778,24 +1796,6 @@
     "page": "articles/california-police-recover-two-stolen-nvidia-chip-trailers-arrest-two-men-2026-12-16.html",
     "source_urls": [
       "https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over"
-    ]
-  },
-  {
-    "id": "ramp-secures-3-b-to-double-valuation-and-expand-ai-powered-finance-platform-2026-12-16",
-    "title": "Ramp Secures $3 B to Double Valuation and Expand AI‑Powered Finance Platform",
-    "description": "Fintech startup Ramp raises $3 B in a Series E, pushing its valuation to $78 B and fueling expansion of its AI tools and financial operations suite.",
-    "category": "Startups",
-    "labels": [
-      "Startups",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-16",
-    "readTime": "4 min read",
-    "excerpt": "Fintech startup Ramp raises $3 B in a Series E, pushing its valuation to $78 B and fueling expansion of its AI tools and financial operations suite.",
-    "page": "articles/ramp-secures-3-b-to-double-valuation-and-expand-ai-powered-finance-platform-2026-12-16.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
     ]
   }
 ]
