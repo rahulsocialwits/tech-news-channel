@@ -1,5 +1,23 @@
 [
   {
+    "id": "cognition-launches-ai-coding-agent-devin-on-iphone-and-ipad-2026-12-22",
+    "title": "Cognition Launches AI Coding Agent Devin on iPhone and iPad",
+    "description": "Cognition’s new AI coding agent Devin is now available for iOS, letting developers write, review, and merge code directly from their Apple devices.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-22",
+    "readTime": "3 min read",
+    "excerpt": "Cognition’s new AI coding agent Devin is now available for iOS, letting developers write, review, and merge code directly from their Apple devices.",
+    "page": "articles/cognition-launches-ai-coding-agent-devin-on-iphone-and-ipad-2026-12-22.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    ]
+  },
+  {
     "id": "linux-7-5-patch-unlocks-triple-speed-usb-3-0-drives-2026-12-22",
     "title": "Linux 7.5 Patch Unlocks Triple‑Speed USB 3.0 Drives",
     "description": "Kernel 7.5’s new patch fixes a long‑standing FAT32 write‑speed issue, boosting cheap USB flash drives up to three times faster.",
@@ -1778,24 +1796,6 @@
     "page": "articles/apple-s-vision-pro-is-vanishing-from-stores-leaving-only-three-shelves-2026-12-17.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
-    ]
-  },
-  {
-    "id": "lg-tv-firmware-reveals-review-site-bias-prompting-calls-for-transparency-2026-12-17",
-    "title": "LG TV Firmware Reveals Review‑Site Bias, Prompting Calls for Transparency",
-    "description": "LG’s latest firmware update shows a hidden tweak favoring RTINGS reviews, sparking debate over how manufacturers calibrate displays for critics.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-17",
-    "readTime": "3 min read",
-    "excerpt": "LG’s latest firmware update shows a hidden tweak favoring RTINGS reviews, sparking debate over how manufacturers calibrate displays for critics.",
-    "page": "articles/lg-tv-firmware-reveals-review-site-bias-prompting-calls-for-transparency-2026-12-17.html",
-    "source_urls": [
-      "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/"
     ]
   }
 ]
