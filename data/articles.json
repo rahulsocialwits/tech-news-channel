@@ -1,5 +1,23 @@
 [
   {
+    "id": "congress-moves-to-slow-china-s-ai-chip-development-with-new-legislation-2026-12-22",
+    "title": "Congress Moves to Slow China’s AI Chip Development with New Legislation",
+    "description": "U.S. lawmakers pass sweeping measures aimed at curbing China’s progress in advanced AI chip manufacturing.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-22",
+    "readTime": "3 min read",
+    "excerpt": "U.S. lawmakers pass sweeping measures aimed at curbing China’s progress in advanced AI chip manufacturing.",
+    "page": "articles/congress-moves-to-slow-china-s-ai-chip-development-with-new-legislation-2026-12-22.html",
+    "source_urls": [
+      "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
+    ]
+  },
+  {
     "id": "google-expands-phone-passkey-sign-ins-to-in-car-systems-2026-12-22",
     "title": "Google Expands Phone Passkey Sign‑Ins to In‑Car Systems",
     "description": "Google is rolling out passkey authentication for Android phones to cars, eliminating the need to type passwords in vehicles.",
@@ -1778,24 +1796,6 @@
     "page": "articles/top-laptop-deals-of-december-2026-savings-up-to-70-on-premium-models-2026-12-16.html",
     "source_urls": [
       "https://www.wired.com/story/best-laptop-deals-december-2026/"
-    ]
-  },
-  {
-    "id": "google-mandates-third-party-ai-agents-to-route-gmail-and-drive-access-through-mcp-servers-2026-12-16",
-    "title": "Google Mandates Third‑Party AI Agents to Route Gmail and Drive Access Through MCP Servers",
-    "description": "Google’s new Workspace AI Tools Addendum forces external AI tools to use its MCP servers for Gmail and Drive, tightening security and control over data access.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "AI"
-    ],
-    "feature_image": "",
-    "date": "2026-12-16",
-    "readTime": "3 min read",
-    "excerpt": "Google’s new Workspace AI Tools Addendum forces external AI tools to use its MCP servers for Gmail and Drive, tightening security and control over data access.",
-    "page": "articles/google-mandates-third-party-ai-agents-to-route-gmail-and-drive-access-through-mcp-servers-2026-12-16.html",
-    "source_urls": [
-      "https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/"
     ]
   }
 ]
