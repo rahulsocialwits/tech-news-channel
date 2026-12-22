@@ -1,5 +1,23 @@
 [
   {
+    "id": "openai-s-voyager-program-unveils-gpt-ada-for-next-gen-chip-design-and-game-development-2026-12-22",
+    "title": "OpenAI’s Voyager Program Unveils GPT‑Ada for Next‑Gen Chip Design and Game Development",
+    "description": "OpenAI’s new Voyager partnership program brings the GPT‑Ada model to select partners, enabling AI‑assisted chip design, game development, robotics and more.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-22",
+    "readTime": "3 min read",
+    "excerpt": "OpenAI’s new Voyager partnership program brings the GPT‑Ada model to select partners, enabling AI‑assisted chip design, game development, robotics and more.",
+    "page": "articles/openai-s-voyager-program-unveils-gpt-ada-for-next-gen-chip-design-and-game-development-2026-12-22.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model"
+    ]
+  },
+  {
     "id": "eff-launches-browser-extension-to-strip-ai-summaries-from-google-and-bing-2026-12-22",
     "title": "EFF Launches Browser Extension to Strip AI Summaries from Google and Bing",
     "description": "The Electronic Frontier Foundation’s new extension removes AI-generated summaries from search results, keeping only the original links.",
@@ -1777,25 +1795,6 @@
     "page": "articles/retro-revival-new-handheld-boots-directly-into-snes-cartridges-2026-12-16.html",
     "source_urls": [
       "https://www.xda-developers.com/handheld-that-boots-straight-into-snes-cartridges-no-rom-library-needed/"
-    ]
-  },
-  {
-    "id": "meta-launches-muse-ai-app-in-india-expanding-its-superintelligence-reach-2026-12-16",
-    "title": "Meta Launches Muse AI App in India, Expanding Its Superintelligence Reach",
-    "description": "Meta introduces its Muse AI app to Indian users on iOS, following the removal of the Instinct feature from WhatsApp.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-16",
-    "readTime": "3 min read",
-    "excerpt": "Meta introduces its Muse AI app to Indian users on iOS, following the removal of the Instinct feature from WhatsApp.",
-    "page": "articles/meta-launches-muse-ai-app-in-india-expanding-its-superintelligence-reach-2026-12-16.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "https://www.thehindu.com/sci-tech/technology/metas-muse-ai-comes-to-india-via-app-and-whatsapp/article71821121.ece"
     ]
   }
 ]
