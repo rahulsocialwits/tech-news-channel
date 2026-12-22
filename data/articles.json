@@ -1,5 +1,23 @@
 [
   {
+    "id": "intel-eyes-two-million-ai-accelerators-for-chinese-cloud-giants-2026-12-22",
+    "title": "Intel Eyes Two Million AI Accelerators for Chinese Cloud Giants",
+    "description": "Intel plans to supply up to $22 billion worth of Crescent Island AI GPUs to Alibaba, ByteDance and Tencent, but export controls could complicate the deal.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-22",
+    "readTime": "3 min read",
+    "excerpt": "Intel plans to supply up to $22 billion worth of Crescent Island AI GPUs to Alibaba, ByteDance and Tencent, but export controls could complicate the deal.",
+    "page": "articles/intel-eyes-two-million-ai-accelerators-for-chinese-cloud-giants-2026-12-22.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators"
+    ]
+  },
+  {
     "id": "dyson-unveils-v8-cyclone-vacuum-for-indian-market-2026-12-22",
     "title": "Dyson Unveils V8 Cyclone Vacuum for Indian Market",
     "description": "Dyson launches its V8 Cyclone cordless vacuum in India, featuring a seven‑cell battery and advanced cyclone technology for powerful suction.",
@@ -1778,24 +1796,6 @@
     "page": "articles/google-unveils-gemini-titanium-a-cybersecurity-ai-that-found-100-critical-vulnerabilities--2026-12-16.html",
     "source_urls": [
       "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5"
-    ]
-  },
-  {
-    "id": "california-police-recover-two-stolen-nvidia-chip-trailers-arrest-two-men-2026-12-16",
-    "title": "California Police Recover Two Stolen Nvidia Chip Trailers, Arrest Two Men",
-    "description": "California authorities recovered two trailers carrying $200 million in Nvidia chips and arrested two suspects as the investigation continues.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Hardware"
-    ],
-    "feature_image": "",
-    "date": "2026-12-16",
-    "readTime": "3 min read",
-    "excerpt": "California authorities recovered two trailers carrying $200 million in Nvidia chips and arrested two suspects as the investigation continues.",
-    "page": "articles/california-police-recover-two-stolen-nvidia-chip-trailers-arrest-two-men-2026-12-16.html",
-    "source_urls": [
-      "https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over"
     ]
   }
 ]
