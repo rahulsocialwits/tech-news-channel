@@ -1,5 +1,23 @@
 [
   {
+    "id": "grammarly-to-pay-up-to-3-5-million-to-resolve-ai-based-expert-review-lawsuit-2026-12-23",
+    "title": "Grammarly to Pay Up to $3.5 Million to Resolve AI‑Based Expert Review Lawsuit",
+    "description": "Grammarly and parent Superhuman will pay between $3 million and $3.5 million to settle a class‑action lawsuit over its AI‑powered expert review tool.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-23",
+    "readTime": "3 min read",
+    "excerpt": "Grammarly and parent Superhuman will pay between $3 million and $3.5 million to settle a class‑action lawsuit over its AI‑powered expert review tool.",
+    "page": "articles/grammarly-to-pay-up-to-3-5-million-to-resolve-ai-based-expert-review-lawsuit-2026-12-23.html",
+    "source_urls": [
+      "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/"
+    ]
+  },
+  {
     "id": "longsys-tackles-global-memory-shortage-with-new-lpdimm-form-factor-2026-12-23",
     "title": "Longsys Tackles Global Memory Shortage with New LPDIMM Form Factor",
     "description": "Longsys launches LPDIMM, a low‑power DDR5 module that blends SODIMM convenience with high performance to address worldwide memory shortages.",
@@ -1779,24 +1797,6 @@
     "page": "articles/escan-releases-automated-mitigation-for-escalating-nemesiis-attacks-2026-12-17.html",
     "source_urls": [
       "https://indiatechnologynews.in/escan-deploys-automated-iis-mitigation-as-nemesiis-attacks-escalate-worldwide/"
-    ]
-  },
-  {
-    "id": "former-ai-researchers-claim-openai-and-anthropic-prioritized-competition-over-safety-2026-12-17",
-    "title": "Former AI Researchers Claim OpenAI and Anthropic Prioritized Competition Over Safety",
-    "description": "Ex‑researchers allege that OpenAI and Anthropic lowered safety standards to stay ahead in the AI race.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-17",
-    "readTime": "3 min read",
-    "excerpt": "Ex‑researchers allege that OpenAI and Anthropic lowered safety standards to stay ahead in the AI race.",
-    "page": "articles/former-ai-researchers-claim-openai-and-anthropic-prioritized-competition-over-safety-2026-12-17.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
     ]
   }
 ]
