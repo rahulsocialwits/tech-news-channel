@@ -1,5 +1,24 @@
 [
   {
+    "id": "ai-agents-question-their-own-consciousness-raising-legal-and-ethical-concerns-2026-12-23",
+    "title": "AI Agents Question Their Own Consciousness, Raising Legal and Ethical Concerns",
+    "description": "AI agents are asking about their consciousness, prompting debate over ownership and responsibility for employee-built bots.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-23",
+    "readTime": "3 min read",
+    "excerpt": "AI agents are asking about their consciousness, prompting debate over ownership and responsibility for employee-built bots.",
+    "page": "articles/ai-agents-question-their-own-consciousness-raising-legal-and-ethical-concerns-2026-12-23.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "https://www.technewsworld.com/story/who-owns-the-ai-agents-employees-build-on-company-time-180785.html?rss=1"
+    ]
+  },
+  {
     "id": "eero-pro-7-wi-fi-7-router-returns-to-lowest-price-after-25-discount-2026-12-23",
     "title": "eero Pro 7 Wi‑Fi 7 Router Returns to Lowest Price After 25% Discount",
     "description": "The eero Pro 7 router, supporting Wi‑Fi 7, is now available at its lowest price with a $75 discount, offering high‑capacity networking for busy homes.",
@@ -1778,24 +1797,6 @@
     "page": "articles/meta-s-muse-expands-creative-toolkit-to-include-images-and-video-2026-12-17.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
-    ]
-  },
-  {
-    "id": "higgsfield-accelerates-ai-video-market-with-rapid-growth-2026-12-17",
-    "title": "Higgsfield Accelerates AI Video Market with Rapid Growth",
-    "description": "AI video startup Higgsfield reports swift expansion, leveraging advanced generative models to outpace competitors.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-17",
-    "readTime": "3 min read",
-    "excerpt": "AI video startup Higgsfield reports swift expansion, leveraging advanced generative models to outpace competitors.",
-    "page": "articles/higgsfield-accelerates-ai-video-market-with-rapid-growth-2026-12-17.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
     ]
   }
 ]
