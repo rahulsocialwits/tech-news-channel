@@ -1,5 +1,23 @@
 [
   {
+    "id": "friend-s-ai-pendant-expands-to-web-browsing-and-shopping-launches-premium-999-a-month-plan-2026-12-23",
+    "title": "Friend’s AI Pendant Expands to Web Browsing and Shopping, Launches Premium $999‑a‑Month Plan",
+    "description": "The startup behind the AI pendant now offers web browsing and online shopping, moving to a high‑priced subscription model.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-23",
+    "readTime": "3 min read",
+    "excerpt": "The startup behind the AI pendant now offers web browsing and online shopping, moving to a high‑priced subscription model.",
+    "page": "articles/friend-s-ai-pendant-expands-to-web-browsing-and-shopping-launches-premium-999-a-month-plan-2026-12-23.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+    ]
+  },
+  {
     "id": "spacex-marks-first-full-recovery-of-starship-launch-vehicle-2026-12-23",
     "title": "SpaceX Marks First Full Recovery of Starship Launch Vehicle",
     "description": "SpaceX announced it has successfully recovered an entire Starship launch system for the first time, a milestone in reusable launch technology.",
@@ -1778,24 +1796,6 @@
     "page": "articles/intel-s-core-ultra-7-4850k-outperforms-flagship-270k-plus-in-leaked-multi-core-benchmarks-2026-12-17.html",
     "source_urls": [
       "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles"
-    ]
-  },
-  {
-    "id": "openai-unveils-skydive-voice-controlled-chatgpt-for-mac-applications-2026-12-17",
-    "title": "OpenAI Unveils Skydive: Voice‑Controlled ChatGPT for Mac Applications",
-    "description": "OpenAI’s new Skydive feature lets Mac users command ChatGPT to act across apps via voice, starting at $100/month for individuals.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-17",
-    "readTime": "3 min read",
-    "excerpt": "OpenAI’s new Skydive feature lets Mac users command ChatGPT to act across apps via voice, starting at $100/month for individuals.",
-    "page": "articles/openai-unveils-skydive-voice-controlled-chatgpt-for-mac-applications-2026-12-17.html",
-    "source_urls": [
-      "https://www.technewsworld.com/story/openai-advances-voice-ux-computing-with-debut-of-skydive-180776.html?rss=1"
     ]
   }
 ]
