@@ -1,5 +1,23 @@
 [
   {
+    "id": "cloudflare-sees-3-000-surge-in-cyberattack-response-calls-as-ai-powered-hacking-ramps-up-2026-12-23",
+    "title": "Cloudflare Sees 3,000% Surge in Cyberattack Response Calls as AI‑Powered Hacking Ramps Up",
+    "description": "Cloudflare reports a dramatic spike in cyberattack response requests, highlighting the growing threat of AI‑driven hacking tools.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-23",
+    "readTime": "3 min read",
+    "excerpt": "Cloudflare reports a dramatic spike in cyberattack response requests, highlighting the growing threat of AI‑driven hacking tools.",
+    "page": "articles/cloudflare-sees-3-000-surge-in-cyberattack-response-calls-as-ai-powered-hacking-ramps-up-2026-12-23.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    ]
+  },
+  {
     "id": "openai-launches-skydive-letting-mac-users-control-apps-with-voice-2026-12-23",
     "title": "OpenAI Launches Skydive, Letting Mac Users Control Apps with Voice",
     "description": "OpenAI’s new Skydive feature lets macOS users command ChatGPT to interact with applications in real time, starting at $100 a month for individuals.",
@@ -1779,24 +1797,6 @@
     "page": "articles/meta-unveils-muse-voice-model-for-developers-expanding-voice-interaction-capabilities-2026-12-17.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
-    ]
-  },
-  {
-    "id": "pool-launches-sign-in-with-photos-to-let-apps-access-only-what-users-share-2026-12-17",
-    "title": "Pool Launches ‘Sign in with Photos’ to Let Apps Access Only What Users Share",
-    "description": "Pool’s new developer tool lets users share selected photos with apps without exposing their entire library.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-17",
-    "readTime": "3 min read",
-    "excerpt": "Pool’s new developer tool lets users share selected photos with apps without exposing their entire library.",
-    "page": "articles/pool-launches-sign-in-with-photos-to-let-apps-access-only-what-users-share-2026-12-17.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/"
     ]
   }
 ]
