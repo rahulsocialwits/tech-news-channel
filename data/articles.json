@@ -1,5 +1,23 @@
 [
   {
+    "id": "8-million-computer-component-theft-ring-busted-in-california-2026-12-23",
+    "title": "$8 Million Computer Component Theft Ring Busted in California",
+    "description": "A 15‑person ring that stole GPUs and other components from California warehouses has been indicted, marking a major win for supply‑chain security.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Security"
+    ],
+    "feature_image": "",
+    "date": "2026-12-23",
+    "readTime": "3 min read",
+    "excerpt": "A 15‑person ring that stole GPUs and other components from California warehouses has been indicted, marking a major win for supply‑chain security.",
+    "page": "articles/8-million-computer-component-theft-ring-busted-in-california-2026-12-23.html",
+    "source_urls": [
+      "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed"
+    ]
+  },
+  {
     "id": "ai-agents-question-their-own-consciousness-raising-legal-and-ethical-concerns-2026-12-23",
     "title": "AI Agents Question Their Own Consciousness, Raising Legal and Ethical Concerns",
     "description": "AI agents are asking about their consciousness, prompting debate over ownership and responsibility for employee-built bots.",
@@ -1779,24 +1797,6 @@
     "page": "articles/hygon-unveils-290-billion-transistor-ai-accelerator-promising-70-of-nvidia-gb300-performan-2026-12-17.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations"
-    ]
-  },
-  {
-    "id": "meta-s-muse-expands-creative-toolkit-to-include-images-and-video-2026-12-17",
-    "title": "Meta’s Muse Expands Creative Toolkit to Include Images and Video",
-    "description": "Meta’s Muse agent now lets users generate images and videos, broadening its AI assistant capabilities across social media apps.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-17",
-    "readTime": "3 min read",
-    "excerpt": "Meta’s Muse agent now lets users generate images and videos, broadening its AI assistant capabilities across social media apps.",
-    "page": "articles/meta-s-muse-expands-creative-toolkit-to-include-images-and-video-2026-12-17.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
     ]
   }
 ]
