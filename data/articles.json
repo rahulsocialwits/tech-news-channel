@@ -1,5 +1,23 @@
 [
   {
+    "id": "samsung-unveils-rugged-cases-for-the-galaxy-s27-boosting-durability-for-flagship-users-2026-12-23",
+    "title": "Samsung Unveils Rugged Cases for the Galaxy S27, Boosting Durability for Flagship Users",
+    "description": "Samsung’s new Galaxy S27 rugged cases offer enhanced protection while maintaining sleek design, according to Android Authority.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-23",
+    "readTime": "3 min read",
+    "excerpt": "Samsung’s new Galaxy S27 rugged cases offer enhanced protection while maintaining sleek design, according to Android Authority.",
+    "page": "articles/samsung-unveils-rugged-cases-for-the-galaxy-s27-boosting-durability-for-flagship-users-2026-12-23.html",
+    "source_urls": [
+      "https://www.androidauthority.com/samsung-galaxy-s27-rugged-case-mockups-3749441/"
+    ]
+  },
+  {
     "id": "how-to-quickly-clear-your-apple-tv-s-cache-and-keep-tvos-running-smoothly-2026-12-23",
     "title": "How to Quickly Clear Your Apple TV’s Cache and Keep tvOS Running Smoothly",
     "description": "Step‑by‑step guide to clearing system and app caches on Apple TV, plus extra tips to prevent lag and stutter.",
@@ -1778,24 +1796,6 @@
     "page": "articles/gemini-agent-expands-free-availability-to-four-countries-2026-12-17.html",
     "source_urls": [
       "https://9to5google.com/2026/12/16/gemini-agent-rollout/"
-    ]
-  },
-  {
-    "id": "toronto-imposes-one-year-moratorium-on-large-ai-data-centers-2026-12-17",
-    "title": "Toronto Imposes One‑Year Moratorium on Large AI Data Centers",
-    "description": "Toronto council votes to pause construction of AI data centers over 54,000 sq ft amid concerns about power use and noise.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-17",
-    "readTime": "3 min read",
-    "excerpt": "Toronto council votes to pause construction of AI data centers over 54,000 sq ft amid concerns about power use and noise.",
-    "page": "articles/toronto-imposes-one-year-moratorium-on-large-ai-data-centers-2026-12-17.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium"
     ]
   }
 ]
