@@ -1,5 +1,23 @@
 [
   {
+    "id": "high-altitude-airships-set-to-become-the-next-generation-of-cell-towers-2026-12-23",
+    "title": "High‑Altitude Airships Set to Become the Next Generation of Cell Towers",
+    "description": "New stratospheric platforms promise global connectivity from 60,000 feet and beyond, marking a milestone for airborne infrastructure.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Gadgets"
+    ],
+    "feature_image": "",
+    "date": "2026-12-23",
+    "readTime": "3 min read",
+    "excerpt": "New stratospheric platforms promise global connectivity from 60,000 feet and beyond, marking a milestone for airborne infrastructure.",
+    "page": "articles/high-altitude-airships-set-to-become-the-next-generation-of-cell-towers-2026-12-23.html",
+    "source_urls": [
+      "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/"
+    ]
+  },
+  {
     "id": "craighill-s-swingtop-lighter-brings-mechanical-innovation-to-everyday-pocket-tool-2026-12-23",
     "title": "Craighill’s Swingtop Lighter Brings Mechanical Innovation to Everyday Pocket Tool",
     "description": "Brooklyn design firm Craighill unveils a spring‑loaded swing‑arm lighter that adds tactile excitement to a classic pocket staple.",
@@ -1779,24 +1797,6 @@
     "page": "articles/crux-secures-100-million-series-c-to-power-energy-financing-for-ai-expansion-2026-12-17.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/"
-    ]
-  },
-  {
-    "id": "ai-driven-cyberattacks-surge-alarm-cisos-worldwide-2026-12-17",
-    "title": "AI‑Driven Cyberattacks Surge, Alarm CISOs Worldwide",
-    "description": "CISOs face a new wave of AI‑powered cyberattacks that outpace traditional defenses, prompting urgent calls for stronger security measures.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-17",
-    "readTime": "3 min read",
-    "excerpt": "CISOs face a new wave of AI‑powered cyberattacks that outpace traditional defenses, prompting urgent calls for stronger security measures.",
-    "page": "articles/ai-driven-cyberattacks-surge-alarm-cisos-worldwide-2026-12-17.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/"
     ]
   }
 ]
