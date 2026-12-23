@@ -1,5 +1,23 @@
 [
   {
+    "id": "how-to-quickly-clear-your-apple-tv-s-cache-and-keep-tvos-running-smoothly-2026-12-23",
+    "title": "How to Quickly Clear Your Apple TV’s Cache and Keep tvOS Running Smoothly",
+    "description": "Step‑by‑step guide to clearing system and app caches on Apple TV, plus extra tips to prevent lag and stutter.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-23",
+    "readTime": "3 min read",
+    "excerpt": "Step‑by‑step guide to clearing system and app caches on Apple TV, plus extra tips to prevent lag and stutter.",
+    "page": "articles/how-to-quickly-clear-your-apple-tv-s-cache-and-keep-tvos-running-smoothly-2026-12-23.html",
+    "source_urls": [
+      "https://www.engadget.com/2347941/how-to-clear-cache-apple-tv/"
+    ]
+  },
+  {
     "id": "friend-s-ai-pendant-expands-to-web-browsing-and-shopping-launches-premium-999-a-month-plan-2026-12-23",
     "title": "Friend’s AI Pendant Expands to Web Browsing and Shopping, Launches Premium $999‑a‑Month Plan",
     "description": "The startup behind the AI pendant now offers web browsing and online shopping, moving to a high‑priced subscription model.",
@@ -1778,24 +1796,6 @@
     "page": "articles/toronto-imposes-one-year-moratorium-on-large-ai-data-centers-2026-12-17.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium"
-    ]
-  },
-  {
-    "id": "intel-s-core-ultra-7-4850k-outperforms-flagship-270k-plus-in-leaked-multi-core-benchmarks-2026-12-17",
-    "title": "Intel’s Core Ultra 7 4850K Outperforms Flagship 270K Plus in Leaked Multi‑Core Benchmarks",
-    "description": "Leaked tests show Intel’s new Core Ultra 7 4850K beating the 270K Plus by 10% on multi‑core workloads, while an early Core Ultra 5 4650KF sample lags behind.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-17",
-    "readTime": "3 min read",
-    "excerpt": "Leaked tests show Intel’s new Core Ultra 7 4850K beating the 270K Plus by 10% on multi‑core workloads, while an early Core Ultra 5 4650KF sample lags behind.",
-    "page": "articles/intel-s-core-ultra-7-4850k-outperforms-flagship-270k-plus-in-leaked-multi-core-benchmarks-2026-12-17.html",
-    "source_urls": [
-      "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles"
     ]
   }
 ]
