@@ -1,5 +1,23 @@
 [
   {
+    "id": "craighill-s-swingtop-lighter-brings-mechanical-innovation-to-everyday-pocket-tool-2026-12-23",
+    "title": "Craighill’s Swingtop Lighter Brings Mechanical Innovation to Everyday Pocket Tool",
+    "description": "Brooklyn design firm Craighill unveils a spring‑loaded swing‑arm lighter that adds tactile excitement to a classic pocket staple.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-23",
+    "readTime": "3 min read",
+    "excerpt": "Brooklyn design firm Craighill unveils a spring‑loaded swing‑arm lighter that adds tactile excitement to a classic pocket staple.",
+    "page": "articles/craighill-s-swingtop-lighter-brings-mechanical-innovation-to-everyday-pocket-tool-2026-12-23.html",
+    "source_urls": [
+      "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/"
+    ]
+  },
+  {
     "id": "new-techniques-could-unveil-the-universe-s-first-stars-2026-12-23",
     "title": "New Techniques Could Unveil the Universe’s First Stars",
     "description": "Astrophysicist Seiji Fujimoto’s innovative methods aim to detect the earliest stars, offering fresh insights into cosmic origins.",
@@ -1779,24 +1797,6 @@
     "page": "articles/ai-driven-cyberattacks-surge-alarm-cisos-worldwide-2026-12-17.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/"
-    ]
-  },
-  {
-    "id": "ribbit-capital-launches-three-500-million-funds-to-fuel-fintech-innovation-2026-12-17",
-    "title": "Ribbit Capital Launches Three $500 Million Funds to Fuel Fintech Innovation",
-    "description": "Fintech VC Ribbit Capital has unveiled three new investment vehicles, each targeting $500 million to support startups across payments, banking, and regulatory technology.",
-    "category": "Startups",
-    "labels": [
-      "Startups",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-17",
-    "readTime": "3 min read",
-    "excerpt": "Fintech VC Ribbit Capital has unveiled three new investment vehicles, each targeting $500 million to support startups across payments, banking, and regulatory technology.",
-    "page": "articles/ribbit-capital-launches-three-500-million-funds-to-fuel-fintech-innovation-2026-12-17.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
     ]
   }
 ]
