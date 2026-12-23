@@ -1,5 +1,23 @@
 [
   {
+    "id": "kodak-revives-microfilm-to-shield-corporate-archives-from-cyberattacks-2026-12-23",
+    "title": "Kodak Revives Microfilm to Shield Corporate Archives from Cyberattacks",
+    "description": "Kodak has reintroduced microfilm as a secure analog backup for digital records, aiming to protect organizations from ransomware and data loss.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Cybersecurity"
+    ],
+    "feature_image": "",
+    "date": "2026-12-23",
+    "readTime": "3 min read",
+    "excerpt": "Kodak has reintroduced microfilm as a secure analog backup for digital records, aiming to protect organizations from ransomware and data loss.",
+    "page": "articles/kodak-revives-microfilm-to-shield-corporate-archives-from-cyberattacks-2026-12-23.html",
+    "source_urls": [
+      "https://www.technewsworld.com/story/kodak-revives-microfilm-to-keep-records-out-of-hackers-reach-180773.html?rss=1"
+    ]
+  },
+  {
     "id": "cloudflare-sees-3-000-surge-in-cyberattack-response-calls-as-ai-powered-hacking-ramps-up-2026-12-23",
     "title": "Cloudflare Sees 3,000% Surge in Cyberattack Response Calls as AI‑Powered Hacking Ramps Up",
     "description": "Cloudflare reports a dramatic spike in cyberattack response requests, highlighting the growing threat of AI‑driven hacking tools.",
@@ -1779,24 +1797,6 @@
     "page": "articles/android-18-beta-2-brings-hilight-pin-recovery-and-wi-fi-hotspot-management-2026-12-18.html",
     "source_urls": [
       "https://www.androidauthority.com/android-18-beta-2-whats-new-3747950/"
-    ]
-  },
-  {
-    "id": "meta-unveils-muse-voice-model-for-developers-expanding-voice-interaction-capabilities-2026-12-17",
-    "title": "Meta Unveils Muse Voice Model for Developers, Expanding Voice Interaction Capabilities",
-    "description": "Meta releases the Muse voice model to developers, enabling richer voice interactions in apps and services.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-17",
-    "readTime": "3 min read",
-    "excerpt": "Meta releases the Muse voice model to developers, enabling richer voice interactions in apps and services.",
-    "page": "articles/meta-unveils-muse-voice-model-for-developers-expanding-voice-interaction-capabilities-2026-12-17.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
     ]
   }
 ]
