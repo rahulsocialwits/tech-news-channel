@@ -1,5 +1,23 @@
 [
   {
+    "id": "ai-life-coaching-apps-are-they-really-teaching-better-people-skills-2026-12-23",
+    "title": "AI Life Coaching Apps: Are They Really Teaching Better People Skills?",
+    "description": "A review of AI-driven life coaching apps examines their methods, strengths, and limitations in improving interpersonal skills.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-23",
+    "readTime": "3 min read",
+    "excerpt": "A review of AI-driven life coaching apps examines their methods, strengths, and limitations in improving interpersonal skills.",
+    "page": "articles/ai-life-coaching-apps-are-they-really-teaching-better-people-skills-2026-12-23.html",
+    "source_urls": [
+      "https://www.technewsworld.com/story/can-ai-life-coaches-teach-us-better-people-skills-180778.html?rss=1"
+    ]
+  },
+  {
     "id": "high-altitude-airships-set-to-become-the-next-generation-of-cell-towers-2026-12-23",
     "title": "High‑Altitude Airships Set to Become the Next Generation of Cell Towers",
     "description": "New stratospheric platforms promise global connectivity from 60,000 feet and beyond, marking a milestone for airborne infrastructure.",
@@ -1779,24 +1797,6 @@
     "page": "articles/microsoft-s-rust-based-xbox-pc-app-slashes-startup-time-by-nearly-80-2026-12-17.html",
     "source_urls": [
       "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/"
-    ]
-  },
-  {
-    "id": "crux-secures-100-million-series-c-to-power-energy-financing-for-ai-expansion-2026-12-17",
-    "title": "Crux Secures $100 Million Series C to Power Energy Financing for AI Expansion",
-    "description": "Energy‑finance platform Crux raises $100 million in Series C to support the growing electricity demand of AI infrastructure.",
-    "category": "Startups",
-    "labels": [
-      "Startups",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-17",
-    "readTime": "3 min read",
-    "excerpt": "Energy‑finance platform Crux raises $100 million in Series C to support the growing electricity demand of AI infrastructure.",
-    "page": "articles/crux-secures-100-million-series-c-to-power-energy-financing-for-ai-expansion-2026-12-17.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/"
     ]
   }
 ]
