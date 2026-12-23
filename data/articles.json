@@ -1,5 +1,23 @@
 [
   {
+    "id": "longsys-tackles-global-memory-shortage-with-new-lpdimm-form-factor-2026-12-23",
+    "title": "Longsys Tackles Global Memory Shortage with New LPDIMM Form Factor",
+    "description": "Longsys launches LPDIMM, a low‑power DDR5 module that blends SODIMM convenience with high performance to address worldwide memory shortages.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Gadgets"
+    ],
+    "feature_image": "",
+    "date": "2026-12-23",
+    "readTime": "3 min read",
+    "excerpt": "Longsys launches LPDIMM, a low‑power DDR5 module that blends SODIMM convenience with high performance to address worldwide memory shortages.",
+    "page": "articles/longsys-tackles-global-memory-shortage-with-new-lpdimm-form-factor-2026-12-23.html",
+    "source_urls": [
+      "https://www.tomshardware.com/pc-components/ddr5/longsys-fights-memory-shortages-with-new-lpdimm-form-factor-lpddr5x-comes-to-sodimm-style-modules"
+    ]
+  },
+  {
     "id": "8-million-computer-component-theft-ring-busted-in-california-2026-12-23",
     "title": "$8 Million Computer Component Theft Ring Busted in California",
     "description": "A 15‑person ring that stole GPUs and other components from California warehouses has been indicted, marking a major win for supply‑chain security.",
@@ -1779,24 +1797,6 @@
     "page": "articles/former-ai-researchers-claim-openai-and-anthropic-prioritized-competition-over-safety-2026-12-17.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
-    ]
-  },
-  {
-    "id": "hygon-unveils-290-billion-transistor-ai-accelerator-promising-70-of-nvidia-gb300-performan-2026-12-17",
-    "title": "Hygon Unveils 290‑Billion‑Transistor AI Accelerator Promising 70% of Nvidia GB300 Performance",
-    "description": "Hygon’s new DCU‑4G AI accelerator reaches 60‑70% of Nvidia GB300 performance while consuming 3,000W, according to Tom’s Hardware.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-17",
-    "readTime": "3 min read",
-    "excerpt": "Hygon’s new DCU‑4G AI accelerator reaches 60‑70% of Nvidia GB300 performance while consuming 3,000W, according to Tom’s Hardware.",
-    "page": "articles/hygon-unveils-290-billion-transistor-ai-accelerator-promising-70-of-nvidia-gb300-performan-2026-12-17.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations"
     ]
   }
 ]
