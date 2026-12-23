@@ -1,5 +1,23 @@
 [
   {
+    "id": "spacex-marks-first-full-recovery-of-starship-launch-vehicle-2026-12-23",
+    "title": "SpaceX Marks First Full Recovery of Starship Launch Vehicle",
+    "description": "SpaceX announced it has successfully recovered an entire Starship launch system for the first time, a milestone in reusable launch technology.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Space"
+    ],
+    "feature_image": "",
+    "date": "2026-12-23",
+    "readTime": "3 min read",
+    "excerpt": "SpaceX announced it has successfully recovered an entire Starship launch system for the first time, a milestone in reusable launch technology.",
+    "page": "articles/spacex-marks-first-full-recovery-of-starship-launch-vehicle-2026-12-23.html",
+    "source_urls": [
+      "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/"
+    ]
+  },
+  {
     "id": "cognition-launches-ai-coding-agent-devin-on-iphone-and-ipad-2026-12-22",
     "title": "Cognition Launches AI Coding Agent Devin on iPhone and iPad",
     "description": "Cognition’s new AI coding agent Devin is now available for iOS, letting developers write, review, and merge code directly from their Apple devices.",
@@ -1778,24 +1796,6 @@
     "page": "articles/openai-unveils-skydive-voice-controlled-chatgpt-for-mac-applications-2026-12-17.html",
     "source_urls": [
       "https://www.technewsworld.com/story/openai-advances-voice-ux-computing-with-debut-of-skydive-180776.html?rss=1"
-    ]
-  },
-  {
-    "id": "apple-s-vision-pro-is-vanishing-from-stores-leaving-only-three-shelves-2026-12-17",
-    "title": "Apple’s Vision Pro Is Vanishing From Stores, Leaving Only Three Shelves",
-    "description": "Apple’s Vision Pro headset is disappearing from retail shelves, with only three of 269 stores still stocking the device, according to TechCrunch.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-17",
-    "readTime": "3 min read",
-    "excerpt": "Apple’s Vision Pro headset is disappearing from retail shelves, with only three of 269 stores still stocking the device, according to TechCrunch.",
-    "page": "articles/apple-s-vision-pro-is-vanishing-from-stores-leaving-only-three-shelves-2026-12-17.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
     ]
   }
 ]
