@@ -1,5 +1,23 @@
 [
   {
+    "id": "whatsapp-rolls-out-post-quantum-encryption-to-protect-user-chats-2026-12-24",
+    "title": "WhatsApp Rolls Out Post‑Quantum Encryption to Protect User Chats",
+    "description": "WhatsApp begins deploying post‑quantum cryptography to secure its messaging service against future quantum threats.",
+    "category": "Software",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-24",
+    "readTime": "3 min read",
+    "excerpt": "WhatsApp begins deploying post‑quantum cryptography to secure its messaging service against future quantum threats.",
+    "page": "articles/whatsapp-rolls-out-post-quantum-encryption-to-protect-user-chats-2026-12-24.html",
+    "source_urls": [
+      "https://indianexpress.com/article/technology/tech-news-technology/whatsapp-post-quantum-protection-to-chats-what-changes-why-11019267/"
+    ]
+  },
+  {
     "id": "esp32-c6-e-ink-air-monitor-sets-new-battery-life-record-2026-12-24",
     "title": "ESP32-C6 E‑Ink Air Monitor Sets New Battery‑Life Record",
     "description": "A new ESP32‑C6 based e‑ink air monitor can run for 80 days on a single charge, showcasing the power of low‑power Wi‑Fi and e‑ink displays.",
@@ -1780,24 +1798,6 @@
     "source_urls": [
       "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
       "https://www.androidauthority.com/openai-ai-speaker-launch-delay-3748089/"
-    ]
-  },
-  {
-    "id": "openai-launches-chatgpt-on-apple-watch-bringing-dots-personal-agents-to-your-wrist-2026-12-18",
-    "title": "OpenAI Launches ChatGPT on Apple Watch, Bringing Dots Personal Agents to Your Wrist",
-    "description": "OpenAI has rolled out ChatGPT for the Apple Watch, enabling users to access its Dots personal agents directly from their wrist.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-18",
-    "readTime": "3 min read",
-    "excerpt": "OpenAI has rolled out ChatGPT for the Apple Watch, enabling users to access its Dots personal agents directly from their wrist.",
-    "page": "articles/openai-launches-chatgpt-on-apple-watch-bringing-dots-personal-agents-to-your-wrist-2026-12-18.html",
-    "source_urls": [
-      "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/"
     ]
   }
 ]
