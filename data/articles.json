@@ -1,5 +1,23 @@
 [
   {
+    "id": "anthropic-s-agent-driven-operations-reveal-new-scale-of-ai-work-2026-12-24",
+    "title": "Anthropic’s Agent‑Driven Operations Reveal New Scale of AI Work",
+    "description": "Inside Anthropic, the first publicly traded AI company, reveals how tens of thousands of autonomous agents run day‑to‑day operations while human staff struggle to keep pace.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-24",
+    "readTime": "3 min read",
+    "excerpt": "Inside Anthropic, the first publicly traded AI company, reveals how tens of thousands of autonomous agents run day‑to‑day operations while human staff struggle to keep pace.",
+    "page": "articles/anthropic-s-agent-driven-operations-reveal-new-scale-of-ai-work-2026-12-24.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+    ]
+  },
+  {
     "id": "aether-aims-to-bring-android-apps-to-macs-without-emulators-2026-12-24",
     "title": "Aether Aims to Bring Android Apps to Macs Without Emulators",
     "description": "Experimental project Aether plans to run Android apps natively on macOS, starting with basic apps and expanding to more complex ones.",
@@ -1779,24 +1797,6 @@
     "page": "articles/google-unveils-gemini-live-1-and-gemini-live-duplex-1-for-real-time-audio-and-video-conver-2026-12-18.html",
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-live-1-and-gemini-live-duplex-1/article71830141.ece"
-    ]
-  },
-  {
-    "id": "from-perimeter-to-rack-new-blueprint-enhances-data-center-access-control-2026-12-18",
-    "title": "From Perimeter to Rack: New Blueprint Enhances Data Center Access Control",
-    "description": "A detailed guide outlines how data centers can tighten security from the outer perimeter to individual racks, improving protection against insider threats and unauthorized access.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-18",
-    "readTime": "3 min read",
-    "excerpt": "A detailed guide outlines how data centers can tighten security from the outer perimeter to individual racks, improving protection against insider threats and unauthorized access.",
-    "page": "articles/from-perimeter-to-rack-new-blueprint-enhances-data-center-access-control-2026-12-18.html",
-    "source_urls": [
-      "https://indiatechnologynews.in/data-center-access-control-blueprint-from-perimeter-to-rack-level-security/"
     ]
   }
 ]
