@@ -1,5 +1,23 @@
 [
   {
+    "id": "sam-altman-calls-for-new-federal-agency-to-oversee-ai-safety-2026-12-24",
+    "title": "Sam Altman Calls for New Federal Agency to Oversee AI Safety",
+    "description": "OpenAI CEO Sam Altman proposes a federal agency to regulate AI safety, arguing that advanced models now surpass human capabilities in key areas.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-24",
+    "readTime": "3 min read",
+    "excerpt": "OpenAI CEO Sam Altman proposes a federal agency to regulate AI safety, arguing that advanced models now surpass human capabilities in key areas.",
+    "page": "articles/sam-altman-calls-for-new-federal-agency-to-oversee-ai-safety-2026-12-24.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    ]
+  },
+  {
     "id": "kodak-revives-microfilm-to-shield-corporate-archives-from-cyberattacks-2026-12-23",
     "title": "Kodak Revives Microfilm to Shield Corporate Archives from Cyberattacks",
     "description": "Kodak has reintroduced microfilm as a secure analog backup for digital records, aiming to protect organizations from ransomware and data loss.",
@@ -1779,24 +1797,6 @@
     "page": "articles/googlebooks-launches-experimental-linux-app-store-with-100-apps-2026-12-18.html",
     "source_urls": [
       "https://www.androidauthority.com/googlebooks-apps-lab-linux-3747898/"
-    ]
-  },
-  {
-    "id": "android-18-beta-2-brings-hilight-pin-recovery-and-wi-fi-hotspot-management-2026-12-18",
-    "title": "Android 18 Beta 2 Brings HiLight, PIN Recovery and Wi‑Fi Hotspot Management",
-    "description": "Android 18 Beta 2 introduces new HiLight functionality, PIN recovery tools and improved hotspot device access control.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-18",
-    "readTime": "3 min read",
-    "excerpt": "Android 18 Beta 2 introduces new HiLight functionality, PIN recovery tools and improved hotspot device access control.",
-    "page": "articles/android-18-beta-2-brings-hilight-pin-recovery-and-wi-fi-hotspot-management-2026-12-18.html",
-    "source_urls": [
-      "https://www.androidauthority.com/android-18-beta-2-whats-new-3747950/"
     ]
   }
 ]
