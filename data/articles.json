@@ -1,5 +1,23 @@
 [
   {
+    "id": "apple-s-m5-powered-macbook-air-drops-300-for-the-holiday-season-2026-12-24",
+    "title": "Apple’s M5‑Powered MacBook Air Drops $300 for the Holiday Season",
+    "description": "Apple’s latest MacBook Air models with the new M5 chip are now discounted by $300 at Best Buy, bringing the 13‑inch base model to $999 and the 15‑inch version to $1,199.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-24",
+    "readTime": "3 min read",
+    "excerpt": "Apple’s latest MacBook Air models with the new M5 chip are now discounted by $300 at Best Buy, bringing the 13‑inch base model to $999 and the 15‑inch version to $1,199.",
+    "page": "articles/apple-s-m5-powered-macbook-air-drops-300-for-the-holiday-season-2026-12-24.html",
+    "source_urls": [
+      "https://www.tomshardware.com/laptops/macbooks/grab-apples-macbook-air-with-m5-at-usd300-off-best-buy-discounts-every-13-inch-and-15-inch-configuration-for-christmas"
+    ]
+  },
+  {
     "id": "amd-s-decade-old-cpus-get-6-5-speed-boosts-thanks-to-ai-assisted-compiler-patches-2026-12-24",
     "title": "AMD’s Decade‑Old CPUs Get 6.5× Speed Boosts Thanks to AI‑Assisted Compiler Patches",
     "description": "AI‑driven GCC patches unlock hidden performance in AMD’s Piledriver and Excavator CPUs, offering up to 6.5× speed improvements.",
@@ -1779,24 +1797,6 @@
     "page": "articles/huawei-turns-to-customer-supplied-hbm-memory-as-nvidia-shipments-stall-2026-12-18.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000"
-    ]
-  },
-  {
-    "id": "nvidia-shifts-to-gpu-hour-rentals-to-curb-hardware-smuggling-2026-12-18",
-    "title": "Nvidia Shifts to GPU‑Hour Rentals to Curb Hardware Smuggling",
-    "description": "Nvidia announces a new business model that rents out AI servers by the hour instead of selling them, aiming to reduce hardware smuggling to China.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-18",
-    "readTime": "3 min read",
-    "excerpt": "Nvidia announces a new business model that rents out AI servers by the hour instead of selling them, aiming to reduce hardware smuggling to China.",
-    "page": "articles/nvidia-shifts-to-gpu-hour-rentals-to-curb-hardware-smuggling-2026-12-18.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership"
     ]
   }
 ]
