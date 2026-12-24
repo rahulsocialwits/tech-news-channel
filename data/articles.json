@@ -1,5 +1,23 @@
 [
   {
+    "id": "open-source-nomodem-turns-8-wi-fi-radio-into-4g-lte-radio-2026-12-24",
+    "title": "Open-Source NoModem Turns $8 Wi‑Fi Radio into 4G LTE Radio",
+    "description": "A DIY project repurposes an ESP32‑S3 Wi‑Fi chip into a fully functional 4G LTE radio using only software and a SoftSIM file.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-24",
+    "readTime": "3 min read",
+    "excerpt": "A DIY project repurposes an ESP32‑S3 Wi‑Fi chip into a fully functional 4G LTE radio using only software and a SoftSIM file.",
+    "page": "articles/open-source-nomodem-turns-8-wi-fi-radio-into-4g-lte-radio-2026-12-24.html",
+    "source_urls": [
+      "https://www.tomshardware.com/raspberry-pi/open-source-nomodem-turns-an-usd8-wi-fi-radio-into-a-4g-lte-radio-no-modem-or-sim-card-needed-passes-24-of-24-lab-tests"
+    ]
+  },
+  {
     "id": "si-cyber-unveiled-a-new-tool-to-spot-missing-bank-payments-2026-12-24",
     "title": "SI Cyber Unveiled: A New Tool to Spot Missing Bank Payments",
     "description": "SI Cyber, a security platform from OM JANAH, is designed to detect unusual payment patterns and prevent large financial losses.",
@@ -1779,24 +1797,6 @@
     "page": "articles/mistral-unveils-two-new-ai-models-mistral-5-nano-and-flash-in-collaboration-with-nvidia-2026-12-18.html",
     "source_urls": [
       "https://indianexpress.com/article/technology/artificial-intelligence/mistral-unveils-2-new-ai-models-mistral-5-nano-and-flash-developed-with-nvidia-11011463/"
-    ]
-  },
-  {
-    "id": "anthropic-invests-100-million-to-accelerate-ai-driven-biology-discoveries-2026-12-18",
-    "title": "Anthropic Invests $100 Million to Accelerate AI‑Driven Biology Discoveries",
-    "description": "Anthropic has pledged a $100 million grant to support scientists testing AI‑generated hypotheses from public genomics data.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-18",
-    "readTime": "3 min read",
-    "excerpt": "Anthropic has pledged a $100 million grant to support scientists testing AI‑generated hypotheses from public genomics data.",
-    "page": "articles/anthropic-invests-100-million-to-accelerate-ai-driven-biology-discoveries-2026-12-18.html",
-    "source_urls": [
-      "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/"
     ]
   }
 ]
