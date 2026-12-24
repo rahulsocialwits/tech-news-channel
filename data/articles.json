@@ -1,5 +1,22 @@
 [
   {
+    "id": "printed-paper-surges-as-digital-security-hedge-amid-ai-powered-cyber-threats-2026-12-24",
+    "title": "Printed Paper Surges as Digital Security Hedge Amid AI‑Powered Cyber Threats",
+    "description": "Shares of 120‑year‑old Xerox jump 110% as investors turn to printed documents to guard against AI‑driven cyberattacks.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-24",
+    "readTime": "3 min read",
+    "excerpt": "Shares of 120‑year‑old Xerox jump 110% as investors turn to printed documents to guard against AI‑driven cyberattacks.",
+    "page": "articles/printed-paper-surges-as-digital-security-hedge-amid-ai-powered-cyber-threats-2026-12-24.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges"
+    ]
+  },
+  {
     "id": "apple-s-m5-powered-macbook-air-drops-300-for-the-holiday-season-2026-12-24",
     "title": "Apple’s M5‑Powered MacBook Air Drops $300 for the Holiday Season",
     "description": "Apple’s latest MacBook Air models with the new M5 chip are now discounted by $300 at Best Buy, bringing the 13‑inch base model to $999 and the 15‑inch version to $1,199.",
@@ -1779,24 +1796,6 @@
     "page": "articles/openai-unveils-live-video-chat-for-chatgpt-powered-by-gpt-live-1-2-2026-12-18.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
-    ]
-  },
-  {
-    "id": "huawei-turns-to-customer-supplied-hbm-memory-as-nvidia-shipments-stall-2026-12-18",
-    "title": "Huawei Turns to Customer‑Supplied HBM Memory as Nvidia Shipments Stall",
-    "description": "Huawei is asking some customers to bring their own high‑bandwidth memory for its AI chips after Nvidia pauses shipments, highlighting a supply crunch in the AI hardware market.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Hardware"
-    ],
-    "feature_image": "",
-    "date": "2026-12-18",
-    "readTime": "3 min read",
-    "excerpt": "Huawei is asking some customers to bring their own high‑bandwidth memory for its AI chips after Nvidia pauses shipments, highlighting a supply crunch in the AI hardware market.",
-    "page": "articles/huawei-turns-to-customer-supplied-hbm-memory-as-nvidia-shipments-stall-2026-12-18.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000"
     ]
   }
 ]
