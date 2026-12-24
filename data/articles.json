@@ -1,5 +1,23 @@
 [
   {
+    "id": "esp32-c6-e-ink-air-monitor-sets-new-battery-life-record-2026-12-24",
+    "title": "ESP32-C6 E‑Ink Air Monitor Sets New Battery‑Life Record",
+    "description": "A new ESP32‑C6 based e‑ink air monitor can run for 80 days on a single charge, showcasing the power of low‑power Wi‑Fi and e‑ink displays.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-24",
+    "readTime": "3 min read",
+    "excerpt": "A new ESP32‑C6 based e‑ink air monitor can run for 80 days on a single charge, showcasing the power of low‑power Wi‑Fi and e‑ink displays.",
+    "page": "articles/esp32-c6-e-ink-air-monitor-sets-new-battery-life-record-2026-12-24.html",
+    "source_urls": [
+      "https://www.xda-developers.com/this-cool-esp32-c6-e-ink-air-monitor-runs-for-80-days-off-a-single-charge/"
+    ]
+  },
+  {
     "id": "google-search-tricks-that-deliver-sharper-results-2026-12-24",
     "title": "Google Search Tricks That Deliver Sharper Results",
     "description": "Learn how simple search tweaks can refine Google results and save time.",
@@ -1780,24 +1798,6 @@
     "page": "articles/openai-launches-chatgpt-on-apple-watch-bringing-dots-personal-agents-to-your-wrist-2026-12-18.html",
     "source_urls": [
       "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/"
-    ]
-  },
-  {
-    "id": "thinking-machines-unveils-real-time-ai-model-after-seven-month-build-2026-12-18",
-    "title": "Thinking Machines Unveils Real‑Time AI Model After Seven‑Month Build",
-    "description": "After a rocky year, Thinking Machines launches its real‑time AI model in a limited preview, marking a milestone for the startup’s ambitious project.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-18",
-    "readTime": "3 min read",
-    "excerpt": "After a rocky year, Thinking Machines launches its real‑time AI model in a limited preview, marking a milestone for the startup’s ambitious project.",
-    "page": "articles/thinking-machines-unveils-real-time-ai-model-after-seven-month-build-2026-12-18.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
     ]
   }
 ]
