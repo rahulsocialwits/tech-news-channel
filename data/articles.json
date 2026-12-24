@@ -1,5 +1,23 @@
 [
   {
+    "id": "tesla-delivers-first-cybercab-to-private-customer-amid-safety-probe-2026-12-24",
+    "title": "Tesla Delivers First Cybercab to Private Customer Amid Safety Probe",
+    "description": "Tesla’s first two‑seat robotaxi, the Cybercab, reaches a private buyer as the company faces a federal safety investigation.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "AI"
+    ],
+    "feature_image": "",
+    "date": "2026-12-24",
+    "readTime": "3 min read",
+    "excerpt": "Tesla’s first two‑seat robotaxi, the Cybercab, reaches a private buyer as the company faces a federal safety investigation.",
+    "page": "articles/tesla-delivers-first-cybercab-to-private-customer-amid-safety-probe-2026-12-24.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+    ]
+  },
+  {
     "id": "sam-altman-calls-for-new-federal-agency-to-oversee-ai-safety-2026-12-24",
     "title": "Sam Altman Calls for New Federal Agency to Oversee AI Safety",
     "description": "OpenAI CEO Sam Altman proposes a federal agency to regulate AI safety, arguing that advanced models now surpass human capabilities in key areas.",
@@ -1780,23 +1798,6 @@
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/anthropic-rolls-out-dictation-tool-for-desktop-expands-language-support/article71829689.ece",
       "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-makes-claude-more-useful-with-voice-commands-and-multilingual-support-11010771/"
-    ]
-  },
-  {
-    "id": "googlebooks-launches-experimental-linux-app-store-with-100-apps-2026-12-18",
-    "title": "Googlebooks Launches Experimental Linux App Store with 100+ Apps",
-    "description": "Googlebooks introduces a new Apps Lab for Linux, offering over a hundred ready‑to‑install applications for developers and enthusiasts.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-18",
-    "readTime": "3 min read",
-    "excerpt": "Googlebooks introduces a new Apps Lab for Linux, offering over a hundred ready‑to‑install applications for developers and enthusiasts.",
-    "page": "articles/googlebooks-launches-experimental-linux-app-store-with-100-apps-2026-12-18.html",
-    "source_urls": [
-      "https://www.androidauthority.com/googlebooks-apps-lab-linux-3747898/"
     ]
   }
 ]
