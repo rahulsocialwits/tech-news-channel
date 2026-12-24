@@ -1,5 +1,23 @@
 [
   {
+    "id": "palo-alto-networks-acquires-terra-security-to-bolster-ai-threat-defense-2026-12-24",
+    "title": "Palo Alto Networks Acquires Terra Security to Bolster AI Threat Defense",
+    "description": "Cybersecurity firm Palo Alto Networks expands its AI protection portfolio by acquiring Terra Security, aiming to patch vulnerabilities before AI attackers exploit them.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-24",
+    "readTime": "3 min read",
+    "excerpt": "Cybersecurity firm Palo Alto Networks expands its AI protection portfolio by acquiring Terra Security, aiming to patch vulnerabilities before AI attackers exploit them.",
+    "page": "articles/palo-alto-networks-acquires-terra-security-to-bolster-ai-threat-defense-2026-12-24.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+    ]
+  },
+  {
     "id": "anthropic-s-agent-driven-operations-reveal-new-scale-of-ai-work-2026-12-24",
     "title": "Anthropic’s Agent‑Driven Operations Reveal New Scale of AI Work",
     "description": "Inside Anthropic, the first publicly traded AI company, reveals how tens of thousands of autonomous agents run day‑to‑day operations while human staff struggle to keep pace.",
@@ -1779,24 +1797,6 @@
     "page": "articles/binance-hack-leaves-6-3-billion-in-crypto-cold-storage-gone-2026-12-18.html",
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/crypto-in-2026-from-a-63-billion-binance-hack-to-bitcoins-fall/article71830017.ece"
-    ]
-  },
-  {
-    "id": "google-unveils-gemini-live-1-and-gemini-live-duplex-1-for-real-time-audio-and-video-conver-2026-12-18",
-    "title": "Google Unveils Gemini Live 1 and Gemini Live Duplex 1 for Real‑Time Audio and Video Conversation",
-    "description": "Google launches Gemini Live 1 and Gemini Live Duplex 1, new AI tools that enable natural, real‑time audio and video conversations across devices.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-18",
-    "readTime": "3 min read",
-    "excerpt": "Google launches Gemini Live 1 and Gemini Live Duplex 1, new AI tools that enable natural, real‑time audio and video conversations across devices.",
-    "page": "articles/google-unveils-gemini-live-1-and-gemini-live-duplex-1-for-real-time-audio-and-video-conver-2026-12-18.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-live-1-and-gemini-live-duplex-1/article71830141.ece"
     ]
   }
 ]
