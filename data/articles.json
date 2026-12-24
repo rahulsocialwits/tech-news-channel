@@ -1,5 +1,23 @@
 [
   {
+    "id": "si-cyber-unveiled-a-new-tool-to-spot-missing-bank-payments-2026-12-24",
+    "title": "SI Cyber Unveiled: A New Tool to Spot Missing Bank Payments",
+    "description": "SI Cyber, a security platform from OM JANAH, is designed to detect unusual payment patterns and prevent large financial losses.",
+    "category": "Technology",
+    "labels": [
+      "Cybersecurity",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-24",
+    "readTime": "3 min read",
+    "excerpt": "SI Cyber, a security platform from OM JANAH, is designed to detect unusual payment patterns and prevent large financial losses.",
+    "page": "articles/si-cyber-unveiled-a-new-tool-to-spot-missing-bank-payments-2026-12-24.html",
+    "source_urls": [
+      "https://indiatechnologynews.in/%e2%82%b992-crore-gone-where-was-the-alarm-meet-si-cyber/"
+    ]
+  },
+  {
     "id": "whatsapp-rolls-out-post-quantum-encryption-to-protect-user-chats-2026-12-24",
     "title": "WhatsApp Rolls Out Post‑Quantum Encryption to Protect User Chats",
     "description": "WhatsApp begins deploying post‑quantum cryptography to secure its messaging service against future quantum threats.",
@@ -1779,25 +1797,6 @@
     "page": "articles/anthropic-invests-100-million-to-accelerate-ai-driven-biology-discoveries-2026-12-18.html",
     "source_urls": [
       "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/"
-    ]
-  },
-  {
-    "id": "openai-postpones-launch-of-its-first-ai-powered-smart-speaker-2026-12-18",
-    "title": "OpenAI Postpones Launch of Its First AI‑Powered Smart Speaker",
-    "description": "OpenAI has delayed the release of its screenless smart speaker, citing a shift toward potential business applications.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-18",
-    "readTime": "3 min read",
-    "excerpt": "OpenAI has delayed the release of its screenless smart speaker, citing a shift toward potential business applications.",
-    "page": "articles/openai-postpones-launch-of-its-first-ai-powered-smart-speaker-2026-12-18.html",
-    "source_urls": [
-      "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "https://www.androidauthority.com/openai-ai-speaker-launch-delay-3748089/"
     ]
   }
 ]
