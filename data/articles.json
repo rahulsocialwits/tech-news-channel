@@ -1,5 +1,23 @@
 [
   {
+    "id": "keychron-unveils-g6-he-a-49-gram-ultra-light-gaming-mouse-with-8k-polling-2026-12-24",
+    "title": "Keychron Unveils G6 HE: A 49‑Gram Ultra‑Light Gaming Mouse with 8K Polling",
+    "description": "Keychron’s new G6 HE gaming mouse offers an unprecedented 49‑gram weight, hall‑effect switches, 8K polling and 40K DPI for gamers seeking precision and comfort.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-24",
+    "readTime": "3 min read",
+    "excerpt": "Keychron’s new G6 HE gaming mouse offers an unprecedented 49‑gram weight, hall‑effect switches, 8K polling and 40K DPI for gamers seeking precision and comfort.",
+    "page": "articles/keychron-unveils-g6-he-a-49-gram-ultra-light-gaming-mouse-with-8k-polling-2026-12-24.html",
+    "source_urls": [
+      "https://www.tomshardware.com/peripherals/gaming-mice/keychrons-g6-he-ultralight-wireless-gaming-mouse-is-now-available-for-pre-order-just-49-grams-with-8k-polling-and-40k-dpi"
+    ]
+  },
+  {
     "id": "tesla-delivers-first-cybercab-to-private-customer-amid-safety-probe-2026-12-24",
     "title": "Tesla Delivers First Cybercab to Private Customer Amid Safety Probe",
     "description": "Tesla’s first two‑seat robotaxi, the Cybercab, reaches a private buyer as the company faces a federal safety investigation.",
@@ -1779,25 +1797,6 @@
     "page": "articles/finova-motors-secures-first-institutional-investment-to-accelerate-space-grade-motor-devel-2026-12-18.html",
     "source_urls": [
       "https://indiatechnologynews.in/indigenous-space-tech-company-finova-motors-raises-first-institutional-investment-from-inflection-point-ventures/"
-    ]
-  },
-  {
-    "id": "anthropic-expands-claude-with-multilingual-voice-dictation-2026-12-18",
-    "title": "Anthropic Expands Claude with Multilingual Voice Dictation",
-    "description": "Anthropic launches a desktop dictation tool for Claude, adding voice command support and new language options.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-18",
-    "readTime": "3 min read",
-    "excerpt": "Anthropic launches a desktop dictation tool for Claude, adding voice command support and new language options.",
-    "page": "articles/anthropic-expands-claude-with-multilingual-voice-dictation-2026-12-18.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/anthropic-rolls-out-dictation-tool-for-desktop-expands-language-support/article71829689.ece",
-      "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-makes-claude-more-useful-with-voice-commands-and-multilingual-support-11010771/"
     ]
   }
 ]
