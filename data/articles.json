@@ -1,5 +1,23 @@
 [
   {
+    "id": "pentagon-bans-popular-3d-printers-amid-security-concerns-2026-12-24",
+    "title": "Pentagon Bans Popular 3D Printers Amid Security Concerns",
+    "description": "The U.S. Department of Defense has prohibited the use of Bambu Lab, Creality, and Elegoo 3D printers in military operations, citing national security risks.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-24",
+    "readTime": "3 min read",
+    "excerpt": "The U.S. Department of Defense has prohibited the use of Bambu Lab, Creality, and Elegoo 3D printers in military operations, citing national security risks.",
+    "page": "articles/pentagon-bans-popular-3d-printers-amid-security-concerns-2026-12-24.html",
+    "source_urls": [
+      "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver"
+    ]
+  },
+  {
     "id": "microsoft-s-new-nvme-driver-boosts-windows-11-ssd-performance-2026-12-24",
     "title": "Microsoft’s New NVMe Driver Boosts Windows 11 SSD Performance",
     "description": "Microsoft has released a native NVMe driver for Windows 11, delivering faster SSD speeds and lower CPU usage.",
@@ -1778,24 +1796,6 @@
     "page": "articles/advancedmd-outage-leaves-65-000-healthcare-providers-without-patient-records-2026-12-18.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
-    ]
-  },
-  {
-    "id": "google-unveils-gemini-helium-a-lightweight-ai-companion-that-outpaces-its-predecessor-2026-12-18",
-    "title": "Google Unveils Gemini Helium, a Lightweight AI Companion That Outpaces Its Predecessor",
-    "description": "Google’s new Gemini Helium model offers faster, more efficient responses than Gemini 4 Hydrogen, using fewer tokens and delivering a smoother user experience.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-18",
-    "readTime": "3 min read",
-    "excerpt": "Google’s new Gemini Helium model offers faster, more efficient responses than Gemini 4 Hydrogen, using fewer tokens and delivering a smoother user experience.",
-    "page": "articles/google-unveils-gemini-helium-a-lightweight-ai-companion-that-outpaces-its-predecessor-2026-12-18.html",
-    "source_urls": [
-      "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
     ]
   }
 ]
