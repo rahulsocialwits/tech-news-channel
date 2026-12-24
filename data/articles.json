@@ -1,5 +1,23 @@
 [
   {
+    "id": "aether-aims-to-bring-android-apps-to-macs-without-emulators-2026-12-24",
+    "title": "Aether Aims to Bring Android Apps to Macs Without Emulators",
+    "description": "Experimental project Aether plans to run Android apps natively on macOS, starting with basic apps and expanding to more complex ones.",
+    "category": "Gadgets",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-24",
+    "readTime": "3 min read",
+    "excerpt": "Experimental project Aether plans to run Android apps natively on macOS, starting with basic apps and expanding to more complex ones.",
+    "page": "articles/aether-aims-to-bring-android-apps-to-macs-without-emulators-2026-12-24.html",
+    "source_urls": [
+      "https://www.androidauthority.com/aether-android-apps-macos-without-emulator-3749865/"
+    ]
+  },
+  {
     "id": "keychron-unveils-g6-he-a-49-gram-ultra-light-gaming-mouse-with-8k-polling-2026-12-24",
     "title": "Keychron Unveils G6 HE: A 49‑Gram Ultra‑Light Gaming Mouse with 8K Polling",
     "description": "Keychron’s new G6 HE gaming mouse offers an unprecedented 49‑gram weight, hall‑effect switches, 8K polling and 40K DPI for gamers seeking precision and comfort.",
@@ -1779,24 +1797,6 @@
     "page": "articles/from-perimeter-to-rack-new-blueprint-enhances-data-center-access-control-2026-12-18.html",
     "source_urls": [
       "https://indiatechnologynews.in/data-center-access-control-blueprint-from-perimeter-to-rack-level-security/"
-    ]
-  },
-  {
-    "id": "finova-motors-secures-first-institutional-investment-to-accelerate-space-grade-motor-devel-2026-12-18",
-    "title": "Finova Motors Secures First Institutional Investment to Accelerate Space‑Grade Motor Development",
-    "description": "Finova Motors, a Bengaluru‑based space‑tech startup, has raised its first institutional funding from Inflection Point Ventures to build custom reaction wheels and control moment gyroscopes for satellites.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Startups"
-    ],
-    "feature_image": "",
-    "date": "2026-12-18",
-    "readTime": "3 min read",
-    "excerpt": "Finova Motors, a Bengaluru‑based space‑tech startup, has raised its first institutional funding from Inflection Point Ventures to build custom reaction wheels and control moment gyroscopes for satellites.",
-    "page": "articles/finova-motors-secures-first-institutional-investment-to-accelerate-space-grade-motor-devel-2026-12-18.html",
-    "source_urls": [
-      "https://indiatechnologynews.in/indigenous-space-tech-company-finova-motors-raises-first-institutional-investment-from-inflection-point-ventures/"
     ]
   }
 ]
