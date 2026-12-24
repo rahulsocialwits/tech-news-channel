@@ -1,5 +1,23 @@
 [
   {
+    "id": "amd-s-decade-old-cpus-get-6-5-speed-boosts-thanks-to-ai-assisted-compiler-patches-2026-12-24",
+    "title": "AMD’s Decade‑Old CPUs Get 6.5× Speed Boosts Thanks to AI‑Assisted Compiler Patches",
+    "description": "AI‑driven GCC patches unlock hidden performance in AMD’s Piledriver and Excavator CPUs, offering up to 6.5× speed improvements.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-24",
+    "readTime": "3 min read",
+    "excerpt": "AI‑driven GCC patches unlock hidden performance in AMD’s Piledriver and Excavator CPUs, offering up to 6.5× speed improvements.",
+    "page": "articles/amd-s-decade-old-cpus-get-6-5-speed-boosts-thanks-to-ai-assisted-compiler-patches-2026-12-24.html",
+    "source_urls": [
+      "https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations"
+    ]
+  },
+  {
     "id": "open-source-nomodem-turns-8-wi-fi-radio-into-4g-lte-radio-2026-12-24",
     "title": "Open-Source NoModem Turns $8 Wi‑Fi Radio into 4G LTE Radio",
     "description": "A DIY project repurposes an ESP32‑S3 Wi‑Fi chip into a fully functional 4G LTE radio using only software and a SoftSIM file.",
@@ -1779,24 +1797,6 @@
     "page": "articles/nvidia-shifts-to-gpu-hour-rentals-to-curb-hardware-smuggling-2026-12-18.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership"
-    ]
-  },
-  {
-    "id": "mistral-unveils-two-new-ai-models-mistral-5-nano-and-flash-in-collaboration-with-nvidia-2026-12-18",
-    "title": "Mistral Unveils Two New AI Models, Mistral 5 Nano and Flash, in Collaboration with Nvidia",
-    "description": "Mistral has released Mistral 5 Nano and Flash, lightweight models built with Nvidia hardware, aiming to boost efficiency and performance for developers.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-18",
-    "readTime": "3 min read",
-    "excerpt": "Mistral has released Mistral 5 Nano and Flash, lightweight models built with Nvidia hardware, aiming to boost efficiency and performance for developers.",
-    "page": "articles/mistral-unveils-two-new-ai-models-mistral-5-nano-and-flash-in-collaboration-with-nvidia-2026-12-18.html",
-    "source_urls": [
-      "https://indianexpress.com/article/technology/artificial-intelligence/mistral-unveils-2-new-ai-models-mistral-5-nano-and-flash-developed-with-nvidia-11011463/"
     ]
   }
 ]
