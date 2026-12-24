@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-search-tricks-that-deliver-sharper-results-2026-12-24",
+    "title": "Google Search Tricks That Deliver Sharper Results",
+    "description": "Learn how simple search tweaks can refine Google results and save time.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-24",
+    "readTime": "3 min read",
+    "excerpt": "Learn how simple search tweaks can refine Google results and save time.",
+    "page": "articles/google-search-tricks-that-deliver-sharper-results-2026-12-24.html",
+    "source_urls": [
+      "https://www.engadget.com/2349483/google-search-tricks-to-improve-results/"
+    ]
+  },
+  {
     "id": "palo-alto-networks-acquires-terra-security-to-bolster-ai-threat-defense-2026-12-24",
     "title": "Palo Alto Networks Acquires Terra Security to Bolster AI Threat Defense",
     "description": "Cybersecurity firm Palo Alto Networks expands its AI protection portfolio by acquiring Terra Security, aiming to patch vulnerabilities before AI attackers exploit them.",
@@ -1780,23 +1798,6 @@
     "page": "articles/thinking-machines-unveils-real-time-ai-model-after-seven-month-build-2026-12-18.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
-    ]
-  },
-  {
-    "id": "binance-hack-leaves-6-3-billion-in-crypto-cold-storage-gone-2026-12-18",
-    "title": "Binance Hack Leaves $6.3 Billion in Crypto Cold Storage Gone",
-    "description": "The largest cryptocurrency heist in history saw attackers siphon $6.3 billion from Binance’s cold wallets, sparking a global security debate.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-18",
-    "readTime": "3 min read",
-    "excerpt": "The largest cryptocurrency heist in history saw attackers siphon $6.3 billion from Binance’s cold wallets, sparking a global security debate.",
-    "page": "articles/binance-hack-leaves-6-3-billion-in-crypto-cold-storage-gone-2026-12-18.html",
-    "source_urls": [
-      "https://www.thehindu.com/sci-tech/technology/crypto-in-2026-from-a-63-billion-binance-hack-to-bitcoins-fall/article71830017.ece"
     ]
   }
 ]
