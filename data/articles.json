@@ -1,5 +1,23 @@
 [
   {
+    "id": "samsung-galaxy-store-to-offer-ai-generated-app-summaries-ahead-of-s27-launch-2026-12-25",
+    "title": "Samsung Galaxy Store to Offer AI‑Generated App Summaries Ahead of S27 Launch",
+    "description": "Samsung’s Galaxy Store will soon use AI to preview app functions, a feature spotted in One UI 9.5 beta and expected with the Galaxy S27 series.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-25",
+    "readTime": "3 min read",
+    "excerpt": "Samsung’s Galaxy Store will soon use AI to preview app functions, a feature spotted in One UI 9.5 beta and expected with the Galaxy S27 series.",
+    "page": "articles/samsung-galaxy-store-to-offer-ai-generated-app-summaries-ahead-of-s27-launch-2026-12-25.html",
+    "source_urls": [
+      "https://www.androidauthority.com/samsung-galaxy-store-ai-app-summaries-3749923/"
+    ]
+  },
+  {
     "id": "ai-firms-secure-multi-year-memory-contracts-to-keep-data-centers-running-2026-12-25",
     "title": "AI Firms Secure Multi‑Year Memory Contracts to Keep Data Centers Running",
     "description": "AI companies are locking in up to seven‑year agreements for memory chips to avoid supply bottlenecks in data center projects.",
@@ -1778,24 +1796,6 @@
     "page": "articles/meta-expands-ad-personalization-with-optional-muse-connector-2026-12-19.html",
     "source_urls": [
       "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/"
-    ]
-  },
-  {
-    "id": "valve-developer-revives-15-year-old-amd-gpus-with-vulkan-update-2026-12-19",
-    "title": "Valve Developer Revives 15‑Year‑Old AMD GPUs with Vulkan Update",
-    "description": "A lone Valve engineer released a driver update that lets older AMD GPUs better use limited VRAM and fixes a cache‑sync bug, extending the life of legacy hardware.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-19",
-    "readTime": "3 min read",
-    "excerpt": "A lone Valve engineer released a driver update that lets older AMD GPUs better use limited VRAM and fixes a cache‑sync bug, extending the life of legacy hardware.",
-    "page": "articles/valve-developer-revives-15-year-old-amd-gpus-with-vulkan-update-2026-12-19.html",
-    "source_urls": [
-      "https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix"
     ]
   }
 ]
