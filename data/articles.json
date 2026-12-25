@@ -1,5 +1,23 @@
 [
   {
+    "id": "wi-fi-7-and-mesh-can-t-fix-a-bad-layout-walls-may-be-the-real-culprit-2026-12-25",
+    "title": "Wi‑Fi 7 and Mesh Can’t Fix a Bad Layout, Walls May Be the Real Culprit",
+    "description": "Experts explain why Wi‑Fi 7 and mesh networks still struggle in poorly designed homes and how wall construction can impede signal strength.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-25",
+    "readTime": "3 min read",
+    "excerpt": "Experts explain why Wi‑Fi 7 and mesh networks still struggle in poorly designed homes and how wall construction can impede signal strength.",
+    "page": "articles/wi-fi-7-and-mesh-can-t-fix-a-bad-layout-walls-may-be-the-real-culprit-2026-12-25.html",
+    "source_urls": [
+      "https://www.xda-developers.com/wi-fi-7-and-mesh-cant-fix-a-bad-layout-and-your-walls-may-be-the-real-culprit/"
+    ]
+  },
+  {
     "id": "apple-unveils-first-touchscreen-macbook-pro-with-oled-display-2026-12-25",
     "title": "Apple Unveils First Touchscreen MacBook Pro with OLED Display",
     "description": "Apple’s new OLED touchscreen MacBook Pro offers customizable lighting and a refreshed user experience.",
@@ -1779,24 +1797,6 @@
     "page": "articles/nintendo-unveils-ai-powered-lossless-compression-to-shrink-game-files-2026-12-19.html",
     "source_urls": [
       "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times"
-    ]
-  },
-  {
-    "id": "micron-reports-record-86-7-gross-margin-amid-memory-price-surge-2026-12-19",
-    "title": "Micron Reports Record 86.7% Gross Margin Amid Memory Price Surge",
-    "description": "Micron’s latest earnings show a 621% revenue jump and an 86.7% gross margin driven by higher DRAM prices, signaling strong demand for memory chips.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Software"
-    ],
-    "feature_image": "",
-    "date": "2026-12-19",
-    "readTime": "3 min read",
-    "excerpt": "Micron’s latest earnings show a 621% revenue jump and an 86.7% gross margin driven by higher DRAM prices, signaling strong demand for memory chips.",
-    "page": "articles/micron-reports-record-86-7-gross-margin-amid-memory-price-surge-2026-12-19.html",
-    "source_urls": [
-      "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028"
     ]
   }
 ]
