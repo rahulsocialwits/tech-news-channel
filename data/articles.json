@@ -1,5 +1,23 @@
 [
   {
+    "id": "wired-tests-2026-s-best-prepaid-phone-plans-a-guide-to-cutting-costs-without-sacrificing-c-2026-12-25",
+    "title": "Wired Tests 2026’s Best Prepaid Phone Plans: A Guide to Cutting Costs Without Sacrificing Coverage",
+    "description": "Wired’s latest roundup evaluates the top prepaid plans of 2026, highlighting US Mobile, Boost, Google Fi and more for budget‑savvy consumers.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Mobile"
+    ],
+    "feature_image": "",
+    "date": "2026-12-25",
+    "readTime": "3 min read",
+    "excerpt": "Wired’s latest roundup evaluates the top prepaid plans of 2026, highlighting US Mobile, Boost, Google Fi and more for budget‑savvy consumers.",
+    "page": "articles/wired-tests-2026-s-best-prepaid-phone-plans-a-guide-to-cutting-costs-without-sacrificing-c-2026-12-25.html",
+    "source_urls": [
+      "https://www.wired.com/gallery/best-prepaid-phone-plans/"
+    ]
+  },
+  {
     "id": "pebble-smartwatch-lineup-gets-plugin-support-and-new-communication-features-2026-12-25",
     "title": "Pebble Smartwatch Lineup Gets Plugin Support and New Communication Features",
     "description": "Pebble’s revived smartwatch lineup now supports watch face plugins and introduces calling and texting capabilities, boosting its functionality for users.",
@@ -1778,24 +1796,6 @@
     "page": "articles/google-rolls-out-gemini-powered-enhancements-to-android-messages-2026-12-19.html",
     "source_urls": [
       "https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/"
-    ]
-  },
-  {
-    "id": "ai-driven-cyberattacks-surge-leaving-cisos-alarmed-2026-12-19",
-    "title": "AI‑Driven Cyberattacks Surge, Leaving CISOs Alarmed",
-    "description": "A sharp rise in AI‑powered cyberattacks has put chief information security officers on high alert, raising concerns about defenses against both criminal and state actors.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-19",
-    "readTime": "3 min read",
-    "excerpt": "A sharp rise in AI‑powered cyberattacks has put chief information security officers on high alert, raising concerns about defenses against both criminal and state actors.",
-    "page": "articles/ai-driven-cyberattacks-surge-leaving-cisos-alarmed-2026-12-19.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
     ]
   }
 ]
