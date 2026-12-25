@@ -1,5 +1,23 @@
 [
   {
+    "id": "ecoflow-titan-5000-plus-a-quiet-expandable-power-bank-for-home-outages-2026-12-25",
+    "title": "EcoFlow Titan 5000 Plus: A Quiet, Expandable Power Bank for Home Outages",
+    "description": "EcoFlow’s new Titan 5000 Plus offers quiet operation, modular expansion and smart charging to keep essential circuits running during power cuts.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-25",
+    "readTime": "3 min read",
+    "excerpt": "EcoFlow’s new Titan 5000 Plus offers quiet operation, modular expansion and smart charging to keep essential circuits running during power cuts.",
+    "page": "articles/ecoflow-titan-5000-plus-a-quiet-expandable-power-bank-for-home-outages-2026-12-25.html",
+    "source_urls": [
+      "https://www.wired.com/review/ecoflow-titan-5000-plus/"
+    ]
+  },
+  {
     "id": "wired-tests-2026-s-best-prepaid-phone-plans-a-guide-to-cutting-costs-without-sacrificing-c-2026-12-25",
     "title": "Wired Tests 2026’s Best Prepaid Phone Plans: A Guide to Cutting Costs Without Sacrificing Coverage",
     "description": "Wired’s latest roundup evaluates the top prepaid plans of 2026, highlighting US Mobile, Boost, Google Fi and more for budget‑savvy consumers.",
@@ -1778,24 +1796,6 @@
     "page": "articles/chemists-convert-airborne-co2-into-recyclable-plastic-paving-way-for-carbon-neutral-materi-2026-12-19.html",
     "source_urls": [
       "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
-    ]
-  },
-  {
-    "id": "google-rolls-out-gemini-powered-enhancements-to-android-messages-2026-12-19",
-    "title": "Google Rolls Out Gemini‑Powered Enhancements to Android Messages",
-    "description": "Google expands Gemini AI integration into Android Messages, adding new features and deeper context for users.",
-    "category": "Software",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-19",
-    "readTime": "3 min read",
-    "excerpt": "Google expands Gemini AI integration into Android Messages, adding new features and deeper context for users.",
-    "page": "articles/google-rolls-out-gemini-powered-enhancements-to-android-messages-2026-12-19.html",
-    "source_urls": [
-      "https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/"
     ]
   }
 ]
