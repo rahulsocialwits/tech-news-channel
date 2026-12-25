@@ -1,5 +1,23 @@
 [
   {
+    "id": "apple-unveils-first-touchscreen-macbook-pro-with-oled-display-2026-12-25",
+    "title": "Apple Unveils First Touchscreen MacBook Pro with OLED Display",
+    "description": "Apple’s new OLED touchscreen MacBook Pro offers customizable lighting and a refreshed user experience.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-25",
+    "readTime": "3 min read",
+    "excerpt": "Apple’s new OLED touchscreen MacBook Pro offers customizable lighting and a refreshed user experience.",
+    "page": "articles/apple-unveils-first-touchscreen-macbook-pro-with-oled-display-2026-12-25.html",
+    "source_urls": [
+      "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/"
+    ]
+  },
+  {
     "id": "linux-7-5-patch-boosts-amd-zen-cpu-performance-by-up-to-8-2026-12-25",
     "title": "Linux 7.5 Patch Boosts AMD Zen CPU Performance by Up to 8%",
     "description": "A new Linux kernel update removes 67 lines of code, delivering faster memory operations on AMD Zen CPUs.",
@@ -1779,24 +1797,6 @@
     "page": "articles/micron-reports-record-86-7-gross-margin-amid-memory-price-surge-2026-12-19.html",
     "source_urls": [
       "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028"
-    ]
-  },
-  {
-    "id": "pbs-station-loses-50tb-of-data-after-cloud-provider-vanishes-2026-12-19",
-    "title": "PBS Station Loses 50TB of Data After Cloud Provider Vanishes",
-    "description": "A PBS affiliate lost access to 50TB of archival footage when its cloud service provider abruptly stopped support, highlighting the risks of relying on third‑party storage.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-19",
-    "readTime": "3 min read",
-    "excerpt": "A PBS affiliate lost access to 50TB of archival footage when its cloud service provider abruptly stopped support, highlighting the risks of relying on third‑party storage.",
-    "page": "articles/pbs-station-loses-50tb-of-data-after-cloud-provider-vanishes-2026-12-19.html",
-    "source_urls": [
-      "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
     ]
   }
 ]
