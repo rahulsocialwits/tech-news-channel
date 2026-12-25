@@ -1,5 +1,23 @@
 [
   {
+    "id": "linux-7-5-patch-boosts-amd-zen-cpu-performance-by-up-to-8-2026-12-25",
+    "title": "Linux 7.5 Patch Boosts AMD Zen CPU Performance by Up to 8%",
+    "description": "A new Linux kernel update removes 67 lines of code, delivering faster memory operations on AMD Zen CPUs.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-25",
+    "readTime": "3 min read",
+    "excerpt": "A new Linux kernel update removes 67 lines of code, delivering faster memory operations on AMD Zen CPUs.",
+    "page": "articles/linux-7-5-patch-boosts-amd-zen-cpu-performance-by-up-to-8-2026-12-25.html",
+    "source_urls": [
+      "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added"
+    ]
+  },
+  {
     "id": "ecoflow-titan-5000-plus-a-quiet-expandable-power-bank-for-home-outages-2026-12-25",
     "title": "EcoFlow Titan 5000 Plus: A Quiet, Expandable Power Bank for Home Outages",
     "description": "EcoFlow’s new Titan 5000 Plus offers quiet operation, modular expansion and smart charging to keep essential circuits running during power cuts.",
@@ -1779,23 +1797,6 @@
     "page": "articles/pbs-station-loses-50tb-of-data-after-cloud-provider-vanishes-2026-12-19.html",
     "source_urls": [
       "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
-    ]
-  },
-  {
-    "id": "chemists-convert-airborne-co2-into-recyclable-plastic-paving-way-for-carbon-neutral-materi-2026-12-19",
-    "title": "Chemists Convert Airborne CO₂ into Recyclable Plastic, Paving Way for Carbon-Neutral Materials",
-    "description": "Scientists have developed a process that captures carbon dioxide from the atmosphere and turns it into a recyclable plastic, offering a new route to reduce greenhouse gases and plastic waste.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-19",
-    "readTime": "3 min read",
-    "excerpt": "Scientists have developed a process that captures carbon dioxide from the atmosphere and turns it into a recyclable plastic, offering a new route to reduce greenhouse gases and plastic waste.",
-    "page": "articles/chemists-convert-airborne-co2-into-recyclable-plastic-paving-way-for-carbon-neutral-materi-2026-12-19.html",
-    "source_urls": [
-      "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
     ]
   }
 ]
