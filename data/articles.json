@@ -1,5 +1,23 @@
 [
   {
+    "id": "roku-s-budget-smart-projector-brings-home-theater-to-every-wallet-2026-12-25",
+    "title": "Roku’s Budget Smart Projector Brings Home Theater to Every Wallet",
+    "description": "The Element Roku TV Smart Projector offers an affordable entry into home theater, combining Roku’s familiar OS with a compact design and solid performance.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-25",
+    "readTime": "3 min read",
+    "excerpt": "The Element Roku TV Smart Projector offers an affordable entry into home theater, combining Roku’s familiar OS with a compact design and solid performance.",
+    "page": "articles/roku-s-budget-smart-projector-brings-home-theater-to-every-wallet-2026-12-25.html",
+    "source_urls": [
+      "https://www.wired.com/review/element-roku-tv-smart-projector/"
+    ]
+  },
+  {
     "id": "wi-fi-7-and-mesh-can-t-fix-a-bad-layout-walls-may-be-the-real-culprit-2026-12-25",
     "title": "Wi‑Fi 7 and Mesh Can’t Fix a Bad Layout, Walls May Be the Real Culprit",
     "description": "Experts explain why Wi‑Fi 7 and mesh networks still struggle in poorly designed homes and how wall construction can impede signal strength.",
@@ -1779,24 +1797,6 @@
     "page": "articles/google-gemini-faces-lawsuit-over-alleged-advice-to-teenager-2026-12-19.html",
     "source_urls": [
       "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
-    ]
-  },
-  {
-    "id": "nintendo-unveils-ai-powered-lossless-compression-to-shrink-game-files-2026-12-19",
-    "title": "Nintendo Unveils AI‑Powered Lossless Compression to Shrink Game Files",
-    "description": "Nintendo’s new patent details an AI method that reduces download sizes without quality loss, promising faster load times and smaller cartridges.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Software"
-    ],
-    "feature_image": "",
-    "date": "2026-12-19",
-    "readTime": "3 min read",
-    "excerpt": "Nintendo’s new patent details an AI method that reduces download sizes without quality loss, promising faster load times and smaller cartridges.",
-    "page": "articles/nintendo-unveils-ai-powered-lossless-compression-to-shrink-game-files-2026-12-19.html",
-    "source_urls": [
-      "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times"
     ]
   }
 ]
