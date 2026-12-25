@@ -1,5 +1,23 @@
 [
   {
+    "id": "pebble-smartwatch-lineup-gets-plugin-support-and-new-communication-features-2026-12-25",
+    "title": "Pebble Smartwatch Lineup Gets Plugin Support and New Communication Features",
+    "description": "Pebble’s revived smartwatch lineup now supports watch face plugins and introduces calling and texting capabilities, boosting its functionality for users.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-25",
+    "readTime": "3 min read",
+    "excerpt": "Pebble’s revived smartwatch lineup now supports watch face plugins and introduces calling and texting capabilities, boosting its functionality for users.",
+    "page": "articles/pebble-smartwatch-lineup-gets-plugin-support-and-new-communication-features-2026-12-25.html",
+    "source_urls": [
+      "https://www.androidauthority.com/pebble-plugins-battery-life-upgrades-3749915/"
+    ]
+  },
+  {
     "id": "samsung-galaxy-store-to-offer-ai-generated-app-summaries-ahead-of-s27-launch-2026-12-25",
     "title": "Samsung Galaxy Store to Offer AI‑Generated App Summaries Ahead of S27 Launch",
     "description": "Samsung’s Galaxy Store will soon use AI to preview app functions, a feature spotted in One UI 9.5 beta and expected with the Galaxy S27 series.",
@@ -1778,24 +1796,6 @@
     "page": "articles/ai-driven-cyberattacks-surge-leaving-cisos-alarmed-2026-12-19.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
-    ]
-  },
-  {
-    "id": "meta-expands-ad-personalization-with-optional-muse-connector-2026-12-19",
-    "title": "Meta Expands Ad Personalization with Optional Muse Connector",
-    "description": "Meta introduces a new optional connector that lets users share Muse conversations to tailor ads on Facebook and Instagram.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-19",
-    "readTime": "3 min read",
-    "excerpt": "Meta introduces a new optional connector that lets users share Muse conversations to tailor ads on Facebook and Instagram.",
-    "page": "articles/meta-expands-ad-personalization-with-optional-muse-connector-2026-12-19.html",
-    "source_urls": [
-      "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/"
     ]
   }
 ]
