@@ -1,5 +1,23 @@
 [
   {
+    "id": "nvidia-ai-chip-glut-sparks-market-shock-after-new-u-s-export-restrictions-2026-12-25",
+    "title": "Nvidia AI Chip Glut Sparks Market Shock After New U.S. Export Restrictions",
+    "description": "U.S. export limits on AI chips have flooded the used market, leaving resellers scrambling as demand from Chinese buyers plummets.",
+    "category": "Technology",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-25",
+    "readTime": "3 min read",
+    "excerpt": "U.S. export limits on AI chips have flooded the used market, leaving resellers scrambling as demand from Chinese buyers plummets.",
+    "page": "articles/nvidia-ai-chip-glut-sparks-market-shock-after-new-u-s-export-restrictions-2026-12-25.html",
+    "source_urls": [
+      "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers"
+    ]
+  },
+  {
     "id": "pentagon-bans-popular-3d-printers-amid-security-concerns-2026-12-24",
     "title": "Pentagon Bans Popular 3D Printers Amid Security Concerns",
     "description": "The U.S. Department of Defense has prohibited the use of Bambu Lab, Creality, and Elegoo 3D printers in military operations, citing national security risks.",
@@ -1778,24 +1796,6 @@
     "page": "articles/openai-researchers-grapple-with-tracking-ai-agent-decisions-2026-12-19.html",
     "source_urls": [
       "https://indianexpress.com/article/technology/artificial-intelligence/openai-researchers-struggle-to-track-decisions-made-by-ai-agents-during-experiments-11012206/"
-    ]
-  },
-  {
-    "id": "advancedmd-outage-leaves-65-000-healthcare-providers-without-patient-records-2026-12-18",
-    "title": "AdvancedMD Outage Leaves 65,000 Healthcare Providers Without Patient Records",
-    "description": "A security‑related outage has taken AdvancedMD offline, disrupting patient records, e‑prescribing, telehealth, scheduling and billing for 65,000 providers.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-18",
-    "readTime": "3 min read",
-    "excerpt": "A security‑related outage has taken AdvancedMD offline, disrupting patient records, e‑prescribing, telehealth, scheduling and billing for 65,000 providers.",
-    "page": "articles/advancedmd-outage-leaves-65-000-healthcare-providers-without-patient-records-2026-12-18.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
     ]
   }
 ]
