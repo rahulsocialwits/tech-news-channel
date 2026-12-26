@@ -1,5 +1,23 @@
 [
   {
+    "id": "tiny-trackers-reveal-monarch-butterfly-migration-paths-2026-12-26",
+    "title": "Tiny Trackers Reveal Monarch Butterfly Migration Paths",
+    "description": "Researchers use miniature GPS devices to map the northward journey of monarch butterflies across the United States.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-26",
+    "readTime": "3 min read",
+    "excerpt": "Researchers use miniature GPS devices to map the northward journey of monarch butterflies across the United States.",
+    "page": "articles/tiny-trackers-reveal-monarch-butterfly-migration-paths-2026-12-26.html",
+    "source_urls": [
+      "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+    ]
+  },
+  {
     "id": "google-shares-pixel-internals-as-holiday-wallpaper-surprise-2026-12-26",
     "title": "Google Shares Pixel Internals as Holiday Wallpaper Surprise",
     "description": "Google releases a set of wallpapers that reveal the inside of every Pixel phone model, offering a behind‑the‑scenes look for fans and tech enthusiasts.",
@@ -1779,24 +1797,6 @@
     "page": "articles/asus-rog-strix-xg259qwpg-ace-25-inch-oled-monitor-sets-new-esports-benchmark-2026-12-20.html",
     "source_urls": [
       "https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg259qwpg-ace-25-inch-oled-esports-gaming-monitor-review"
-    ]
-  },
-  {
-    "id": "new-gaming-pcs-ship-with-refurbished-ram-to-combat-memory-shortage-2026-12-20",
-    "title": "New Gaming PCs Ship with Refurbished RAM to Combat Memory Shortage",
-    "description": "Unitcom’s Memory Re line pairs Ryzen CPUs with single refurbished 16GB DDR4 sticks, addressing the 2026 memory shortage in gaming PCs.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Gaming"
-    ],
-    "feature_image": "",
-    "date": "2026-12-20",
-    "readTime": "3 min read",
-    "excerpt": "Unitcom’s Memory Re line pairs Ryzen CPUs with single refurbished 16GB DDR4 sticks, addressing the 2026 memory shortage in gaming PCs.",
-    "page": "articles/new-gaming-pcs-ship-with-refurbished-ram-to-combat-memory-shortage-2026-12-20.html",
-    "source_urls": [
-      "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112"
     ]
   }
 ]
