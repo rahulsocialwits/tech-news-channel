@@ -1,5 +1,23 @@
 [
   {
+    "id": "why-your-iphone-might-drain-while-charging-and-how-to-fix-it-2026-12-26",
+    "title": "Why Your iPhone Might Drain While Charging and How to Fix It",
+    "description": "Explore common reasons iPhone batteries lose power while plugged in and practical steps to keep your device charged.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-26",
+    "readTime": "3 min read",
+    "excerpt": "Explore common reasons iPhone batteries lose power while plugged in and practical steps to keep your device charged.",
+    "page": "articles/why-your-iphone-might-drain-while-charging-and-how-to-fix-it-2026-12-26.html",
+    "source_urls": [
+      "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/"
+    ]
+  },
+  {
     "id": "bluetooth-enabled-power-tools-the-next-step-in-smart-home-workstations-2026-12-26",
     "title": "Bluetooth‑Enabled Power Tools: The Next Step in Smart Home Workstations",
     "description": "Bluetooth power tools offer real‑time diagnostics, app control and safety alerts, making them a smart upgrade for DIY enthusiasts.",
@@ -1779,24 +1797,6 @@
     "page": "articles/gaming-pc-inside-an-outdoor-ac-unit-beats-the-heat-by-30-c-2026-12-19.html",
     "source_urls": [
       "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c"
-    ]
-  },
-  {
-    "id": "old-android-phone-becomes-affordable-linux-desktop-thin-client-2026-12-19",
-    "title": "Old Android Phone Becomes Affordable Linux Desktop Thin Client",
-    "description": "A budget Android device can now run a full Linux desktop, offering a cheap thin‑client solution for users and developers.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-19",
-    "readTime": "3 min read",
-    "excerpt": "A budget Android device can now run a full Linux desktop, offering a cheap thin‑client solution for users and developers.",
-    "page": "articles/old-android-phone-becomes-affordable-linux-desktop-thin-client-2026-12-19.html",
-    "source_urls": [
-      "https://www.xda-developers.com/my-old-android-phone-runs-a-full-linux-desktop-now/"
     ]
   }
 ]
