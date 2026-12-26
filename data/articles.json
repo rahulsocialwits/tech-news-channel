@@ -1,5 +1,23 @@
 [
   {
+    "id": "windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-2026-12-26",
+    "title": "Windows 11 Gets Linux‑Inspired Verbose Boot and Shutdown Logging",
+    "description": "Microsoft releases a new NTDEV mod that replaces the startup logo with real‑time diagnostics, giving users a detailed boot log.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-26",
+    "readTime": "3 min read",
+    "excerpt": "Microsoft releases a new NTDEV mod that replaces the startup logo with real‑time diagnostics, giving users a detailed boot log.",
+    "page": "articles/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-2026-12-26.html",
+    "source_urls": [
+      "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows"
+    ]
+  },
+  {
     "id": "battery-free-holiday-card-lights-up-21-leds-using-only-your-phone-s-nfc-2026-12-26",
     "title": "Battery‑Free Holiday Card Lights Up 21 LEDs Using Only Your Phone’s NFC",
     "description": "A holiday card powered by NFC and a phone’s radio lights 21 LEDs without a battery, offering a custom digital message and hidden Android easter egg.",
@@ -1779,24 +1797,6 @@
     "page": "articles/tesla-s-8-b-terafab-chip-facility-sets-new-benchmark-for-semiconductor-r-d-2026-12-20.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex"
-    ]
-  },
-  {
-    "id": "how-to-spot-a-pre-owned-phone-a-quick-guide-for-smart-buyers-2026-12-20",
-    "title": "How to Spot a Pre‑Owned Phone: A Quick Guide for Smart Buyers",
-    "description": "Learn the key signs that a new phone might actually be a used device and avoid costly mistakes.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-20",
-    "readTime": "3 min read",
-    "excerpt": "Learn the key signs that a new phone might actually be a used device and avoid costly mistakes.",
-    "page": "articles/how-to-spot-a-pre-owned-phone-a-quick-guide-for-smart-buyers-2026-12-20.html",
-    "source_urls": [
-      "https://www.androidauthority.com/new-phone-hardware-checklist-3747401/"
     ]
   }
 ]
