@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-shares-pixel-internals-as-holiday-wallpaper-surprise-2026-12-26",
+    "title": "Google Shares Pixel Internals as Holiday Wallpaper Surprise",
+    "description": "Google releases a set of wallpapers that reveal the inside of every Pixel phone model, offering a behind‑the‑scenes look for fans and tech enthusiasts.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-26",
+    "readTime": "3 min read",
+    "excerpt": "Google releases a set of wallpapers that reveal the inside of every Pixel phone model, offering a behind‑the‑scenes look for fans and tech enthusiasts.",
+    "page": "articles/google-shares-pixel-internals-as-holiday-wallpaper-surprise-2026-12-26.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/25/google-pixel-internal-wallpapers/"
+    ]
+  },
+  {
     "id": "android-auto-now-supports-youtube-in-more-cars-with-simple-workaround-2026-12-26",
     "title": "Android Auto Now Supports YouTube in More Cars with Simple Workaround",
     "description": "A new workaround lets drivers access the YouTube app on Android Auto in a wider range of vehicles, expanding in‑car entertainment options.",
@@ -1779,24 +1797,6 @@
     "page": "articles/new-gaming-pcs-ship-with-refurbished-ram-to-combat-memory-shortage-2026-12-20.html",
     "source_urls": [
       "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112"
-    ]
-  },
-  {
-    "id": "raspberry-pi-to-shut-flagship-cambridge-store-as-company-shifts-focus-2026-12-20",
-    "title": "Raspberry Pi to Shut Flagship Cambridge Store as Company Shifts Focus",
-    "description": "Raspberry Pi announced the closure of its flagship Cambridge store, signaling a strategic pivot toward online sales and future pop‑up events.",
-    "category": "Startups",
-    "labels": [
-      "Startups",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-20",
-    "readTime": "3 min read",
-    "excerpt": "Raspberry Pi announced the closure of its flagship Cambridge store, signaling a strategic pivot toward online sales and future pop‑up events.",
-    "page": "articles/raspberry-pi-to-shut-flagship-cambridge-store-as-company-shifts-focus-2026-12-20.html",
-    "source_urls": [
-      "https://www.tomshardware.com/raspberry-pi/raspberry-pi-confirms-it-will-close-its-flagship-store-in-cambridge-firm-gives-no-reason-for-dec-31-shutdown-hasnt-ruled-out-future-pop-up-stores"
     ]
   }
 ]
