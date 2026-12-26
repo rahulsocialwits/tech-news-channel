@@ -1,5 +1,23 @@
 [
   {
+    "id": "retro-game-boy-gets-a-modern-music-twist-with-kickstarter-backed-cartridge-2026-12-26",
+    "title": "Retro Game Boy Gets a Modern Music Twist with Kickstarter‑Backed Cartridge",
+    "description": "A new Game Boy cartridge turns the classic handheld into an MP3 player, adding a 3.5‑mm jack, microSD slot and beat‑matching mini‑game.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-26",
+    "readTime": "3 min read",
+    "excerpt": "A new Game Boy cartridge turns the classic handheld into an MP3 player, adding a 3.5‑mm jack, microSD slot and beat‑matching mini‑game.",
+    "page": "articles/retro-game-boy-gets-a-modern-music-twist-with-kickstarter-backed-cartridge-2026-12-26.html",
+    "source_urls": [
+      "https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game"
+    ]
+  },
+  {
     "id": "windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-2026-12-26",
     "title": "Windows 11 Gets Linux‑Inspired Verbose Boot and Shutdown Logging",
     "description": "Microsoft releases a new NTDEV mod that replaces the startup logo with real‑time diagnostics, giving users a detailed boot log.",
@@ -1779,24 +1797,6 @@
     "page": "articles/google-maps-decodes-traffic-lines-what-the-colors-really-mean-2026-12-20.html",
     "source_urls": [
       "https://www.engadget.com/2345348/google-maps-different-lines-meaning/"
-    ]
-  },
-  {
-    "id": "tesla-s-8-b-terafab-chip-facility-sets-new-benchmark-for-semiconductor-r-d-2026-12-20",
-    "title": "Tesla’s $8 B Terafab Chip Facility Sets New Benchmark for Semiconductor R&D",
-    "description": "Tesla’s latest semiconductor research center, the Terafab, will cost $8 billion and outsize America’s biggest chip labs.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Semiconductors"
-    ],
-    "feature_image": "",
-    "date": "2026-12-20",
-    "readTime": "3 min read",
-    "excerpt": "Tesla’s latest semiconductor research center, the Terafab, will cost $8 billion and outsize America’s biggest chip labs.",
-    "page": "articles/tesla-s-8-b-terafab-chip-facility-sets-new-benchmark-for-semiconductor-r-d-2026-12-20.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex"
     ]
   }
 ]
