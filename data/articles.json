@@ -1,5 +1,23 @@
 [
   {
+    "id": "samsung-s-odyssey-g8-4k-240hz-oled-gaming-monitor-hits-record-low-price-2026-12-26",
+    "title": "Samsung’s Odyssey G8 4K 240Hz OLED Gaming Monitor Hits Record Low Price",
+    "description": "Samsung’s 32‑inch Odyssey G8 4K 240Hz QD‑OLED gaming monitor slashes $420 off its list price, now available for $679.99.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-26",
+    "readTime": "3 min read",
+    "excerpt": "Samsung’s 32‑inch Odyssey G8 4K 240Hz QD‑OLED gaming monitor slashes $420 off its list price, now available for $679.99.",
+    "page": "articles/samsung-s-odyssey-g8-4k-240hz-oled-gaming-monitor-hits-record-low-price-2026-12-26.html",
+    "source_urls": [
+      "https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-monitor-is-a-ridiculous-38-percent-usd420-off-upgrade-your-monitor-to-the-premium-g80sh-oled-for-only-usd679-an-all-time-low-price"
+    ]
+  },
+  {
     "id": "macos-27-runs-natively-on-raspberry-pi-5-with-one-click-install-2026-12-26",
     "title": "macOS 27 Runs Natively on Raspberry Pi 5 with One‑Click Install",
     "description": "Open‑source Project Malum and Pectin let users run macOS 27.2.1 on a Raspberry Pi 5, Compute Module 5, or Pi 500+ without emulation.",
@@ -1778,24 +1796,6 @@
     "page": "articles/chromebooks-to-stop-receiving-updates-in-2027-users-can-still-use-devices-2026-12-20.html",
     "source_urls": [
       "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/"
-    ]
-  },
-  {
-    "id": "roku-red-light-woes-how-to-diagnose-and-fix-your-streaming-player-2026-12-20",
-    "title": "Roku Red‑Light Woes: How to Diagnose and Fix Your Streaming Player",
-    "description": "A guide to understanding the red‑light error on Roku devices and steps to restore streaming service.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-20",
-    "readTime": "3 min read",
-    "excerpt": "A guide to understanding the red‑light error on Roku devices and steps to restore streaming service.",
-    "page": "articles/roku-red-light-woes-how-to-diagnose-and-fix-your-streaming-player-2026-12-20.html",
-    "source_urls": [
-      "https://www.engadget.com/2345343/red-light-on-roku-player-meaning/"
     ]
   }
 ]
