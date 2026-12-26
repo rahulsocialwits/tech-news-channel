@@ -1,5 +1,22 @@
 [
   {
+    "id": "china-tightens-rare-earth-rules-threatening-10-fold-fines-for-violators-2026-12-26",
+    "title": "China Tightens Rare‑Earth Rules, Threatening 10‑Fold Fines for Violators",
+    "description": "China imposes strict penalties on companies exceeding rare‑earth quotas, aiming to curb off‑channel supply amid U.S. chip curbs.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-26",
+    "readTime": "3 min read",
+    "excerpt": "China imposes strict penalties on companies exceeding rare‑earth quotas, aiming to curb off‑channel supply amid U.S. chip curbs.",
+    "page": "articles/china-tightens-rare-earth-rules-threatening-10-fold-fines-for-violators-2026-12-26.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply"
+    ]
+  },
+  {
     "id": "retro-game-boy-gets-a-modern-music-twist-with-kickstarter-backed-cartridge-2026-12-26",
     "title": "Retro Game Boy Gets a Modern Music Twist with Kickstarter‑Backed Cartridge",
     "description": "A new Game Boy cartridge turns the classic handheld into an MP3 player, adding a 3.5‑mm jack, microSD slot and beat‑matching mini‑game.",
@@ -1779,24 +1796,6 @@
     "page": "articles/esp32-s3-becomes-offline-multiplayer-game-server-with-wifi-games-2026-12-20.html",
     "source_urls": [
       "https://www.xda-developers.com/wifi-games-turns-your-esp32-s3-into-an-offline-multiplayer-game-server/"
-    ]
-  },
-  {
-    "id": "google-maps-decodes-traffic-lines-what-the-colors-really-mean-2026-12-20",
-    "title": "Google Maps Decodes Traffic Lines: What the Colors Really Mean",
-    "description": "Google Maps uses color-coded lines to show traffic speed and flow. Learn what each hue indicates and how it helps drivers navigate congestion.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Gadgets"
-    ],
-    "feature_image": "",
-    "date": "2026-12-20",
-    "readTime": "3 min read",
-    "excerpt": "Google Maps uses color-coded lines to show traffic speed and flow. Learn what each hue indicates and how it helps drivers navigate congestion.",
-    "page": "articles/google-maps-decodes-traffic-lines-what-the-colors-really-mean-2026-12-20.html",
-    "source_urls": [
-      "https://www.engadget.com/2345348/google-maps-different-lines-meaning/"
     ]
   }
 ]
