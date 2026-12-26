@@ -1,5 +1,23 @@
 [
   {
+    "id": "x-opens-long-form-posts-to-all-free-users-2026-12-26",
+    "title": "X Opens Long-Form Posts to All Free Users",
+    "description": "X expands its platform by allowing free users to publish long-form articles, a feature previously limited to paid subscribers.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-26",
+    "readTime": "3 min read",
+    "excerpt": "X expands its platform by allowing free users to publish long-form articles, a feature previously limited to paid subscribers.",
+    "page": "articles/x-opens-long-form-posts-to-all-free-users-2026-12-26.html",
+    "source_urls": [
+      "https://www.engadget.com/2356544/x-free-users-long-form-articles/"
+    ]
+  },
+  {
     "id": "apple-s-ios-27-turns-accessibility-into-a-super-ai-experience-2026-12-26",
     "title": "Apple’s iOS 27 Turns Accessibility Into a Super‑AI Experience",
     "description": "iOS 27 introduces AI‑powered accessibility features that make iPhones more usable for people with disabilities.",
@@ -1779,24 +1797,6 @@
     "page": "articles/xteink-x4-classic-a-budget-mini-reader-that-keeps-you-engaged-2026-12-19.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/"
-    ]
-  },
-  {
-    "id": "border-control-data-breaches-spark-global-privacy-investigations-2026-12-19",
-    "title": "Border Control Data Breaches Spark Global Privacy Investigations",
-    "description": "Multiple countries launch probes after widespread travel‑data exposures revealed by WIRED.",
-    "category": "Cybersecurity",
-    "labels": [
-      "Cybersecurity",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-19",
-    "readTime": "3 min read",
-    "excerpt": "Multiple countries launch probes after widespread travel‑data exposures revealed by WIRED.",
-    "page": "articles/border-control-data-breaches-spark-global-privacy-investigations-2026-12-19.html",
-    "source_urls": [
-      "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/"
     ]
   }
 ]
