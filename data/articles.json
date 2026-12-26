@@ -1,5 +1,23 @@
 [
   {
+    "id": "bluetooth-enabled-power-tools-the-next-step-in-smart-home-workstations-2026-12-26",
+    "title": "Bluetooth‑Enabled Power Tools: The Next Step in Smart Home Workstations",
+    "description": "Bluetooth power tools offer real‑time diagnostics, app control and safety alerts, making them a smart upgrade for DIY enthusiasts.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-26",
+    "readTime": "3 min read",
+    "excerpt": "Bluetooth power tools offer real‑time diagnostics, app control and safety alerts, making them a smart upgrade for DIY enthusiasts.",
+    "page": "articles/bluetooth-enabled-power-tools-the-next-step-in-smart-home-workstations-2026-12-26.html",
+    "source_urls": [
+      "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/"
+    ]
+  },
+  {
     "id": "applecare-turns-into-subscription-pro-iphone-coverage-now-50-more-expensive-2026-12-25",
     "title": "AppleCare Turns Into Subscription: Pro iPhone Coverage Now 50% More Expensive",
     "description": "Apple’s support plan has shifted from a one‑time purchase to a subscription, raising the cost of covering a Pro iPhone by about half compared to 2020.",
@@ -1779,24 +1797,6 @@
     "page": "articles/old-android-phone-becomes-affordable-linux-desktop-thin-client-2026-12-19.html",
     "source_urls": [
       "https://www.xda-developers.com/my-old-android-phone-runs-a-full-linux-desktop-now/"
-    ]
-  },
-  {
-    "id": "openai-unveils-gpt-live-1-2-adding-voice-and-video-to-live-interaction-2026-12-19",
-    "title": "OpenAI Unveils GPT‑Live‑1.2, Adding Voice and Video to Live Interaction",
-    "description": "OpenAI’s new GPT‑Live‑1.2 version expands real‑time chat with enhanced voice and video capabilities, boosting its live‑interaction platform.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-19",
-    "readTime": "3 min read",
-    "excerpt": "OpenAI’s new GPT‑Live‑1.2 version expands real‑time chat with enhanced voice and video capabilities, boosting its live‑interaction platform.",
-    "page": "articles/openai-unveils-gpt-live-1-2-adding-voice-and-video-to-live-interaction-2026-12-19.html",
-    "source_urls": [
-      "https://indianexpress.com/article/technology/artificial-intelligence/openai-rolls-out-gpt-live-1-2-with-improved-voice-and-video-capabilities-11012711/"
     ]
   }
 ]
