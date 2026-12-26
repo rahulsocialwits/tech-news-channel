@@ -1,5 +1,23 @@
 [
   {
+    "id": "android-auto-now-supports-youtube-in-more-cars-with-simple-workaround-2026-12-26",
+    "title": "Android Auto Now Supports YouTube in More Cars with Simple Workaround",
+    "description": "A new workaround lets drivers access the YouTube app on Android Auto in a wider range of vehicles, expanding in‑car entertainment options.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-26",
+    "readTime": "3 min read",
+    "excerpt": "A new workaround lets drivers access the YouTube app on Android Auto in a wider range of vehicles, expanding in‑car entertainment options.",
+    "page": "articles/android-auto-now-supports-youtube-in-more-cars-with-simple-workaround-2026-12-26.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/"
+    ]
+  },
+  {
     "id": "x-opens-long-form-posts-to-all-free-users-2026-12-26",
     "title": "X Opens Long-Form Posts to All Free Users",
     "description": "X expands its platform by allowing free users to publish long-form articles, a feature previously limited to paid subscribers.",
@@ -1779,24 +1797,6 @@
     "page": "articles/raspberry-pi-to-shut-flagship-cambridge-store-as-company-shifts-focus-2026-12-20.html",
     "source_urls": [
       "https://www.tomshardware.com/raspberry-pi/raspberry-pi-confirms-it-will-close-its-flagship-store-in-cambridge-firm-gives-no-reason-for-dec-31-shutdown-hasnt-ruled-out-future-pop-up-stores"
-    ]
-  },
-  {
-    "id": "xteink-x4-classic-a-budget-mini-reader-that-keeps-you-engaged-2026-12-19",
-    "title": "Xteink X4 Classic: A Budget Mini‑Reader That Keeps You Engaged",
-    "description": "The $59 Xteink X4 Classic offers a solid e‑ink experience, but its app store can pull users into distractions.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-19",
-    "readTime": "3 min read",
-    "excerpt": "The $59 Xteink X4 Classic offers a solid e‑ink experience, but its app store can pull users into distractions.",
-    "page": "articles/xteink-x4-classic-a-budget-mini-reader-that-keeps-you-engaged-2026-12-19.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/"
     ]
   }
 ]
