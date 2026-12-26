@@ -1,5 +1,23 @@
 [
   {
+    "id": "techcrunch-reveals-17-new-automotive-transportation-space-and-defense-startups-to-watch-2026-12-26",
+    "title": "TechCrunch Reveals 17 New Automotive, Transportation, Space, and Defense Startups to Watch",
+    "description": "TechCrunch’s Startup Battlefield highlights 17 top companies in automotive, transportation, space, and defense tech, offering insights into their unique innovations.",
+    "category": "Startups",
+    "labels": [
+      "Startups",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-26",
+    "readTime": "3 min read",
+    "excerpt": "TechCrunch’s Startup Battlefield highlights 17 top companies in automotive, transportation, space, and defense tech, offering insights into their unique innovations.",
+    "page": "articles/techcrunch-reveals-17-new-automotive-transportation-space-and-defense-startups-to-watch-2026-12-26.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"
+    ]
+  },
+  {
     "id": "samsung-s-odyssey-g8-4k-240hz-oled-gaming-monitor-hits-record-low-price-2026-12-26",
     "title": "Samsung’s Odyssey G8 4K 240Hz OLED Gaming Monitor Hits Record Low Price",
     "description": "Samsung’s 32‑inch Odyssey G8 4K 240Hz QD‑OLED gaming monitor slashes $420 off its list price, now available for $679.99.",
@@ -1779,23 +1797,6 @@
     "page": "articles/us-ai-data-centers-could-match-canada-s-2024-emissions-report-warns-2026-12-20.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors"
-    ]
-  },
-  {
-    "id": "chromebooks-to-stop-receiving-updates-in-2027-users-can-still-use-devices-2026-12-20",
-    "title": "Chromebooks to Stop Receiving Updates in 2027, Users Can Still Use Devices",
-    "description": "Chromebook owners learn that official updates will end in 2027, but the devices will remain functional with some limitations.",
-    "category": "Technology",
-    "labels": [
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-20",
-    "readTime": "3 min read",
-    "excerpt": "Chromebook owners learn that official updates will end in 2027, but the devices will remain functional with some limitations.",
-    "page": "articles/chromebooks-to-stop-receiving-updates-in-2027-users-can-still-use-devices-2026-12-20.html",
-    "source_urls": [
-      "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/"
     ]
   }
 ]
