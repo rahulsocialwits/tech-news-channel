@@ -1,5 +1,23 @@
 [
   {
+    "id": "battery-free-holiday-card-lights-up-21-leds-using-only-your-phone-s-nfc-2026-12-26",
+    "title": "Battery‑Free Holiday Card Lights Up 21 LEDs Using Only Your Phone’s NFC",
+    "description": "A holiday card powered by NFC and a phone’s radio lights 21 LEDs without a battery, offering a custom digital message and hidden Android easter egg.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-26",
+    "readTime": "3 min read",
+    "excerpt": "A holiday card powered by NFC and a phone’s radio lights 21 LEDs without a battery, offering a custom digital message and hidden Android easter egg.",
+    "page": "articles/battery-free-holiday-card-lights-up-21-leds-using-only-your-phone-s-nfc-2026-12-26.html",
+    "source_urls": [
+      "https://www.tomshardware.com/maker-stem/battery-free-holiday-card-lights-up-21-charlieplexed-leds-using-only-your-phones-nfc-complete-with-a-hidden-android-easter-egg-and-custom-web-message"
+    ]
+  },
+  {
     "id": "diy-1-640-foot-microwave-drone-defense-system-costs-just-270-2026-12-26",
     "title": "DIY 1,640‑Foot Microwave Drone Defense System Costs Just $270",
     "description": "A homemade microwave drone killer demonstrates how hobbyists can build a low‑cost, high‑range defense system for quadcopters.",
@@ -1779,24 +1797,6 @@
     "page": "articles/how-to-spot-a-pre-owned-phone-a-quick-guide-for-smart-buyers-2026-12-20.html",
     "source_urls": [
       "https://www.androidauthority.com/new-phone-hardware-checklist-3747401/"
-    ]
-  },
-  {
-    "id": "nvidia-s-new-rules-push-cloud-providers-to-track-ai-gpu-rentals-2026-12-20",
-    "title": "Nvidia’s New Rules Push Cloud Providers to Track AI GPU Rentals",
-    "description": "Nvidia has issued new regulations that require cloud service providers to monitor who rents their AI GPUs, aiming to curb unauthorized access and remote‑access risks.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-20",
-    "readTime": "3 min read",
-    "excerpt": "Nvidia has issued new regulations that require cloud service providers to monitor who rents their AI GPUs, aiming to curb unauthorized access and remote‑access risks.",
-    "page": "articles/nvidia-s-new-rules-push-cloud-providers-to-track-ai-gpu-rentals-2026-12-20.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays"
     ]
   }
 ]
