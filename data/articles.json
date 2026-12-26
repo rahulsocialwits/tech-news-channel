@@ -1,5 +1,23 @@
 [
   {
+    "id": "macos-27-runs-natively-on-raspberry-pi-5-with-one-click-install-2026-12-26",
+    "title": "macOS 27 Runs Natively on Raspberry Pi 5 with One‑Click Install",
+    "description": "Open‑source Project Malum and Pectin let users run macOS 27.2.1 on a Raspberry Pi 5, Compute Module 5, or Pi 500+ without emulation.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-26",
+    "readTime": "3 min read",
+    "excerpt": "Open‑source Project Malum and Pectin let users run macOS 27.2.1 on a Raspberry Pi 5, Compute Module 5, or Pi 500+ without emulation.",
+    "page": "articles/macos-27-runs-natively-on-raspberry-pi-5-with-one-click-install-2026-12-26.html",
+    "source_urls": [
+      "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required"
+    ]
+  },
+  {
     "id": "china-tightens-rare-earth-rules-threatening-10-fold-fines-for-violators-2026-12-26",
     "title": "China Tightens Rare‑Earth Rules, Threatening 10‑Fold Fines for Violators",
     "description": "China imposes strict penalties on companies exceeding rare‑earth quotas, aiming to curb off‑channel supply amid U.S. chip curbs.",
@@ -1778,24 +1796,6 @@
     "page": "articles/roku-red-light-woes-how-to-diagnose-and-fix-your-streaming-player-2026-12-20.html",
     "source_urls": [
       "https://www.engadget.com/2345343/red-light-on-roku-player-meaning/"
-    ]
-  },
-  {
-    "id": "esp32-s3-becomes-offline-multiplayer-game-server-with-wifi-games-2026-12-20",
-    "title": "ESP32‑S3 Becomes Offline Multiplayer Game Server with Wifi‑Games",
-    "description": "XDA Developers shows how to turn an ESP32‑S3 into a local multiplayer game server, enabling offline play without internet.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-20",
-    "readTime": "3 min read",
-    "excerpt": "XDA Developers shows how to turn an ESP32‑S3 into a local multiplayer game server, enabling offline play without internet.",
-    "page": "articles/esp32-s3-becomes-offline-multiplayer-game-server-with-wifi-games-2026-12-20.html",
-    "source_urls": [
-      "https://www.xda-developers.com/wifi-games-turns-your-esp32-s3-into-an-offline-multiplayer-game-server/"
     ]
   }
 ]
