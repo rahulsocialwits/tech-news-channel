@@ -1,5 +1,23 @@
 [
   {
+    "id": "apple-s-ios-27-turns-accessibility-into-a-super-ai-experience-2026-12-26",
+    "title": "Apple’s iOS 27 Turns Accessibility Into a Super‑AI Experience",
+    "description": "iOS 27 introduces AI‑powered accessibility features that make iPhones more usable for people with disabilities.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-26",
+    "readTime": "3 min read",
+    "excerpt": "iOS 27 introduces AI‑powered accessibility features that make iPhones more usable for people with disabilities.",
+    "page": "articles/apple-s-ios-27-turns-accessibility-into-a-super-ai-experience-2026-12-26.html",
+    "source_urls": [
+      "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/"
+    ]
+  },
+  {
     "id": "expired-smoke-alarms-are-a-holiday-gift-that-keeps-on-giving-2026-12-26",
     "title": "Expired Smoke Alarms Are a Holiday Gift That Keeps on Giving",
     "description": "A new guide shows how to extend the life of your smoke alarm and keep your home safe during the holidays.",
@@ -1779,24 +1797,6 @@
     "page": "articles/border-control-data-breaches-spark-global-privacy-investigations-2026-12-19.html",
     "source_urls": [
       "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/"
-    ]
-  },
-  {
-    "id": "google-researcher-leaves-over-ai-safety-concerns-2026-12-19",
-    "title": "Google Researcher Leaves Over AI Safety Concerns",
-    "description": "A senior Google AI researcher has resigned, citing a rapid pace of AI development and a lack of safety research.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-19",
-    "readTime": "3 min read",
-    "excerpt": "A senior Google AI researcher has resigned, citing a rapid pace of AI development and a lack of safety research.",
-    "page": "articles/google-researcher-leaves-over-ai-safety-concerns-2026-12-19.html",
-    "source_urls": [
-      "https://indianexpress.com/article/technology/artificial-intelligence/ai-is-going-too-fast-google-researcher-quits-warns-safety-research-is-falling-behind-11012574/"
     ]
   }
 ]
