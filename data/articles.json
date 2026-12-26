@@ -1,5 +1,23 @@
 [
   {
+    "id": "expired-smoke-alarms-are-a-holiday-gift-that-keeps-on-giving-2026-12-26",
+    "title": "Expired Smoke Alarms Are a Holiday Gift That Keeps on Giving",
+    "description": "A new guide shows how to extend the life of your smoke alarm and keep your home safe during the holidays.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-26",
+    "readTime": "3 min read",
+    "excerpt": "A new guide shows how to extend the life of your smoke alarm and keep your home safe during the holidays.",
+    "page": "articles/expired-smoke-alarms-are-a-holiday-gift-that-keeps-on-giving-2026-12-26.html",
+    "source_urls": [
+      "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
+    ]
+  },
+  {
     "id": "why-your-iphone-might-drain-while-charging-and-how-to-fix-it-2026-12-26",
     "title": "Why Your iPhone Might Drain While Charging and How to Fix It",
     "description": "Explore common reasons iPhone batteries lose power while plugged in and practical steps to keep your device charged.",
@@ -1779,24 +1797,6 @@
     "page": "articles/google-researcher-leaves-over-ai-safety-concerns-2026-12-19.html",
     "source_urls": [
       "https://indianexpress.com/article/technology/artificial-intelligence/ai-is-going-too-fast-google-researcher-quits-warns-safety-research-is-falling-behind-11012574/"
-    ]
-  },
-  {
-    "id": "gaming-pc-inside-an-outdoor-ac-unit-beats-the-heat-by-30-c-2026-12-19",
-    "title": "Gaming PC Inside an Outdoor AC Unit Beats the Heat by 30°C",
-    "description": "A custom build inside a discarded air‑conditioning unit keeps an RTX 3080 GPU 30°C cooler than a standard case.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-19",
-    "readTime": "3 min read",
-    "excerpt": "A custom build inside a discarded air‑conditioning unit keeps an RTX 3080 GPU 30°C cooler than a standard case.",
-    "page": "articles/gaming-pc-inside-an-outdoor-ac-unit-beats-the-heat-by-30-c-2026-12-19.html",
-    "source_urls": [
-      "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c"
     ]
   }
 ]
