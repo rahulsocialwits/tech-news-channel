@@ -1,5 +1,23 @@
 [
   {
+    "id": "north-korean-crypto-hackers-leverage-ai-and-social-engineering-to-target-binance-2026-12-27",
+    "title": "North Korean Crypto Hackers Leverage AI and Social Engineering to Target Binance",
+    "description": "North Korean hackers reportedly used AI-driven social engineering to compromise Binance employees, prompting a temporary withdrawal pause.",
+    "category": "AI",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-27",
+    "readTime": "3 min read",
+    "excerpt": "North Korean hackers reportedly used AI-driven social engineering to compromise Binance employees, prompting a temporary withdrawal pause.",
+    "page": "articles/north-korean-crypto-hackers-leverage-ai-and-social-engineering-to-target-binance-2026-12-27.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    ]
+  },
+  {
     "id": "led-light-safety-experts-weigh-in-on-24-7-usage-2026-12-27",
     "title": "LED Light Safety: Experts Weigh In on 24/7 Usage",
     "description": "A recent Engadget analysis explores the safety and energy implications of leaving LED bulbs on continuously, offering practical guidance for homeowners.",
@@ -1779,24 +1797,6 @@
     "page": "articles/motorola-s-signature-27-launches-unlocked-ready-for-grapheneos-2026-12-21.html",
     "source_urls": [
       "https://www.androidauthority.com/motorola-signature-27-graphene-os-unlocked-3748548/"
-    ]
-  },
-  {
-    "id": "axiloop-mc8-a-1-499-eight-tool-klipper-3d-printer-that-undercuts-bambu-lab-2026-12-21",
-    "title": "Axiloop MC8: A $1,499 Eight‑Tool Klipper 3D Printer That Undercuts Bambu Lab",
-    "description": "The Axiloop MC8 offers eight extruders and Klipper firmware for under $1,500, beating Bambu Lab’s H3C by about a thousand dollars.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-21",
-    "readTime": "3 min read",
-    "excerpt": "The Axiloop MC8 offers eight extruders and Klipper firmware for under $1,500, beating Bambu Lab’s H3C by about a thousand dollars.",
-    "page": "articles/axiloop-mc8-a-1-499-eight-tool-klipper-3d-printer-that-undercuts-bambu-lab-2026-12-21.html",
-    "source_urls": [
-      "https://www.tomshardware.com/3d-printing/axiloop-mc8-hands-on-usd1-499-eight-tool-klipper-3d-printer-undercuts-bambu-labs-h3c-by-usd1-000"
     ]
   }
 ]
