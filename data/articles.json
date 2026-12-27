@@ -1,5 +1,23 @@
 [
   {
+    "id": "samsung-galaxy-s27-ultra-leak-reveals-bold-new-color-palette-and-possible-february-launch-2026-12-27",
+    "title": "Samsung Galaxy S27 Ultra Leak Reveals Bold New Color Palette and Possible February Launch",
+    "description": "A fresh leak shows Samsung’s upcoming Galaxy S27 Ultra in striking new colors and hints at a February release window.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-27",
+    "readTime": "3 min read",
+    "excerpt": "A fresh leak shows Samsung’s upcoming Galaxy S27 Ultra in striking new colors and hints at a February release window.",
+    "page": "articles/samsung-galaxy-s27-ultra-leak-reveals-bold-new-color-palette-and-possible-february-launch-2026-12-27.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/"
+    ]
+  },
+  {
     "id": "apple-s-first-folding-phone-comes-with-a-79-pencil-but-is-it-worth-it-2026-12-27",
     "title": "Apple’s First Folding Phone Comes With a $79 Pencil—But Is It Worth It?",
     "description": "Apple’s new folding iPhone Duo supports the $79 Apple Pencil USB‑C, but experts say the accessory may not be essential for most users.",
@@ -1780,24 +1798,6 @@
     "page": "articles/at-t-offers-new-iphone-deals-with-trade-ins-and-flexible-plans-2026-12-20.html",
     "source_urls": [
       "https://www.wired.com/story/best-atandt-iphone-deal/"
-    ]
-  },
-  {
-    "id": "apple-tv-gets-automatic-software-updates-making-it-easier-to-stay-current-2026-12-20",
-    "title": "Apple TV Gets Automatic Software Updates, Making It Easier to Stay Current",
-    "description": "Apple’s streaming box now supports automatic tvOS updates, ensuring users receive the latest features and security patches without manual intervention.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-20",
-    "readTime": "3 min read",
-    "excerpt": "Apple’s streaming box now supports automatic tvOS updates, ensuring users receive the latest features and security patches without manual intervention.",
-    "page": "articles/apple-tv-gets-automatic-software-updates-making-it-easier-to-stay-current-2026-12-20.html",
-    "source_urls": [
-      "https://www.engadget.com/2345390/set-up-automatic-apple-tv-software-updates/"
     ]
   }
 ]
