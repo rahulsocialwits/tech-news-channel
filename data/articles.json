@@ -1,5 +1,23 @@
 [
   {
+    "id": "android-users-get-new-tool-to-cut-mobile-data-costs-2026-12-27",
+    "title": "Android Users Get New Tool to Cut Mobile Data Costs",
+    "description": "Android phones now include a built‑in feature that lets users block background data for individual apps, helping curb unexpected data usage.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-27",
+    "readTime": "3 min read",
+    "excerpt": "Android phones now include a built‑in feature that lets users block background data for individual apps, helping curb unexpected data usage.",
+    "page": "articles/android-users-get-new-tool-to-cut-mobile-data-costs-2026-12-27.html",
+    "source_urls": [
+      "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/"
+    ]
+  },
+  {
     "id": "prebuilt-gaming-pcs-hit-the-market-with-rtx-5060-ti-and-20-core-intel-ultra-7-2026-12-27",
     "title": "Prebuilt Gaming PCs Hit the Market with RTX 5060 Ti and 20‑Core Intel Ultra 7",
     "description": "A new line of prebuilt gaming PCs featuring the RTX 5060 Ti and a 20‑core Intel Core Ultra 7 260K processor offers gamers a ready‑to‑play solution without the build hassle.",
@@ -1781,24 +1799,6 @@
     "page": "articles/tsa-updates-20-unexpected-gadgets-you-can-now-bring-on-board-2026-12-20.html",
     "source_urls": [
       "https://www.engadget.com/2345444/unexpected-gadgets-allowed-take-through-tsa/"
-    ]
-  },
-  {
-    "id": "rolling-square-s-await-turns-digital-photography-into-a-hassle-free-print-experience-2026-12-20",
-    "title": "Rolling Square’s Await Turns Digital Photography Into a Hassle‑Free Print Experience",
-    "description": "The new Await camera from Rolling Square lets users capture grainy, nostalgic photos and automatically send them to a print shop, eliminating the need for a screen or editing software.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-20",
-    "readTime": "3 min read",
-    "excerpt": "The new Await camera from Rolling Square lets users capture grainy, nostalgic photos and automatically send them to a print shop, eliminating the need for a screen or editing software.",
-    "page": "articles/rolling-square-s-await-turns-digital-photography-into-a-hassle-free-print-experience-2026-12-20.html",
-    "source_urls": [
-      "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/"
     ]
   }
 ]
