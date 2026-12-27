@@ -1,5 +1,23 @@
 [
   {
+    "id": "proxmox-community-scripts-a-double-edged-sword-for-home-labs-2026-12-27",
+    "title": "Proxmox Community Scripts: A Double-Edged Sword for Home Labs",
+    "description": "Home lab enthusiasts find Proxmox community scripts useful but sometimes overkill, prompting a shift toward custom setups.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-27",
+    "readTime": "3 min read",
+    "excerpt": "Home lab enthusiasts find Proxmox community scripts useful but sometimes overkill, prompting a shift toward custom setups.",
+    "page": "articles/proxmox-community-scripts-a-double-edged-sword-for-home-labs-2026-12-27.html",
+    "source_urls": [
+      "https://www.xda-developers.com/proxmox-community-scripts-are-great-but-my-home-lab-got-better-when-i-stopped-using-them-for-everything/"
+    ]
+  },
+  {
     "id": "north-korean-crypto-hackers-leverage-ai-and-social-engineering-to-target-binance-2026-12-27",
     "title": "North Korean Crypto Hackers Leverage AI and Social Engineering to Target Binance",
     "description": "North Korean hackers reportedly used AI-driven social engineering to compromise Binance employees, prompting a temporary withdrawal pause.",
@@ -1779,24 +1797,6 @@
     "page": "articles/astrology-apps-surge-in-india-powered-by-ai-outpacing-dating-platforms-2026-12-21.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
-    ]
-  },
-  {
-    "id": "motorola-s-signature-27-launches-unlocked-ready-for-grapheneos-2026-12-21",
-    "title": "Motorola’s Signature 27 Launches Unlocked, Ready for GrapheneOS",
-    "description": "Motorola’s new Signature 27 smartphone skips carrier lock‑in and supports the secure GrapheneOS, offering a privacy‑focused option for Android users.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-21",
-    "readTime": "3 min read",
-    "excerpt": "Motorola’s new Signature 27 smartphone skips carrier lock‑in and supports the secure GrapheneOS, offering a privacy‑focused option for Android users.",
-    "page": "articles/motorola-s-signature-27-launches-unlocked-ready-for-grapheneos-2026-12-21.html",
-    "source_urls": [
-      "https://www.androidauthority.com/motorola-signature-27-graphene-os-unlocked-3748548/"
     ]
   }
 ]
