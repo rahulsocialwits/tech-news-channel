@@ -1,5 +1,23 @@
 [
   {
+    "id": "led-light-safety-experts-weigh-in-on-24-7-usage-2026-12-27",
+    "title": "LED Light Safety: Experts Weigh In on 24/7 Usage",
+    "description": "A recent Engadget analysis explores the safety and energy implications of leaving LED bulbs on continuously, offering practical guidance for homeowners.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-27",
+    "readTime": "3 min read",
+    "excerpt": "A recent Engadget analysis explores the safety and energy implications of leaving LED bulbs on continuously, offering practical guidance for homeowners.",
+    "page": "articles/led-light-safety-experts-weigh-in-on-24-7-usage-2026-12-27.html",
+    "source_urls": [
+      "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/"
+    ]
+  },
+  {
     "id": "technology-development-board-disburses-3-406-crore-to-45-companies-34-start-ups-2026-12-27",
     "title": "Technology Development Board Disburses ₹3,406 Crore to 45 Companies, 34 Start‑ups",
     "description": "The TDB’s second cohort of 23 firms receives fresh funding, boosting India’s startup ecosystem.",
@@ -1779,24 +1797,6 @@
     "page": "articles/axiloop-mc8-a-1-499-eight-tool-klipper-3d-printer-that-undercuts-bambu-lab-2026-12-21.html",
     "source_urls": [
       "https://www.tomshardware.com/3d-printing/axiloop-mc8-hands-on-usd1-499-eight-tool-klipper-3d-printer-undercuts-bambu-labs-h3c-by-usd1-000"
-    ]
-  },
-  {
-    "id": "from-wrist-to-home-hub-how-an-old-apple-watch-can-power-your-smart-house-2026-12-21",
-    "title": "From Wrist to Home Hub: How an Old Apple Watch Can Power Your Smart House",
-    "description": "Discover practical ways to repurpose an unused Apple Watch as a smart home controller, offering new functions and cost‑effective automation.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-21",
-    "readTime": "3 min read",
-    "excerpt": "Discover practical ways to repurpose an unused Apple Watch as a smart home controller, offering new functions and cost‑effective automation.",
-    "page": "articles/from-wrist-to-home-hub-how-an-old-apple-watch-can-power-your-smart-house-2026-12-21.html",
-    "source_urls": [
-      "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home/"
     ]
   }
 ]
