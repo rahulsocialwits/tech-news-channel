@@ -1,5 +1,23 @@
 [
   {
+    "id": "logitech-g-pro-x2-rapid-a-refined-mainstream-gaming-keyboard-2026-12-27",
+    "title": "Logitech G Pro X2 Rapid: A Refined Mainstream Gaming Keyboard",
+    "description": "Logitech’s new G Pro X2 Rapid keyboard blends solid build quality, an OLED display, and high polling rates, offering a refined experience for gamers and typists alike.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-27",
+    "readTime": "3 min read",
+    "excerpt": "Logitech’s new G Pro X2 Rapid keyboard blends solid build quality, an OLED display, and high polling rates, offering a refined experience for gamers and typists alike.",
+    "page": "articles/logitech-g-pro-x2-rapid-a-refined-mainstream-gaming-keyboard-2026-12-27.html",
+    "source_urls": [
+      "https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review"
+    ]
+  },
+  {
     "id": "powering-the-future-how-power-over-ethernet-is-turning-every-socket-into-a-smart-hub-2026-12-27",
     "title": "Powering the Future: How Power‑over‑Ethernet Is Turning Every Socket Into a Smart Hub",
     "description": "Explore the growing trend of powering devices with Ethernet, from smart speakers to security cameras, and how it simplifies home setups.",
@@ -1780,24 +1798,6 @@
     "source_urls": [
       "https://www.tomshardware.com/maker-stem/xgimi-built-a-laser-engraver-with-a-projector-inside-dual-60w-makezen-laser-ditches-vague-red-dots-debuts-at-ces-2027",
       "https://www.engadget.com/2345214/apple-unsold-products/"
-    ]
-  },
-  {
-    "id": "microsoft-365-security-settings-you-must-configure-now-2026-12-21",
-    "title": "Microsoft 365 Security Settings You Must Configure Now",
-    "description": "Five essential Microsoft 365 security settings protect your cloud data from AI‑powered phishing attacks.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-21",
-    "readTime": "3 min read",
-    "excerpt": "Five essential Microsoft 365 security settings protect your cloud data from AI‑powered phishing attacks.",
-    "page": "articles/microsoft-365-security-settings-you-must-configure-now-2026-12-21.html",
-    "source_urls": [
-      "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/"
     ]
   }
 ]
