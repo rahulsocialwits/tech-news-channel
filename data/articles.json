@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-s-android-xr-lineup-headsets-glasses-and-smart-eyewear-compete-for-the-future-of-ar-2026-12-27",
+    "title": "Google’s Android XR Lineup: Headsets, Glasses, and Smart Eyewear Compete for the Future of AR",
+    "description": "Google’s Android XR ecosystem expands with the Galaxy XR headset, Xreal Aura, and intelligent eyewear, offering diverse experiences for developers and consumers alike.",
+    "category": "Software",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-27",
+    "readTime": "3 min read",
+    "excerpt": "Google’s Android XR ecosystem expands with the Galaxy XR headset, Xreal Aura, and intelligent eyewear, offering diverse experiences for developers and consumers alike.",
+    "page": "articles/google-s-android-xr-lineup-headsets-glasses-and-smart-eyewear-compete-for-the-future-of-ar-2026-12-27.html",
+    "source_urls": [
+      "https://www.engadget.com/2353313/android-xr-glasses-two-different-types-it-matters-which-you-buy/"
+    ]
+  },
+  {
     "id": "proxmox-community-scripts-a-double-edged-sword-for-home-labs-2026-12-27",
     "title": "Proxmox Community Scripts: A Double-Edged Sword for Home Labs",
     "description": "Home lab enthusiasts find Proxmox community scripts useful but sometimes overkill, prompting a shift toward custom setups.",
@@ -1779,24 +1797,6 @@
     "page": "articles/nothing-phones-leak-reveals-seven-new-models-for-2027-2026-12-21.html",
     "source_urls": [
       "https://www.androidauthority.com/nothing-cmf-2027-smartphone-lineup-leak-3748588/"
-    ]
-  },
-  {
-    "id": "astrology-apps-surge-in-india-powered-by-ai-outpacing-dating-platforms-2026-12-21",
-    "title": "Astrology Apps Surge in India, Powered by AI, Outpacing Dating Platforms",
-    "description": "In India, astrology apps have doubled in downloads this year, eclipsing dating apps thanks to AI-driven matchmaking features.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-21",
-    "readTime": "3 min read",
-    "excerpt": "In India, astrology apps have doubled in downloads this year, eclipsing dating apps thanks to AI-driven matchmaking features.",
-    "page": "articles/astrology-apps-surge-in-india-powered-by-ai-outpacing-dating-platforms-2026-12-21.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
     ]
   }
 ]
