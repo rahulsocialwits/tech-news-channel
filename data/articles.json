@@ -1,5 +1,22 @@
 [
   {
+    "id": "torrent-site-eztv-hijacked-with-windows-malware-498-of-500-listings-compromised-2026-12-27",
+    "title": "Torrent Site EZTV Hijacked with Windows Malware, 498 of 500 Listings Compromised",
+    "description": "A major torrent site has been compromised, with almost all listings replaced by malicious Windows executables, raising concerns over malware distribution and antivirus detection.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-27",
+    "readTime": "3 min read",
+    "excerpt": "A major torrent site has been compromised, with almost all listings replaced by malicious Windows executables, raising concerns over malware distribution and antivirus detection.",
+    "page": "articles/torrent-site-eztv-hijacked-with-windows-malware-498-of-500-listings-compromised-2026-12-27.html",
+    "source_urls": [
+      "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it"
+    ]
+  },
+  {
     "id": "ps5-homebrew-unlocks-displayport-on-front-usb-c-expanding-adapter-options-2026-12-27",
     "title": "PS5 Homebrew Unlocks DisplayPort on Front USB‑C, Expanding Adapter Options",
     "description": "A new homebrew tweak lets PlayStation 5 users add DisplayPort devices to the front USB‑C port, opening up custom adapters beyond VR headsets.",
@@ -1780,24 +1797,6 @@
     "page": "articles/the-rise-of-smart-chess-boards-from-classic-strategy-to-connected-play-2026-12-21.html",
     "source_urls": [
       "https://www.wired.com/story/best-smart-chess-boards/"
-    ]
-  },
-  {
-    "id": "huawei-s-atlas-950-aims-to-challenge-nvidia-in-the-ai-race-2026-12-21",
-    "title": "Huawei’s Atlas 950 Aims to Challenge Nvidia in the AI Race",
-    "description": "Huawei has unveiled its Atlas 950, a custom AI chip backed by a proprietary model designed to help enterprises deploy AI workloads, positioning it as a serious contender to Nvidia’s dominant GPUs.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-21",
-    "readTime": "3 min read",
-    "excerpt": "Huawei has unveiled its Atlas 950, a custom AI chip backed by a proprietary model designed to help enterprises deploy AI workloads, positioning it as a serious contender to Nvidia’s dominant GPUs.",
-    "page": "articles/huawei-s-atlas-950-aims-to-challenge-nvidia-in-the-ai-race-2026-12-21.html",
-    "source_urls": [
-      "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/"
     ]
   }
 ]
