@@ -1,5 +1,23 @@
 [
   {
+    "id": "powering-the-future-how-power-over-ethernet-is-turning-every-socket-into-a-smart-hub-2026-12-27",
+    "title": "Powering the Future: How Power‑over‑Ethernet Is Turning Every Socket Into a Smart Hub",
+    "description": "Explore the growing trend of powering devices with Ethernet, from smart speakers to security cameras, and how it simplifies home setups.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-27",
+    "readTime": "3 min read",
+    "excerpt": "Explore the growing trend of powering devices with Ethernet, from smart speakers to security cameras, and how it simplifies home setups.",
+    "page": "articles/powering-the-future-how-power-over-ethernet-is-turning-every-socket-into-a-smart-hub-2026-12-27.html",
+    "source_urls": [
+      "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/"
+    ]
+  },
+  {
     "id": "cheap-smart-plugs-pose-hidden-security-threats-to-home-networks-2026-12-27",
     "title": "Cheap Smart Plugs Pose Hidden Security Threats to Home Networks",
     "description": "Low‑cost smart plugs can create back‑doors in home Wi‑Fi, experts warn. Learn what to check before plugging in.",
@@ -1780,25 +1798,6 @@
     "page": "articles/microsoft-365-security-settings-you-must-configure-now-2026-12-21.html",
     "source_urls": [
       "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/"
-    ]
-  },
-  {
-    "id": "google-nest-cam-gets-2k-update-blink-security-cameras-urged-to-change-settings-2026-12-20",
-    "title": "Google Nest Cam Gets 2K Update, Blink Security Cameras Urged to Change Settings",
-    "description": "Google’s 5‑year‑old Nest Cam models are slated for a 2K hardware update, while Blink owners should tweak settings to secure footage and preserve battery life.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-20",
-    "readTime": "3 min read",
-    "excerpt": "Google’s 5‑year‑old Nest Cam models are slated for a 2K hardware update, while Blink owners should tweak settings to secure footage and preserve battery life.",
-    "page": "articles/google-nest-cam-gets-2k-update-blink-security-cameras-urged-to-change-settings-2026-12-20.html",
-    "source_urls": [
-      "https://9to5google.com/2026/12/20/google-nest-cam-floodlight-2nd-gen-2k-leak/",
-      "https://www.engadget.com/2345423/change-these-settings-blink-security-cameras-right-away/"
     ]
   }
 ]
