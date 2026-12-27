@@ -1,5 +1,23 @@
 [
   {
+    "id": "xgody-gimbal-n8-projector-falls-short-of-expectations-2026-12-27",
+    "title": "XGody Gimbal N8 Projector Falls Short of Expectations",
+    "description": "A budget projector from XGody fails to compete with rivals, offering poor performance and usability issues.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-27",
+    "readTime": "3 min read",
+    "excerpt": "A budget projector from XGody fails to compete with rivals, offering poor performance and usability issues.",
+    "page": "articles/xgody-gimbal-n8-projector-falls-short-of-expectations-2026-12-27.html",
+    "source_urls": [
+      "https://www.wired.com/review/xgody-gimbal-n8-projector/"
+    ]
+  },
+  {
     "id": "google-s-android-xr-lineup-headsets-glasses-and-smart-eyewear-compete-for-the-future-of-ar-2026-12-27",
     "title": "Google’s Android XR Lineup: Headsets, Glasses, and Smart Eyewear Compete for the Future of AR",
     "description": "Google’s Android XR ecosystem expands with the Galaxy XR headset, Xreal Aura, and intelligent eyewear, offering diverse experiences for developers and consumers alike.",
@@ -1779,24 +1797,6 @@
     "page": "articles/motorola-s-watch-ultra-a-wearable-leap-with-ai-powered-health-features-2026-12-21.html",
     "source_urls": [
       "https://www.thehindu.com/sci-tech/technology/gadgets/moto-watch-ultra-review-solid-start-to-ultra-genre-but-with-compromises/article71840518.ece"
-    ]
-  },
-  {
-    "id": "nothing-phones-leak-reveals-seven-new-models-for-2027-2026-12-21",
-    "title": "Nothing Phones Leak Reveals Seven New Models for 2027",
-    "description": "A leak shows Nothing plans a lineup of seven phones, including two color‑matching finish models, set to launch in 2027.",
-    "category": "Startups",
-    "labels": [
-      "Startups",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-21",
-    "readTime": "3 min read",
-    "excerpt": "A leak shows Nothing plans a lineup of seven phones, including two color‑matching finish models, set to launch in 2027.",
-    "page": "articles/nothing-phones-leak-reveals-seven-new-models-for-2027-2026-12-21.html",
-    "source_urls": [
-      "https://www.androidauthority.com/nothing-cmf-2027-smartphone-lineup-leak-3748588/"
     ]
   }
 ]
