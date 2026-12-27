@@ -1,5 +1,24 @@
 [
   {
+    "id": "prebuilt-gaming-pcs-hit-the-market-with-rtx-5060-ti-and-20-core-intel-ultra-7-2026-12-27",
+    "title": "Prebuilt Gaming PCs Hit the Market with RTX 5060 Ti and 20‑Core Intel Ultra 7",
+    "description": "A new line of prebuilt gaming PCs featuring the RTX 5060 Ti and a 20‑core Intel Core Ultra 7 260K processor offers gamers a ready‑to‑play solution without the build hassle.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-27",
+    "readTime": "3 min read",
+    "excerpt": "A new line of prebuilt gaming PCs featuring the RTX 5060 Ti and a 20‑core Intel Core Ultra 7 260K processor offers gamers a ready‑to‑play solution without the build hassle.",
+    "page": "articles/prebuilt-gaming-pcs-hit-the-market-with-rtx-5060-ti-and-20-core-intel-ultra-7-2026-12-27.html",
+    "source_urls": [
+      "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k",
+      "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/"
+    ]
+  },
+  {
     "id": "samsung-galaxy-s27-ultra-leak-reveals-bold-new-color-palette-and-possible-february-launch-2026-12-27",
     "title": "Samsung Galaxy S27 Ultra Leak Reveals Bold New Color Palette and Possible February Launch",
     "description": "A fresh leak shows Samsung’s upcoming Galaxy S27 Ultra in striking new colors and hints at a February release window.",
@@ -1780,24 +1799,6 @@
     "page": "articles/rolling-square-s-await-turns-digital-photography-into-a-hassle-free-print-experience-2026-12-20.html",
     "source_urls": [
       "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/"
-    ]
-  },
-  {
-    "id": "at-t-offers-new-iphone-deals-with-trade-ins-and-flexible-plans-2026-12-20",
-    "title": "AT&T Offers New iPhone Deals with Trade‑Ins and Flexible Plans",
-    "description": "AT&T unveils a lineup of iPhone offers featuring trade‑in options and a range of data plans to attract new and existing customers.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-20",
-    "readTime": "3 min read",
-    "excerpt": "AT&T unveils a lineup of iPhone offers featuring trade‑in options and a range of data plans to attract new and existing customers.",
-    "page": "articles/at-t-offers-new-iphone-deals-with-trade-ins-and-flexible-plans-2026-12-20.html",
-    "source_urls": [
-      "https://www.wired.com/story/best-atandt-iphone-deal/"
     ]
   }
 ]
