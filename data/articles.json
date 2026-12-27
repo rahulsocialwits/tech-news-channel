@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-store-finalizes-holiday-discounts-on-pixel-11-and-pixel-watch-5-2026-12-27",
+    "title": "Google Store Finalizes Holiday Discounts on Pixel 11 and Pixel Watch 5",
+    "description": "Google Store announces last‑minute price cuts for the Pixel 11 series and Pixel Watch 5, offering consumers a final chance to snag the devices before the holiday rush ends.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-27",
+    "readTime": "3 min read",
+    "excerpt": "Google Store announces last‑minute price cuts for the Pixel 11 series and Pixel Watch 5, offering consumers a final chance to snag the devices before the holiday rush ends.",
+    "page": "articles/google-store-finalizes-holiday-discounts-on-pixel-11-and-pixel-watch-5-2026-12-27.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/26/google-store-pixel-11-holiday/"
+    ]
+  },
+  {
     "id": "logitech-g-pro-x2-rapid-a-refined-mainstream-gaming-keyboard-2026-12-27",
     "title": "Logitech G Pro X2 Rapid: A Refined Mainstream Gaming Keyboard",
     "description": "Logitech’s new G Pro X2 Rapid keyboard blends solid build quality, an OLED display, and high polling rates, offering a refined experience for gamers and typists alike.",
@@ -1779,25 +1797,6 @@
     "page": "articles/motorola-s-razr-flex-27-unveiled-ahead-of-ces-a-foldable-that-stretches-the-limits-2026-12-21.html",
     "source_urls": [
       "https://www.androidauthority.com/motorola-razr-flex-27-hands-on-video-leak-3748510/"
-    ]
-  },
-  {
-    "id": "xgimi-turns-projector-into-laser-engraver-while-apple-unsold-resells-store-only-accessorie-2026-12-21",
-    "title": "XGIMI Turns Projector Into Laser Engraver While Apple Unsold Resells Store‑Only Accessories",
-    "description": "A new laser engraver built around a projector and a resale site for Apple’s unused hardware show how makers and retailers are redefining consumer tech.",
-    "category": "Gadgets",
-    "labels": [
-      "Gadgets",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-21",
-    "readTime": "3 min read",
-    "excerpt": "A new laser engraver built around a projector and a resale site for Apple’s unused hardware show how makers and retailers are redefining consumer tech.",
-    "page": "articles/xgimi-turns-projector-into-laser-engraver-while-apple-unsold-resells-store-only-accessorie-2026-12-21.html",
-    "source_urls": [
-      "https://www.tomshardware.com/maker-stem/xgimi-built-a-laser-engraver-with-a-projector-inside-dual-60w-makezen-laser-ditches-vague-red-dots-debuts-at-ces-2027",
-      "https://www.engadget.com/2345214/apple-unsold-products/"
     ]
   }
 ]
