@@ -1,5 +1,23 @@
 [
   {
+    "id": "windows-11-runs-smoothly-from-sd-card-and-flash-drive-windows-to-go-still-works-2026-12-28",
+    "title": "Windows 11 Runs Smoothly From SD Card and Flash Drive, Windows To Go Still Works",
+    "description": "A recent test shows Windows 11 can boot from an SD card or flash drive, proving Windows To Go remains viable for portable computing.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Software"
+    ],
+    "feature_image": "",
+    "date": "2026-12-28",
+    "readTime": "3 min read",
+    "excerpt": "A recent test shows Windows 11 can boot from an SD card or flash drive, proving Windows To Go remains viable for portable computing.",
+    "page": "articles/windows-11-runs-smoothly-from-sd-card-and-flash-drive-windows-to-go-still-works-2026-12-28.html",
+    "source_urls": [
+      "https://www.xda-developers.com/ran-windows-11-from-sd-card-and-flash-drive-one-was-surprisingly-fast/"
+    ]
+  },
+  {
     "id": "cold-fusion-s-second-act-physicists-revive-the-dream-after-a-decade-of-doubt-2026-12-28",
     "title": "Cold Fusion’s Second Act: Physicists Revive the Dream After a Decade of Doubt",
     "description": "After a scandal derailed early claims, researchers are re‑examining cold fusion, seeking new fundamental laws that could unlock clean energy.",
@@ -1778,25 +1796,6 @@
     "page": "articles/amd-radeon-driver-update-causes-video-playback-loop-on-rx-7000-and-some-rx-6000-gpus-2026-12-21.html",
     "source_urls": [
       "https://www.tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch"
-    ]
-  },
-  {
-    "id": "google-messages-simplifies-location-sharing-drops-sms-only-toggle-2026-12-21",
-    "title": "Google Messages Simplifies Location Sharing, Drops SMS‑Only Toggle",
-    "description": "Google Messages is merging its two location‑sharing options and removing the granular SMS‑only toggle, streamlining the app’s messaging experience.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-21",
-    "readTime": "3 min read",
-    "excerpt": "Google Messages is merging its two location‑sharing options and removing the granular SMS‑only toggle, streamlining the app’s messaging experience.",
-    "page": "articles/google-messages-simplifies-location-sharing-drops-sms-only-toggle-2026-12-21.html",
-    "source_urls": [
-      "https://www.androidauthority.com/google-messages-simplified-location-sharing-options-apk-teardown-3748715/",
-      "https://9to5google.com/2026/12/21/google-messages-only-send-sms-toggle/"
     ]
   }
 ]
