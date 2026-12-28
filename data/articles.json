@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-tightens-security-on-gemini-ai-with-post-quantum-safeguards-2026-12-28",
+    "title": "Google Tightens Security on Gemini AI with Post‑Quantum Safeguards",
+    "description": "Google announces cryptanalysis safeguards for Gemini Neon and Carbon, adding post‑quantum cryptography to protect user data.",
+    "category": "Cybersecurity",
+    "labels": [
+      "Cybersecurity",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-28",
+    "readTime": "3 min read",
+    "excerpt": "Google announces cryptanalysis safeguards for Gemini Neon and Carbon, adding post‑quantum cryptography to protect user data.",
+    "page": "articles/google-tightens-security-on-gemini-ai-with-post-quantum-safeguards-2026-12-28.html",
+    "source_urls": [
+      "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/"
+    ]
+  },
+  {
     "id": "windows-11-runs-smoothly-from-sd-card-and-flash-drive-windows-to-go-still-works-2026-12-28",
     "title": "Windows 11 Runs Smoothly From SD Card and Flash Drive, Windows To Go Still Works",
     "description": "A recent test shows Windows 11 can boot from an SD card or flash drive, proving Windows To Go remains viable for portable computing.",
@@ -1778,24 +1796,6 @@
     "page": "articles/states-secure-59-million-to-protect-consumers-after-at-t-data-breaches-2026-12-21.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/"
-    ]
-  },
-  {
-    "id": "amd-radeon-driver-update-causes-video-playback-loop-on-rx-7000-and-some-rx-6000-gpus-2026-12-21",
-    "title": "AMD Radeon Driver Update Causes Video Playback Loop on RX 7000 and Some RX 6000 GPUs",
-    "description": "A new AMD Adrenalin 26.12.1 driver has been found to break hardware‑accelerated video playback, causing looping and stutter on Radeon RX 7000 and certain RX 6000 cards.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-21",
-    "readTime": "3 min read",
-    "excerpt": "A new AMD Adrenalin 26.12.1 driver has been found to break hardware‑accelerated video playback, causing looping and stutter on Radeon RX 7000 and certain RX 6000 cards.",
-    "page": "articles/amd-radeon-driver-update-causes-video-playback-loop-on-rx-7000-and-some-rx-6000-gpus-2026-12-21.html",
-    "source_urls": [
-      "https://www.tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch"
     ]
   }
 ]
