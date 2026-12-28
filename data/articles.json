@@ -1,5 +1,23 @@
 [
   {
+    "id": "samsung-cloud-breach-exposes-millions-of-user-accounts-2026-12-28",
+    "title": "Samsung Cloud Breach Exposes Millions of User Accounts",
+    "description": "A major cyber attack on Samsung’s cloud infrastructure has compromised personal data for millions of users, according to the company’s latest security brief.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-28",
+    "readTime": "3 min read",
+    "excerpt": "A major cyber attack on Samsung’s cloud infrastructure has compromised personal data for millions of users, according to the company’s latest security brief.",
+    "page": "articles/samsung-cloud-breach-exposes-millions-of-user-accounts-2026-12-28.html",
+    "source_urls": [
+      "https://indianexpress.com/article/technology/tech-news-technology/samsung-cloud-systems-data-breach-what-we-know-11024062/"
+    ]
+  },
+  {
     "id": "l-t-s-vyoma-ai-unveils-ltn-compute-a-new-ai-powered-cloud-platform-2026-12-28",
     "title": "L&T’s Vyoma.AI Unveils LTN Compute, a New AI‑Powered Cloud Platform",
     "description": "L&T’s digital arm launches LTN Compute, an AI infrastructure service built on NVIDIA technology, aimed at accelerating enterprise workloads.",
@@ -1778,24 +1796,6 @@
     "page": "articles/why-a-vpn-is-becoming-essential-for-everyday-internet-use-2026-12-22.html",
     "source_urls": [
       "https://www.engadget.com/2347320/reasons-start-using-vpn/"
-    ]
-  },
-  {
-    "id": "proton-launches-privacy-first-translation-service-to-rival-google-translate-2026-12-21",
-    "title": "Proton Launches Privacy‑First Translation Service to Rival Google Translate",
-    "description": "Proton’s new AI‑powered translation platform supports 75 languages and promises no data retention or model training.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-21",
-    "readTime": "3 min read",
-    "excerpt": "Proton’s new AI‑powered translation platform supports 75 languages and promises no data retention or model training.",
-    "page": "articles/proton-launches-privacy-first-translation-service-to-rival-google-translate-2026-12-21.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
     ]
   }
 ]
