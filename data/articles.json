@@ -1,5 +1,23 @@
 [
   {
+    "id": "cold-fusion-s-second-act-physicists-revive-the-dream-after-a-decade-of-doubt-2026-12-28",
+    "title": "Cold Fusion’s Second Act: Physicists Revive the Dream After a Decade of Doubt",
+    "description": "After a scandal derailed early claims, researchers are re‑examining cold fusion, seeking new fundamental laws that could unlock clean energy.",
+    "category": "Technology",
+    "labels": [
+      "AI",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-28",
+    "readTime": "3 min read",
+    "excerpt": "After a scandal derailed early claims, researchers are re‑examining cold fusion, seeking new fundamental laws that could unlock clean energy.",
+    "page": "articles/cold-fusion-s-second-act-physicists-revive-the-dream-after-a-decade-of-doubt-2026-12-28.html",
+    "source_urls": [
+      "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/"
+    ]
+  },
+  {
     "id": "bookworm-turns-pdfs-and-epubs-into-immersive-3d-books-in-the-browser-2026-12-27",
     "title": "Bookworm Turns PDFs and EPUBs Into Immersive 3D Books in the Browser",
     "description": "Open‑source app Bookworm lets users read PDFs and EPUBs as animated 3D books, with annotations, bookmarks and offline sync.",
@@ -1779,24 +1797,6 @@
     "source_urls": [
       "https://www.androidauthority.com/google-messages-simplified-location-sharing-options-apk-teardown-3748715/",
       "https://9to5google.com/2026/12/21/google-messages-only-send-sms-toggle/"
-    ]
-  },
-  {
-    "id": "senate-passes-bill-to-tighten-ai-chip-exports-amid-china-concerns-2026-12-21",
-    "title": "Senate Passes Bill to Tighten AI Chip Exports Amid China Concerns",
-    "description": "The U.S. Senate unanimously approved new legislation that imposes stricter controls on the export of AI chips, targeting manufacturers such as NVIDIA to curb technology transfer to China.",
-    "category": "Cloud",
-    "labels": [
-      "Cloud",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-21",
-    "readTime": "3 min read",
-    "excerpt": "The U.S. Senate unanimously approved new legislation that imposes stricter controls on the export of AI chips, targeting manufacturers such as NVIDIA to curb technology transfer to China.",
-    "page": "articles/senate-passes-bill-to-tighten-ai-chip-exports-amid-china-concerns-2026-12-21.html",
-    "source_urls": [
-      "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/"
     ]
   }
 ]
