@@ -1,5 +1,23 @@
 [
   {
+    "id": "wired-tested-air-quality-monitors-offer-homeowners-real-time-pollution-alerts-2026-12-28",
+    "title": "WIRED‑Tested Air Quality Monitors Offer Homeowners Real‑Time Pollution Alerts",
+    "description": "WIRED reviews the best indoor and outdoor air quality monitors of 2026, highlighting features that help users track and improve their home environment.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-28",
+    "readTime": "3 min read",
+    "excerpt": "WIRED reviews the best indoor and outdoor air quality monitors of 2026, highlighting features that help users track and improve their home environment.",
+    "page": "articles/wired-tested-air-quality-monitors-offer-homeowners-real-time-pollution-alerts-2026-12-28.html",
+    "source_urls": [
+      "https://www.wired.com/story/best-air-quality-monitors/"
+    ]
+  },
+  {
     "id": "google-tightens-security-on-gemini-ai-with-post-quantum-safeguards-2026-12-28",
     "title": "Google Tightens Security on Gemini AI with Post‑Quantum Safeguards",
     "description": "Google announces cryptanalysis safeguards for Gemini Neon and Carbon, adding post‑quantum cryptography to protect user data.",
@@ -1778,24 +1796,6 @@
     "page": "articles/earendil-unveils-pi-roam-an-open-source-agentic-operating-system-2026-12-21.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
-    ]
-  },
-  {
-    "id": "states-secure-59-million-to-protect-consumers-after-at-t-data-breaches-2026-12-21",
-    "title": "States Secure $59 Million to Protect Consumers After AT&T Data Breaches",
-    "description": "U.S. attorneys general recover $59 million for consumers after two AT&T data breaches exposed millions of customer records.",
-    "category": "Technology",
-    "labels": [
-      "Cybersecurity",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-21",
-    "readTime": "3 min read",
-    "excerpt": "U.S. attorneys general recover $59 million for consumers after two AT&T data breaches exposed millions of customer records.",
-    "page": "articles/states-secure-59-million-to-protect-consumers-after-at-t-data-breaches-2026-12-21.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/"
     ]
   }
 ]
