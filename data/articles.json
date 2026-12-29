@@ -1,5 +1,23 @@
 [
   {
+    "id": "google-gemini-to-work-offline-on-android-phones-2026-12-29",
+    "title": "Google Gemini to Work Offline on Android Phones",
+    "description": "Google plans to enable Gemini AI conversations without an internet connection on Android devices, expanding offline access to the popular AI assistant.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-29",
+    "readTime": "3 min read",
+    "excerpt": "Google plans to enable Gemini AI conversations without an internet connection on Android devices, expanding offline access to the popular AI assistant.",
+    "page": "articles/google-gemini-to-work-offline-on-android-phones-2026-12-29.html",
+    "source_urls": [
+      "https://www.androidauthority.com/google-gemini-offline-chat-apk-teardown-3750608/"
+    ]
+  },
+  {
     "id": "samsung-cloud-breach-exposes-millions-of-user-accounts-2026-12-28",
     "title": "Samsung Cloud Breach Exposes Millions of User Accounts",
     "description": "A major cyber attack on Samsung’s cloud infrastructure has compromised personal data for millions of users, according to the company’s latest security brief.",
@@ -1778,24 +1796,6 @@
     "page": "articles/microsoft-ceo-criticizes-ai-labs-over-cybersecurity-crisis-calls-for-accountability-2026-12-22.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
-    ]
-  },
-  {
-    "id": "why-a-vpn-is-becoming-essential-for-everyday-internet-use-2026-12-22",
-    "title": "Why a VPN Is Becoming Essential for Everyday Internet Use",
-    "description": "A recent Engadget guide outlines five key reasons to start using a VPN, from protecting personal data to accessing region‑locked content.",
-    "category": "Technology",
-    "labels": [
-      "Technology",
-      "Gadgets"
-    ],
-    "feature_image": "",
-    "date": "2026-12-22",
-    "readTime": "3 min read",
-    "excerpt": "A recent Engadget guide outlines five key reasons to start using a VPN, from protecting personal data to accessing region‑locked content.",
-    "page": "articles/why-a-vpn-is-becoming-essential-for-everyday-internet-use-2026-12-22.html",
-    "source_urls": [
-      "https://www.engadget.com/2347320/reasons-start-using-vpn/"
     ]
   }
 ]
