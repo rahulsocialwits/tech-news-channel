@@ -1,5 +1,23 @@
 [
   {
+    "id": "cloud-backups-outshine-external-drives-for-security-camera-footage-2026-12-29",
+    "title": "Cloud Backups Outshine External Drives for Security Camera Footage",
+    "description": "Experts weigh the pros and cons of cloud versus external storage for safeguarding home security camera data.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-29",
+    "readTime": "3 min read",
+    "excerpt": "Experts weigh the pros and cons of cloud versus external storage for safeguarding home security camera data.",
+    "page": "articles/cloud-backups-outshine-external-drives-for-security-camera-footage-2026-12-29.html",
+    "source_urls": [
+      "https://www.engadget.com/2354618/should-you-back-up-security-camera-external-drive/"
+    ]
+  },
+  {
     "id": "google-gemini-to-work-offline-on-android-phones-2026-12-29",
     "title": "Google Gemini to Work Offline on Android Phones",
     "description": "Google plans to enable Gemini AI conversations without an internet connection on Android devices, expanding offline access to the popular AI assistant.",
@@ -1778,24 +1796,6 @@
     "page": "articles/eff-launches-browser-extension-to-strip-ai-summaries-from-google-and-bing-2026-12-22.html",
     "source_urls": [
       "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/"
-    ]
-  },
-  {
-    "id": "microsoft-ceo-criticizes-ai-labs-over-cybersecurity-crisis-calls-for-accountability-2026-12-22",
-    "title": "Microsoft CEO Criticizes AI Labs Over Cybersecurity Crisis, Calls for Accountability",
-    "description": "Satya Nadella publicly denounces Microsoft’s AI labs for creating a cybersecurity crisis and urges stricter oversight.",
-    "category": "Technology",
-    "labels": [
-      "Cybersecurity",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-22",
-    "readTime": "3 min read",
-    "excerpt": "Satya Nadella publicly denounces Microsoft’s AI labs for creating a cybersecurity crisis and urges stricter oversight.",
-    "page": "articles/microsoft-ceo-criticizes-ai-labs-over-cybersecurity-crisis-calls-for-accountability-2026-12-22.html",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
     ]
   }
 ]
