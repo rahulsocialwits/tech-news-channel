@@ -1,5 +1,22 @@
 [
   {
+    "id": "jio-financial-services-sees-rapid-response-to-cyber-incident-at-payments-bank-unit-2026-12-30",
+    "title": "Jio Financial Services Sees Rapid Response to Cyber Incident at Payments Bank Unit",
+    "description": "Jio Financial Services reported a cyber incident at its payments bank unit, shutting down the affected system within 32 minutes after detection on December 19.",
+    "category": "Technology",
+    "labels": [
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-30",
+    "readTime": "3 min read",
+    "excerpt": "Jio Financial Services reported a cyber incident at its payments bank unit, shutting down the affected system within 32 minutes after detection on December 19.",
+    "page": "articles/jio-financial-services-sees-rapid-response-to-cyber-incident-at-payments-bank-unit-2026-12-30.html",
+    "source_urls": [
+      "https://www.thehindu.com/sci-tech/technology/jio-financial-services-reports-cyber-incident-at-payments-bank-unit/article71871925.ece"
+    ]
+  },
+  {
     "id": "cloud-backups-outshine-external-drives-for-security-camera-footage-2026-12-29",
     "title": "Cloud Backups Outshine External Drives for Security Camera Footage",
     "description": "Experts weigh the pros and cons of cloud versus external storage for safeguarding home security camera data.",
@@ -1778,24 +1795,6 @@
     "page": "articles/openai-s-voyager-program-unveils-gpt-ada-for-next-gen-chip-design-and-game-development-2026-12-22.html",
     "source_urls": [
       "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model"
-    ]
-  },
-  {
-    "id": "eff-launches-browser-extension-to-strip-ai-summaries-from-google-and-bing-2026-12-22",
-    "title": "EFF Launches Browser Extension to Strip AI Summaries from Google and Bing",
-    "description": "The Electronic Frontier Foundation’s new extension removes AI-generated summaries from search results, keeping only the original links.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-22",
-    "readTime": "3 min read",
-    "excerpt": "The Electronic Frontier Foundation’s new extension removes AI-generated summaries from search results, keeping only the original links.",
-    "page": "articles/eff-launches-browser-extension-to-strip-ai-summaries-from-google-and-bing-2026-12-22.html",
-    "source_urls": [
-      "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/"
     ]
   }
 ]
