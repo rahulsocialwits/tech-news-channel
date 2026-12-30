@@ -1,5 +1,23 @@
 [
   {
+    "id": "india-s-data-centre-boom-tata-power-eyes-3-8-gw-of-new-capacity-for-2027-2026-12-30",
+    "title": "India’s Data‑Centre Boom: Tata Power Eyes 3.8 GW of New Capacity for 2027",
+    "description": "Tata Power plans a 3.8 GW data‑centre pipeline to support India’s AI and digital growth, engaging 20 global and domestic players across 29 workstreams.",
+    "category": "Cloud",
+    "labels": [
+      "Cloud",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-30",
+    "readTime": "3 min read",
+    "excerpt": "Tata Power plans a 3.8 GW data‑centre pipeline to support India’s AI and digital growth, engaging 20 global and domestic players across 29 workstreams.",
+    "page": "articles/india-s-data-centre-boom-tata-power-eyes-3-8-gw-of-new-capacity-for-2027-2026-12-30.html",
+    "source_urls": [
+      "https://indiatechnologynews.in/tata-power-poised-to-enter-2027-with-3-8-gw-data-centre-opportunity-pipeline-supporting-indias-ai-and-digital-growth/"
+    ]
+  },
+  {
     "id": "jio-financial-services-sees-rapid-response-to-cyber-incident-at-payments-bank-unit-2026-12-30",
     "title": "Jio Financial Services Sees Rapid Response to Cyber Incident at Payments Bank Unit",
     "description": "Jio Financial Services reported a cyber incident at its payments bank unit, shutting down the affected system within 32 minutes after detection on December 19.",
@@ -1777,24 +1795,6 @@
     "page": "articles/anthropic-s-new-claude-conjectures-spark-ai-driven-genomics-revolution-2026-12-22.html",
     "source_urls": [
       "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
-    ]
-  },
-  {
-    "id": "openai-s-voyager-program-unveils-gpt-ada-for-next-gen-chip-design-and-game-development-2026-12-22",
-    "title": "OpenAI’s Voyager Program Unveils GPT‑Ada for Next‑Gen Chip Design and Game Development",
-    "description": "OpenAI’s new Voyager partnership program brings the GPT‑Ada model to select partners, enabling AI‑assisted chip design, game development, robotics and more.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-22",
-    "readTime": "3 min read",
-    "excerpt": "OpenAI’s new Voyager partnership program brings the GPT‑Ada model to select partners, enabling AI‑assisted chip design, game development, robotics and more.",
-    "page": "articles/openai-s-voyager-program-unveils-gpt-ada-for-next-gen-chip-design-and-game-development-2026-12-22.html",
-    "source_urls": [
-      "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model"
     ]
   }
 ]
