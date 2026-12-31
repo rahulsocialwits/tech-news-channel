@@ -1,5 +1,23 @@
 [
   {
+    "id": "open-source-nouveau-driver-hits-60-of-nvidia-s-performance-boosting-linux-gaming-2026-12-31",
+    "title": "Open-Source Nouveau Driver Hits 60% of Nvidia’s Performance, Boosting Linux Gaming",
+    "description": "The Nouveau Linux graphics driver now reaches 60% of Nvidia’s proprietary performance, marking a 10% yearly improvement and giving open‑source gamers a stronger foundation.",
+    "category": "Software",
+    "labels": [
+      "Software",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-31",
+    "readTime": "3 min read",
+    "excerpt": "The Nouveau Linux graphics driver now reaches 60% of Nvidia’s proprietary performance, marking a 10% yearly improvement and giving open‑source gamers a stronger foundation.",
+    "page": "articles/open-source-nouveau-driver-hits-60-of-nvidia-s-performance-boosting-linux-gaming-2026-12-31.html",
+    "source_urls": [
+      "https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers"
+    ]
+  },
+  {
     "id": "india-s-data-centre-boom-tata-power-eyes-3-8-gw-of-new-capacity-for-2027-2026-12-30",
     "title": "India’s Data‑Centre Boom: Tata Power Eyes 3.8 GW of New Capacity for 2027",
     "description": "Tata Power plans a 3.8 GW data‑centre pipeline to support India’s AI and digital growth, engaging 20 global and domestic players across 29 workstreams.",
@@ -1777,24 +1795,6 @@
     "page": "articles/google-expands-phone-passkey-sign-ins-to-in-car-systems-2026-12-22.html",
     "source_urls": [
       "https://www.androidauthority.com/phone-passkey-sign-in-cars-google-built-in-3749019/"
-    ]
-  },
-  {
-    "id": "anthropic-s-new-claude-conjectures-spark-ai-driven-genomics-revolution-2026-12-22",
-    "title": "Anthropic’s New Claude Conjectures Spark AI‑Driven Genomics Revolution",
-    "description": "Anthropic’s latest Claude release generated over 250 unverified genomic hypotheses, hinting at a new era of AI‑driven biological research.",
-    "category": "Technology",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-22",
-    "readTime": "3 min read",
-    "excerpt": "Anthropic’s latest Claude release generated over 250 unverified genomic hypotheses, hinting at a new era of AI‑driven biological research.",
-    "page": "articles/anthropic-s-new-claude-conjectures-spark-ai-driven-genomics-revolution-2026-12-22.html",
-    "source_urls": [
-      "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
     ]
   }
 ]
