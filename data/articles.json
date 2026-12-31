@@ -1,5 +1,23 @@
 [
   {
+    "id": "anycubic-kobra-4-combo-hits-a-44-discount-in-new-year-sale-2026-12-31",
+    "title": "Anycubic Kobra 4 Combo Hits a 44% Discount in New Year Sale",
+    "description": "The entry‑level Anycubic Kobra 4 3D printer is now available for $279 with a four‑color filament unit, offering a 44% savings for hobbyists and makers.",
+    "category": "Gadgets",
+    "labels": [
+      "Gadgets",
+      "Technology"
+    ],
+    "feature_image": "",
+    "date": "2026-12-31",
+    "readTime": "3 min read",
+    "excerpt": "The entry‑level Anycubic Kobra 4 3D printer is now available for $279 with a four‑color filament unit, offering a 44% savings for hobbyists and makers.",
+    "page": "articles/anycubic-kobra-4-combo-hits-a-44-discount-in-new-year-sale-2026-12-31.html",
+    "source_urls": [
+      "https://www.tomshardware.com/3d-printing/get-44-percent-off-an-anycubic-kobra-4-3d-printer-with-a-four-color-filament-unit-now-usd279-snap-up-this-entry-level-printer-deal-in-a-limited-time-new-year-sale"
+    ]
+  },
+  {
     "id": "open-source-nouveau-driver-hits-60-of-nvidia-s-performance-boosting-linux-gaming-2026-12-31",
     "title": "Open-Source Nouveau Driver Hits 60% of Nvidia’s Performance, Boosting Linux Gaming",
     "description": "The Nouveau Linux graphics driver now reaches 60% of Nvidia’s proprietary performance, marking a 10% yearly improvement and giving open‑source gamers a stronger foundation.",
@@ -1777,24 +1795,6 @@
     "page": "articles/congress-moves-to-slow-china-s-ai-chip-development-with-new-legislation-2026-12-22.html",
     "source_urls": [
       "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
-    ]
-  },
-  {
-    "id": "google-expands-phone-passkey-sign-ins-to-in-car-systems-2026-12-22",
-    "title": "Google Expands Phone Passkey Sign‑Ins to In‑Car Systems",
-    "description": "Google is rolling out passkey authentication for Android phones to cars, eliminating the need to type passwords in vehicles.",
-    "category": "Software",
-    "labels": [
-      "Software",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-22",
-    "readTime": "3 min read",
-    "excerpt": "Google is rolling out passkey authentication for Android phones to cars, eliminating the need to type passwords in vehicles.",
-    "page": "articles/google-expands-phone-passkey-sign-ins-to-in-car-systems-2026-12-22.html",
-    "source_urls": [
-      "https://www.androidauthority.com/phone-passkey-sign-in-cars-google-built-in-3749019/"
     ]
   }
 ]
