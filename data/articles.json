@@ -1,5 +1,23 @@
 [
   {
+    "id": "fusion-startups-aim-to-cut-costs-and-speed-up-commercial-power-plants-2026-12-31",
+    "title": "Fusion Startups Aim to Cut Costs and Speed Up Commercial Power Plants",
+    "description": "A new wave of fusion power startups is promising cheaper, faster progress toward commercial fusion plants, according to TechCrunch.",
+    "category": "Technology",
+    "labels": [
+      "Technology",
+      "Startups"
+    ],
+    "feature_image": "",
+    "date": "2026-12-31",
+    "readTime": "3 min read",
+    "excerpt": "A new wave of fusion power startups is promising cheaper, faster progress toward commercial fusion plants, according to TechCrunch.",
+    "page": "articles/fusion-startups-aim-to-cut-costs-and-speed-up-commercial-power-plants-2026-12-31.html",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
+    ]
+  },
+  {
     "id": "anycubic-kobra-4-combo-hits-a-44-discount-in-new-year-sale-2026-12-31",
     "title": "Anycubic Kobra 4 Combo Hits a 44% Discount in New Year Sale",
     "description": "The entry‑level Anycubic Kobra 4 3D printer is now available for $279 with a four‑color filament unit, offering a 44% savings for hobbyists and makers.",
@@ -1777,24 +1795,6 @@
     "page": "articles/syitren-s-n200-retro-bluetooth-speaker-brings-90s-charm-to-modern-workspaces-2026-12-22.html",
     "source_urls": [
       "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/"
-    ]
-  },
-  {
-    "id": "congress-moves-to-slow-china-s-ai-chip-development-with-new-legislation-2026-12-22",
-    "title": "Congress Moves to Slow China’s AI Chip Development with New Legislation",
-    "description": "U.S. lawmakers pass sweeping measures aimed at curbing China’s progress in advanced AI chip manufacturing.",
-    "category": "AI",
-    "labels": [
-      "AI",
-      "Technology"
-    ],
-    "feature_image": "",
-    "date": "2026-12-22",
-    "readTime": "3 min read",
-    "excerpt": "U.S. lawmakers pass sweeping measures aimed at curbing China’s progress in advanced AI chip manufacturing.",
-    "page": "articles/congress-moves-to-slow-china-s-ai-chip-development-with-new-legislation-2026-12-22.html",
-    "source_urls": [
-      "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
     ]
   }
 ]
